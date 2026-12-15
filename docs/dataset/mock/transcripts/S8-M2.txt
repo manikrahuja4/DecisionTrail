@@ -1,0 +1,13 @@
+[00:00:04.000] Zainab: Eleventh of May. Komal, currencies?
+[00:00:06.323] Komal: The exchange-rate API needs a paid plan, so we can't continue with multi-currency.
+[00:00:11.723] Zainab: How much is the plan?
+[00:00:14.046] Komal: Thirty dollars a month. I need approval to spend it.
+[00:00:18.292] Zainab: Let me think about it.
+[00:00:20.615] Asad: PDF invoices are done, you can download one from the staging site.
+[00:00:25.631] Shahid: I tried it, it looks professional.
+[00:00:28.338] Zainab: Great, PDFs are finished.
+[00:00:30.277] Komal: And the invoice template is designed, but the emailing isn't built yet.
+[00:00:35.292] Zainab: OK, good progress.
+[00:00:36.846] Shahid: Can we add a field for the client's NTN number?
+[00:00:41.092] Asad: Easy, I'll add it.
+[00:00:43.031] Zainab: Thanks everyone.

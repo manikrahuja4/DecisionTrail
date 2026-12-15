@@ -1,0 +1,17 @@
+[00:00:04.000] Ayesha: Twenty-fourth of February. Usman, how's the API?
+[00:00:07.092] Usman: The keys are generated and the sync runs.
+[00:00:10.569] Usman: But the API rate limit might be a problem for big courses, we hit it twice yesterday.
+[00:00:17.508] Ayesha: How bad is it?
+[00:00:19.446] Usman: It still works, it just slows down. I'm adding a retry.
+[00:00:24.077] Ayesha: OK, keep an eye on it.
+[00:00:26.785] Fatima: For the dashboard, I can't finish by the third with the API this late. Can we move it?
+[00:00:34.108] Ayesha: Let's move the dashboard to the seventeenth of March.
+[00:00:37.969] Fatima: Thanks, that's realistic.
+[00:00:39.523] Dr. Kamal: Then my pilot moves a bit too, I suppose.
+[00:00:43.385] Ayesha: Probably, let's see next week.
+[00:00:45.708] Fatima: The CSV export is done, the exam office already tested it.
+[00:00:50.338] Ayesha: Great, that's one finished.
+[00:00:52.277] Dr. Kamal: They were very happy with it.
+[00:00:54.985] Usman: Do we have a name for the plugin yet?
+[00:00:58.846] Ayesha: Not yet, let's think about it.
+[00:01:01.554] Ayesha: OK, thanks everyone.

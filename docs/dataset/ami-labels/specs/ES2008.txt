@@ -1,0 +1,148 @@
+# ES2008 (train split). Labels follow docs/dataset/ANNOTATION_GUIDELINE.md v1.0.
+# U meeting segment | is_decision | decision_id | linked_decision_id | update_type | status | notes
+
+# --- ES2008a
+U ES2008a 162 | yes | ES2008a.D01;ES2008a.D02 | | | Active;Active |
+U ES2008a 163 | yes | ES2008a.D03 | | | Active |
+U ES2008a 165 | yes | ES2008a.D04 | | | Active |
+U ES2008a 257 | yes | ES2008a.D06 | | | Active | proposal taken up by PM at 260
+U ES2008a 260 | yes | ES2008a.D05;ES2008a.D06 | | | Active;Active | tentative
+U ES2008a 280 | no | | | | | task ES2008a.A01
+U ES2008a 314 | no | | | | | task ES2008a.A02
+U ES2008a 316 | no | | | | | task ES2008a.A03
+U ES2008a 317 | no | | | | | task (user requirements, ME); AMI files it under ES2008a.A04
+U ES2008a 342 | no | | | | | task ES2008a.A04/A05
+U ES2008a 344 | no | | | | | task ES2008a.A05 (request)
+U ES2008a 346 | no | | | | | task ES2008a.A05 (acceptance)
+U ES2008a 349 | no | | | | | task ES2008a.A05
+
+# --- ES2008b
+U ES2008b 425 | yes | ES2008b.D01 | | | Active |
+U ES2008b 426 | yes | ES2008b.D01 | | | Active |
+U ES2008b 471 | yes | ES2008b.D02 | | | Active | answers the open question of ES2008a.A01
+U ES2008b 477 | yes | ES2008b.D03 | | | Active |
+U ES2008b 479 | yes | ES2008b.D03 | | | Active |
+U ES2008b 601 | yes | ES2008b.D09 | | | Active | proposal, accepted at 792
+U ES2008b 602 | yes | ES2008b.D09 | | | Active |
+U ES2008b 603 | yes | ES2008b.D09 | | | Active |
+U ES2008b 620 | yes | ES2008b.D09 | | | Active |
+U ES2008b 644 | yes | ES2008b.D04;ES2008b.D05 | | | Active;Active |
+U ES2008b 645 | yes | ES2008b.D04 | | | Active | agreement; disagree-AMI: not linked by AMI
+U ES2008b 646 | yes | ES2008b.D04 | | | Active | PM confirms; disagree-AMI: not linked by AMI
+U ES2008b 725 | yes | ES2008b.D05 | | | Active |
+U ES2008b 728 | yes | ES2008b.D05 | | | Active |
+U ES2008b 736 | yes | ES2008b.D05 | | | Active |
+U ES2008b 748 | yes | ES2008b.D05 | | | Active |
+U ES2008b 749 | yes | ES2008b.D05 | | | Active | acceptance; disagree-AMI: not linked by AMI
+U ES2008b 782 | yes | ES2008b.D06 | | | Active |
+U ES2008b 785 | yes | ES2008b.D07 | | | Active |
+U ES2008b 788 | yes | ES2008b.D07 | | | Active | restatement; disagree-AMI: not linked by AMI
+U ES2008b 789 | yes | ES2008b.D08 | | | Active |
+U ES2008b 792 | yes | ES2008b.D09 | ES2008a.D06 | replacement | Active;Superseded | extra functions hidden in the same remote instead of a separate remote
+U ES2008b 829 | yes | ES2008b.D10 | | | Active |
+U ES2008b 830 | yes | ES2008b.D10 | | | Active | agreement; disagree-AMI: not linked by AMI
+U ES2008b 847 | yes | ES2008b.D10 | | | Active |
+U ES2008b 859 | no | | | | | task ES2008b.A01
+U ES2008b 862 | no | | | | | task ES2008b.A02
+U ES2008b 863 | no | | | | | task ES2008b.A03
+U ES2008b 864 | no | | | | | task ES2008b.A04
+U ES2008b 866 | no | | | | | task ES2008b.A05
+U ES2008b 867 | no | | | | | task ES2008b.A06
+U ES2008b 868 | no | | | | | task ES2008b.A07
+
+# --- ES2008c
+U ES2008c 24 | yes | ES2008c.D01 | ES2008b.D05 | change | Active;Active | target group restated as people who can afford it (scope change)
+U ES2008c 631 | yes | ES2008c.D02 | | | Active | proposal
+U ES2008c 632 | yes | ES2008c.D02 | | | Active | acceptance
+U ES2008c 740 | yes | ES2008c.D03 | | | Active | proposal; PM hesitant at 742
+U ES2008c 753 | yes | ES2008c.D03 | | | Active |
+U ES2008c 771 | yes | ES2008c.D04 | | | Active |
+U ES2008c 797 | yes | ES2008c.D06 | | | Active | reason: keep costs down
+U ES2008c 817 | yes | ES2008c.D02;ES2008c.D03 | ES2008b.D10 | replacement | Active;Active;Superseded | kinetic battery instead of a charging station; inferred
+U ES2008c 828 | yes | ES2008c.D03 | | | Active |
+U ES2008c 832 | yes | ES2008c.D06 | | | Active |
+U ES2008c 840 | yes | ES2008c.D07 | | | Active |
+U ES2008c 853 | yes | ES2008c.D07 | | | Active |
+U ES2008c 859 | yes | ES2008c.D07 | | | Active |
+U ES2008c 879 | no | | | | | task ES2008c.A02/A03/A04
+U ES2008c 880 | no | | | | | task ES2008c.A01
+U ES2008c 885 | yes | ES2008c.D08 | | | Active | question, answered at 886
+U ES2008c 886 | yes | ES2008c.D08 | | | Active |
+
+# --- ES2008d
+U ES2008d 177 | yes | ES2008d.D02 | ES2008b.D06 | replacement | Active;Superseded | no finder feature; bright colour instead
+U ES2008d 179 | yes | ES2008d.D02 | | | Active |
+U ES2008d 180 | yes | ES2008d.D02 | | | Active |
+U ES2008d 259 | yes | ES2008d.D01 | | | Active | question
+U ES2008d 260 | yes | ES2008d.D01 | | | Active |
+U ES2008d 262 | yes | ES2008d.D01 | | | Active |
+U ES2008d 264 | yes | ES2008d.D01 | | | Active |
+U ES2008d 303 | yes | ES2008d.D01 | | | Active | disagree-AMI: not linked by AMI
+U ES2008d 304 | yes | ES2008d.D01 | | | Active |
+U ES2008d 465 | yes | ES2008d.D04 | ES2008b.D03 | progress | Active;Active | corporate colour concept carries out ES2008b.D03
+U ES2008d 471 | yes | ES2008d.D03 | | | Active |
+U ES2008d 637 | yes | ES2008d.D03 | ES2008b.D03 | progress | Active;Active |
+U ES2008d 640 | yes | ES2008d.D03 | | | Active |
+U ES2008d 641 | yes | ES2008d.D03 | | | Active | confirmation; disagree-AMI: not linked by AMI
+U ES2008d 742 | yes | ES2008d.D05 | | | Active |
+U ES2008d 820 | yes | ES2008d.D06 | | | Active | cost reduction
+U ES2008d 828 | yes | ES2008d.D07 | ES2008c.D05 | change | Active;Active | curved case narrowed to single-curved
+U ES2008d 833 | yes | ES2008d.D07 | | | Active | disagree-AMI: not linked by AMI
+U ES2008d 834 | yes | ES2008d.D07 | | | Active |
+U ES2008d 839 | no | | ES2008c.D02 | no_relation | Active | kinetic battery noted as expensive; no change decided
+U ES2008d 841 | yes | ES2008d.D08 | ES2008c.D03 | no_relation | Active;Active | rubber case restates the latex case
+U ES2008d 842 | yes | ES2008d.D09 | | | Active |
+
+# DEC decision_id | owner | deadline | reason | dependencies | linked_decision_id | update_type | status | notes
+DEC ES2008a.D01 | PM | | | | | | Active | owner inferred (PM owns finance)
+DEC ES2008a.D02 | PM | | | ES2008a.D01 | | | Active | owner inferred
+DEC ES2008a.D03 | Unassigned | | the product is for television, an international market | | | | Active |
+DEC ES2008a.D04 | PM | | needed to reach the profit aim | ES2008a.D02 | | | Active | owner inferred
+DEC ES2008a.D05 | UI | | everyday functions only | | | | Active | tentative; owner inferred
+DEC ES2008a.D06 | UI | | complicated functions are not needed every day | | | | Superseded | superseded by ES2008b.D09
+DEC ES2008b.D01 | Unassigned | | teletext has been taken over by the internet | | | | Active | requirement from management
+DEC ES2008b.D02 | Unassigned | | otherwise the project becomes too complex | | | | Active | requirement from management; answers ES2008a.A01
+DEC ES2008b.D03 | Unassigned | | | | | | Active | requirement from management; carried out by ES2008d.D03/D04
+DEC ES2008b.D04 | Unassigned | | | | | | Active |
+DEC ES2008b.D05 | ME | | the product appeals across a broad range of ages | ES2008b.D04 | | | Active | owner inferred (marketing); restated in ES2008c.D01
+DEC ES2008b.D06 | UI | | | | | | Superseded | superseded by ES2008d.D02
+DEC ES2008b.D07 | UI | | | | | | Active | owner inferred
+DEC ES2008b.D08 | UI | | | | | | Active | owner inferred
+DEC ES2008b.D09 | UI | | people who never use the extra buttons never have to see them | ES2008b.D08 | ES2008a.D06 | replacement | Active | owner inferred
+DEC ES2008b.D10 | ID | | the chip needs energy | | | | Superseded | owner inferred; superseded by ES2008c.D02 (kinetic battery)
+DEC ES2008c.D01 | ME | | international appeal | | ES2008b.D05 | change | Active | owner inferred
+DEC ES2008c.D02 | ID | | | | ES2008b.D10 | replacement | Active | owner inferred; noted as expensive in ES2008d (839)
+DEC ES2008c.D03 | ID | | spongy materials are in fashion | | | | Active | owner inferred; restated as rubber in ES2008d.D08
+DEC ES2008c.D04 | ID | | fruit-and-vegetable fashion trend | | | | Active | owner inferred
+DEC ES2008c.D05 | ID | | | | | | Active | no selected evidence utterance; narrowed in ES2008d.D07
+DEC ES2008c.D06 | UI | | keep costs down; allows a simple chip | ES2008c.D08 | | | Active | owner inferred
+DEC ES2008c.D07 | UI | | | ES2008c.D06 | | | Active | owner inferred
+DEC ES2008c.D08 | ID | | | | | | Active | owner inferred
+DEC ES2008d.D01 | Unassigned | | simplicity of the buttons | | | | Active |
+DEC ES2008d.D02 | Unassigned | | bright designs stand out | | ES2008b.D06 | replacement | Active |
+DEC ES2008d.D03 | ID | | corporate image requirement | ES2008b.D03 | | | Active | owner inferred
+DEC ES2008d.D04 | ID | | corporate image requirement | ES2008b.D03 | | | Active | owner inferred
+DEC ES2008d.D05 | UI | | | | | | Active | owner inferred
+DEC ES2008d.D06 | ID | | reduce cost | | | | Active | owner inferred
+DEC ES2008d.D07 | ID | | | | ES2008c.D05 | change | Active | owner inferred
+DEC ES2008d.D08 | ID | | | | ES2008c.D03 | no_relation | Active | owner inferred
+DEC ES2008d.D09 | ID | | | | | | Active | owner inferred
+
+# ACT action_id | owner | deadline | linked_decision_id | notes
+ACT ES2008a.A01 | PM | "next meeting" | ES2008b.D02 | answered in ES2008b (television only)
+ACT ES2008a.A02 | ID | "next meeting" | |
+ACT ES2008a.A03 | UI | "next meeting" | |
+ACT ES2008a.A04 | PM | | |
+ACT ES2008a.A05 | PM | | | request from UI accepted at 346
+ACT ES2008b.A01 | PM;ID;UI;ME | "after the meeting" | | every team member
+ACT ES2008b.A02 | PM;ID;UI;ME | "after lunch" | | every team member
+ACT ES2008b.A03 | PM | | |
+ACT ES2008b.A04 | PM;ID;UI;ME | | | every team member
+ACT ES2008b.A05 | ID | "next meeting" | |
+ACT ES2008b.A06 | UI | "next meeting" | |
+ACT ES2008b.A07 | ME | "next meeting" | |
+ACT ES2008c.A01 | ID;UI | "next meeting" | | "you two" (880): the two designers
+ACT ES2008c.A02 | ID | "next meeting" | ES2008c.D05 | includes curved and double-curved case options
+ACT ES2008c.A03 | ME | "next meeting" | |
+ACT ES2008c.A04 | UI | "next meeting" | |
+ACT ES2008d.A01 | | | | AMI action sentence is *NA*; no action

@@ -1,0 +1,79 @@
+@scenario S8 | Freelancer invoicing tool | test
+@persona Zainab | project manager
+@persona Asad | backend developer
+@persona Komal | frontend developer
+@persona Shahid | accountant (client)
+@decision S8-D01 | Generate invoices as PDF files | owner=Asad | deadline=2026-05-18 | reason=clients expect a PDF they can print
+@decision S8-D02 | Support multiple currencies (PKR and USD) | owner=Komal | deadline=2026-05-25 | reason=most freelancers are paid in dollars | deps=exchange-rate API
+@decision S8-D03 | Add recurring invoices | owner=Unassigned | deps=S8-D01
+@decision S8-D04 | Calculate tax according to FBR rules | owner=Shahid | deadline=2026-05-20
+@decision S8-D05 | Integrate Stripe for online payment | owner=Asad
+@decision S8-D06 | Email invoices to clients automatically | owner=Komal | deps=S8-D01
+@task S8-T01 | Design the invoice template | assignee=Komal | decision=S8-D06
+
+== S8-M1 2026-05-04
+Zainab: OK, fourth of May, invoicing tool kick-off. Shahid, thanks for joining.
+Shahid: Happy to. Freelancers send me the worst invoices you can imagine.
+Asad: First thing is a proper PDF invoice.
+Zainab: Agreed, we generate PDF invoices. Asad, by the eighteenth? [D S8-D01]
+Asad: Yes, I'll do the PDFs. [D S8-D01]
+Shahid: Most of them are paid in dollars but taxed in rupees.
+Komal: So multi-currency, PKR and USD. I'd need an exchange-rate API for that.
+Zainab: OK, multi-currency support, Komal, by the twenty-fifth. [D S8-D02]
+Komal: Fine, twenty-fifth. [D S8-D02]
+Shahid: Monthly clients want the same invoice every month.
+Zainab: Recurring invoices, yes, after the PDFs work. We'll sort out who does it. [D S8-D03]
+Asad: Sure, we'll figure it out. [D S8-D03]
+Shahid: The tax has to follow FBR rules, and those change all the time.
+Zainab: Shahid, can you own the tax calculation, by the twentieth? [D S8-D04]
+Shahid: Yes, I'll write the rules and check the numbers. [D S8-D04]
+Asad: Should clients be able to pay online? Stripe is easy.
+Zainab: OK, Stripe integration, Asad. [D S8-D05]
+Asad: I'll look at it. [D S8-D05]
+Komal: And the invoice should be emailed to the client automatically.
+Zainab: Yes, automatic emails, Komal, once the PDF exists. [D S8-D06]
+Komal: OK, I'll start with the invoice template. [D S8-D06]
+Asad: Do we have a logo yet?
+Zainab: My cousin is drawing one.
+Zainab: OK, thanks all.
+
+== S8-M2 2026-05-11
+Zainab: Eleventh of May. Komal, currencies?
+Komal: The exchange-rate API needs a paid plan, so we can't continue with multi-currency. [U S8-D02 blocker]
+Zainab: How much is the plan?
+Komal: Thirty dollars a month. I need approval to spend it.
+Zainab: Let me think about it.
+Asad: PDF invoices are done, you can download one from the staging site. [U S8-D01 completion]
+Shahid: I tried it, it looks professional.
+Zainab: Great, PDFs are finished.
+Komal: And the invoice template is designed, but the emailing isn't built yet. [T S8-T01 completed]
+Zainab: OK, good progress.
+Shahid: Can we add a field for the client's NTN number?
+Asad: Easy, I'll add it.
+Zainab: Thanks everyone.
+
+== S8-M3 2026-05-18
+Zainab: Eighteenth of May. Komal?
+Komal: I checked again, the free tier is enough after all, so currencies are unblocked. [U S8-D02 progress resolved]
+Zainab: Great, no money needed then.
+Asad: About Stripe. It isn't available for Pakistani accounts.
+Zainab: Then we drop Stripe. [U S8-D05 cancellation]
+Shahid: Bank transfer is what everyone uses anyway.
+Zainab: Shahid, you're busy with tax season, so I'll take over the tax calculation. [U S8-D04 change owner=Zainab]
+Shahid: Thank you, I'll send you my rule sheet.
+Komal: Can we use dark colours for the dashboard?
+Zainab: Let's keep it simple for now.
+Zainab: OK, thanks all.
+
+== S8-M4 2026-05-25
+Zainab: Twenty-fifth of May. Komal?
+Komal: Currencies work, but the rates update only once a day, so some invoices might be wrong. [U S8-D02 risk]
+Shahid: That matters, the dollar moves a lot.
+Zainab: OK, that's a risk, let's think about it.
+Zainab: On tax, the new FBR rules come out in June, so let's push the tax calculation to the fifth of June. [U S8-D04 postponement deadline=2026-06-05]
+Shahid: That's sensible.
+Komal: Automatic emails are done, every new invoice goes to the client by email. [U S8-D06 completion]
+Zainab: Excellent, that's finished.
+Asad: Should we launch on a Monday?
+Zainab: Let's decide next week.
+Zainab: Thanks everyone.

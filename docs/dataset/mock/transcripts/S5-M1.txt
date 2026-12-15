@@ -1,0 +1,24 @@
+[00:00:04.000] Nadia: OK, fourth of March, hospital inventory meeting. Dr. Saeed, welcome.
+[00:00:08.246] Dr. Saeed: Thank you. Our counting mistakes are getting dangerous.
+[00:00:11.723] Faisal: Barcode scanning would fix most of that.
+[00:00:14.815] Nadia: Agreed. We'll add barcode scanning for medicine stock. Faisal, by the eighteenth?
+[00:00:19.831] Faisal: Yes, I'll own it. The scanners have to arrive first though.
+[00:00:24.462] Dr. Saeed: We ordered them from abroad last week.
+[00:00:27.554] Iqra: Once scanning works, I can send low-stock alerts to the pharmacy.
+[00:00:32.185] Nadia: Good, low-stock alerts, Iqra, by the twenty-fifth, after scanning.
+[00:00:36.046] Iqra: OK.
+[00:00:37.246] Dr. Saeed: We also find expired medicines far too late.
+[00:00:40.723] Iqra: I can do a monthly expiry report.
+[00:00:43.815] Nadia: Yes, a monthly expiry report, Iqra.
+[00:00:46.523] Iqra: I'll start on it.
+[00:00:48.462] Faisal: All the old stock is in Excel files. Somebody has to move it.
+[00:00:53.862] Nadia: We'll migrate the Excel records by the twentieth, we'll share it somehow.
+[00:00:58.877] Faisal: Sure, we'll sort it out.
+[00:01:01.200] Dr. Saeed: Nurses should see stock but not change it.
+[00:01:04.677] Nadia: Role-based access for nurses then. Faisal?
+[00:01:07.385] Faisal: Fine, I'll add it.
+[00:01:09.323] Nadia: And ward staff asked for a phone app. I'll look after that myself.
+[00:01:14.723] Dr. Saeed: Good.
+[00:01:15.923] Iqra: Is the parking still closed for the renovation?
+[00:01:19.400] Dr. Saeed: Until April, sadly.
+[00:01:20.954] Nadia: OK, thanks everyone.

@@ -1,0 +1,12 @@
+[00:00:04.000] Rehan: Twenty-eighth of April. Tablets?
+[00:00:05.938] Saba: The tablets arrived on Monday, so we're unblocked.
+[00:00:09.415] Ms. Farah: Finally.
+[00:00:10.615] Saba: But we lost two weeks, and teachers need training first.
+[00:00:14.862] Rehan: Then the new go-live is the twelfth of May.
+[00:00:18.723] Saba: Yes, twelfth of May.
+[00:00:20.662] Noman: The teacher dashboard is finished, the daily view is live for all classes.
+[00:00:26.062] Ms. Farah: I saw it this morning, very clear.
+[00:00:29.154] Rehan: Great, that one's done.
+[00:00:31.092] Noman: Should we add a holiday calendar?
+[00:00:33.800] Ms. Farah: Maybe next term.
+[00:00:35.354] Rehan: OK, thanks all.

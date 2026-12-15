@@ -1,0 +1,279 @@
+{
+  "series_id": "P1",
+  "meeting_id": "P1-M3",
+  "meeting_number": 3,
+  "title": "Mid-project review: Mapbox switch, iftar pre-ordering and launch date",
+  "meeting_date": "2026-02-16",
+  "participants": [
+    {"name": "Ayesha", "role": "Project Manager"},
+    {"name": "Bilal", "role": "Backend Developer (DevOps and hosting)"},
+    {"name": "Hamza", "role": "Mobile Developer (Flutter)"},
+    {"name": "Sana", "role": "UI/UX Designer and QA Lead"}
+  ],
+  "decisions": [
+    {
+      "id": "P1-D14",
+      "text": "Replace Google Maps with Mapbox for address search and maps, with Hamza completing the switch by the 25th.",
+      "evidence_lines": ["L090", "L103", "L104", "L105", "L106", "L108", "L273"],
+      "owner": "Hamza",
+      "deadline": "2026-02-25",
+      "deadline_text": "by next Wednesday, the twenty-fifth",
+      "reason": "Google Maps would cost around 300 dollars a month after the free credit and the finance card keeps getting declined, which could get the API keys suspended, while Mapbox's free tier covers the pilot.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D15",
+      "text": "Add iftar pre-ordering (customers schedule delivery for iftar time) to the pilot, led by Hamza with Bilal building the backend queue, by 2 March.",
+      "evidence_lines": ["L158", "L159", "L160", "L161", "L162", "L165", "L275", "L276", "L277"],
+      "owner": "Hamza",
+      "deadline": "2026-03-02",
+      "deadline_text": "by the second of March",
+      "reason": "The client asked for it, and with the pilot running in Ramadan, iftar is the restaurants' busiest hour and the feature that gives the pilot its point.",
+      "depends_on": ["P1-D14"]
+    },
+    {
+      "id": "P1-D16",
+      "text": "Move ratings and reviews out of the pilot and into phase two.",
+      "evidence_lines": ["L173", "L178", "L179", "L180", "L275"],
+      "owner": "none",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Something had to come out of scope to make room for iftar pre-ordering; little work had been done on ratings, and reviews would need moderation during the pilot.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D17",
+      "text": "Launch the pilot on Monday 9 March, provided JazzCash is live and the beta goes well, with Ayesha owning the date.",
+      "evidence_lines": ["L219", "L224", "L225", "L226", "L227", "L279"],
+      "owner": "Ayesha",
+      "deadline": "2026-03-09",
+      "deadline_text": "Monday the ninth of March",
+      "reason": "The client wants a date to announce, and the 9th leaves room for JazzCash, about two weeks of beta, iftar ordering and Urdu while still allowing almost two weeks of iftar orders before Eid.",
+      "depends_on": ["P1-D3", "P1-D11"]
+    },
+    {
+      "id": "P1-D18",
+      "text": "Send the client a PKR 300,000 change request for iftar pre-ordering, owned by Ayesha, by Friday before the demo call.",
+      "evidence_lines": ["L191", "L192", "L193", "L194", "L277"],
+      "owner": "Ayesha",
+      "deadline": "2026-02-20",
+      "deadline_text": "by Friday, before the demo call",
+      "reason": "Iftar pre-ordering is new work outside the contract, estimated at around sixteen or seventeen days of effort.",
+      "depends_on": ["P1-D15"]
+    },
+    {
+      "id": "P1-D19",
+      "text": "Sana runs dashboard training sessions at all five pilot restaurants once the dashboard is finished, by Friday 6 March.",
+      "evidence_lines": ["L235", "L237", "L240", "L241", "L242", "L279"],
+      "owner": "Sana",
+      "deadline": "2026-03-06",
+      "deadline_text": "by Friday the sixth, the week before launch",
+      "reason": "The restaurant staff need to learn the dashboard before the launch, and the training can't happen on a half-finished dashboard.",
+      "depends_on": ["P1-D8"]
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P1-D3",
+      "new_status": "Delayed",
+      "evidence_lines": ["L020", "L022", "L024", "L025", "L269"],
+      "new_deadline": "2026-03-02",
+      "superseded_by": null,
+      "explanation": "The client's documents arrived and JazzCash is reviewing them, but the review takes about ten working days plus the switch to live, so the 20th moves to 2 March."
+    },
+    {
+      "decision_id": "P1-D2",
+      "new_status": "Completed",
+      "evidence_lines": ["L029", "L033", "L034", "L269"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Staging went live on Friday the 13th at an estimated PKR 52,000 a month, under the cap."
+    },
+    {
+      "decision_id": "P1-D9",
+      "new_status": "At Risk",
+      "evidence_lines": ["L042", "L044", "L046", "L048", "L049", "L271"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "SwiftSMS codes take one to three minutes on Zong and Ufone and often expire, and the vendor's support isn't responding."
+    },
+    {
+      "decision_id": "P1-D8",
+      "new_status": "Active",
+      "evidence_lines": ["L055", "L058", "L059"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The menu editor works but image upload doesn't yet; still on track for the 27th."
+    },
+    {
+      "decision_id": "P1-D11",
+      "new_status": "Active",
+      "evidence_lines": ["L061", "L065", "L281", "L282"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Fourteen of twenty testers are signed up and the beta is still on for the 23rd."
+    },
+    {
+      "decision_id": "P1-D7",
+      "new_status": "Delayed",
+      "evidence_lines": ["L069", "L071", "L072", "L271"],
+      "new_deadline": "2026-02-27",
+      "superseded_by": null,
+      "explanation": "The translator is on leave for a family wedding, so the Urdu strings move from the 20th to the 27th."
+    },
+    {
+      "decision_id": "P1-D5",
+      "new_status": "Superseded",
+      "evidence_lines": ["L082", "L084", "L103", "L273"],
+      "new_deadline": null,
+      "superseded_by": "P1-D14",
+      "explanation": "Google Maps is replaced by Mapbox because of projected cost and repeated card declines."
+    },
+    {
+      "decision_id": "P1-D12",
+      "new_status": "Cancelled",
+      "evidence_lines": ["L138", "L140", "L141", "L142", "L144", "L273"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The D-U-N-S and Apple account process will take weeks, it costs money, and iOS isn't needed for the Android-only pilot."
+    },
+    {
+      "decision_id": "P1-D6",
+      "new_status": "Active",
+      "evidence_lines": ["L147"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Friday's client call took place, and Qureshi sahab raised a new request on it."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P1-T10",
+      "title": "Rebuild the address screen and map widget on Mapbox",
+      "assignee": "Hamza",
+      "due": "2026-02-25",
+      "decision_id": "P1-D14",
+      "evidence_lines": ["L107", "L108", "L273"]
+    },
+    {
+      "id": "P1-T11",
+      "title": "Draft the iftar pre-ordering change request with scope, cost breakdown and descoped items for the team to check",
+      "assignee": "Ayesha",
+      "due": "2026-02-18",
+      "decision_id": "P1-D18",
+      "evidence_lines": ["L198", "L199", "L277"]
+    },
+    {
+      "id": "P1-T12",
+      "title": "Prepare a printed, laminated bilingual training guide with step-by-step screenshots for restaurant staff",
+      "assignee": "Sana",
+      "due": "2026-03-04",
+      "decision_id": "P1-D19",
+      "evidence_lines": ["L245", "L249", "L250", "L279"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P1-T6",
+      "new_status": "Completed",
+      "evidence_lines": ["L016", "L017"]
+    },
+    {
+      "task_id": "P1-T2",
+      "new_status": "Completed",
+      "evidence_lines": ["L029"]
+    },
+    {
+      "task_id": "P1-T9",
+      "new_status": "Completed",
+      "evidence_lines": ["L040"]
+    },
+    {
+      "task_id": "P1-T7",
+      "new_status": "In Progress",
+      "evidence_lines": ["L055", "L057"]
+    },
+    {
+      "task_id": "P1-T8",
+      "new_status": "In Progress",
+      "evidence_lines": ["L061", "L065"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L026", "L027"],
+      "type": "hypothetical",
+      "note": "An earlier launch is discussed only as what could happen if JazzCash approved early."
+    },
+    {
+      "lines": ["L036", "L037", "L038"],
+      "type": "tentative",
+      "note": "A bigger server instance is floated, but the choice waits until after the beta."
+    },
+    {
+      "lines": ["L051", "L052", "L053"],
+      "type": "postponed",
+      "note": "Whether to switch SMS vendors is deferred until next week."
+    },
+    {
+      "lines": ["L067"],
+      "type": "status_report",
+      "note": "Sana reports that Noto Nastaliq renders better on staging; no choice is formally made."
+    },
+    {
+      "lines": ["L073", "L074", "L075", "L076"],
+      "type": "rejected",
+      "note": "Dropping Urdu from the pilot is suggested and rejected."
+    },
+    {
+      "lines": ["L095", "L096", "L097", "L098"],
+      "type": "rejected",
+      "note": "Having the client pay the Google Maps bill on his own card is proposed and rejected."
+    },
+    {
+      "lines": ["L099", "L100", "L101", "L102"],
+      "type": "proposal",
+      "note": "Self-hosting OpenStreetMap is suggested, but nobody, including Bilal, wants to maintain it."
+    },
+    {
+      "lines": ["L145", "L146"],
+      "type": "opinion",
+      "note": "Complaints about Apple's verification process; no action follows."
+    },
+    {
+      "lines": ["L166", "L167", "L168", "L169"],
+      "type": "question",
+      "note": "Whether iftar pre-orders must be paid upfront is raised but left unanswered."
+    },
+    {
+      "lines": ["L195", "L196"],
+      "type": "hypothetical",
+      "note": "Dropping iftar ordering would happen only if the client refused to pay; nothing is decided."
+    },
+    {
+      "lines": ["L201", "L202", "L203", "L204"],
+      "type": "tentative",
+      "note": "A 'reorder last meal' button is suggested and left for after the pilot."
+    },
+    {
+      "lines": ["L215", "L216", "L217", "L218"],
+      "type": "proposal",
+      "note": "Launching on 5 March is proposed and dropped because of JazzCash risk and a short beta."
+    },
+    {
+      "lines": ["L251", "L252", "L253"],
+      "type": "question",
+      "note": "Training the riders is asked about and dismissed because riders don't use the app."
+    },
+    {
+      "lines": ["L255"],
+      "type": "status_report",
+      "note": "Hamza reports that the Play Store listing draft is done; not a tracked decision or task."
+    },
+    {
+      "lines": ["L263", "L265", "L266"],
+      "type": "opinion",
+      "note": "Bilal complains that the Ramadan schedule is crazy; the dates stay unchanged."
+    }
+  ]
+}

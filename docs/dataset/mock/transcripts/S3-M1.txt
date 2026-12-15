@@ -1,0 +1,25 @@
+[00:00:04.000] Omar: OK, second of March, POS upgrade meeting. Mehwish, thanks for coming in.
+[00:00:09.015] Mehwish: Of course. Honestly, the printers are my biggest headache.
+[00:00:12.877] Ali: The old ones jam every night and they need ink.
+[00:00:17.123] Omar: So let's replace them with thermal printers. Ali, by the twelfth?
+[00:00:21.754] Ali: Yes, I'll order them this week. It depends on the supplier having stock.
+[00:00:27.154] Mehwish: Which supplier?
+[00:00:28.354] Ali: The one in Saddar, they did the kitchen screens.
+[00:00:32.215] Mehwish: The other problem is card payments when the internet drops. We lose sales at dinner.
+[00:00:38.385] Zara: I can add an offline mode, cards get queued and sent when the line is back.
+[00:00:44.938] Omar: Good, offline mode for card payments, Zara, twentieth of March.
+[00:00:49.185] Zara: OK, twentieth.
+[00:00:50.385] Zara: For that, I'd keep a SQLite database on each terminal.
+[00:00:54.631] Ali: Is that safe if one terminal dies?
+[00:00:57.723] Zara: The data syncs back, it's fine.
+[00:01:00.431] Omar: OK, we'll use SQLite on each terminal.
+[00:01:03.523] Zara: Good, I'll set it up.
+[00:01:05.846] Mehwish: My nephew keeps saying we need loyalty points.
+[00:01:09.323] Omar: That needs offline payments first. We'll sort out loyalty later, as a team.
+[00:01:14.723] Mehwish: Fine, later is fine.
+[00:01:16.662] Omar: And once the printers are in, someone has to train the staff.
+[00:01:21.677] Mehwish: I'll train them myself, by the twenty-fifth.
+[00:01:24.769] Omar: Perfect, thank you.
+[00:01:26.323] Ali: Can we get a second router for the kitchen too?
+[00:01:30.569] Omar: Let's price it first.
+[00:01:32.508] Omar: OK, that's it for today.

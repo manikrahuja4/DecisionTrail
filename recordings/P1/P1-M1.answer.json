@@ -1,0 +1,211 @@
+{
+  "series_id": "P1",
+  "meeting_id": "P1-M1",
+  "meeting_number": 1,
+  "title": "Project kickoff: platform, hosting, payments and pilot scope",
+  "meeting_date": "2026-02-02",
+  "participants": [
+    {"name": "Ayesha", "role": "Project Manager"},
+    {"name": "Bilal", "role": "Backend Developer (DevOps and hosting)"},
+    {"name": "Hamza", "role": "Mobile Developer (Flutter)"},
+    {"name": "Sana", "role": "UI/UX Designer and QA Lead"}
+  ],
+  "decisions": [
+    {
+      "id": "P1-D1",
+      "text": "Build the app in Flutter as a single codebase, releasing the pilot on Android only and iOS later, with Hamza owning the app side.",
+      "evidence_lines": ["L046", "L047", "L049", "L050", "L273"],
+      "owner": "Hamza",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "One codebase avoids rewriting everything for iOS later, Hamza is already fast in Flutter, and Android-first avoids double testing for the pilot.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D2",
+      "text": "Host the backend on AWS in the Mumbai region with hosting capped at PKR 60,000 a month, and have staging live by the 13th.",
+      "evidence_lines": ["L080", "L082", "L084", "L086", "L265"],
+      "owner": "Bilal",
+      "deadline": "2026-02-13",
+      "deadline_text": "the Friday after, the thirteenth",
+      "reason": "Firebase would be too expensive at scale and the local data centre was costly with nine-to-five support, while AWS Mumbai has acceptable latency and pay-per-use pricing.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D3",
+      "text": "Use JazzCash for online payments alongside cash on delivery, with Bilal completing the integration by the 20th.",
+      "evidence_lines": ["L110", "L111", "L112", "L120", "L121", "L263"],
+      "owner": "Bilal",
+      "deadline": "2026-02-20",
+      "deadline_text": "by the twentieth",
+      "reason": "JazzCash has a cleaner API, a working sandbox and also accepts cards, and cash on delivery is a must because most current orders are cash.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D4",
+      "text": "Run the pilot with five restaurants in Clifton and DHA instead of all twelve, with Ayesha getting the client to confirm which five by next Monday.",
+      "evidence_lines": ["L150", "L154", "L155", "L156", "L277"],
+      "owner": "Ayesha",
+      "deadline": "2026-02-09",
+      "deadline_text": "by next Monday",
+      "reason": "Twelve restaurants would mean too many menus, staff trainings and delivery areas, while five nearby branches are easier to support and are where the online-ordering crowd is.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D5",
+      "text": "Use Google Maps Platform for address search and drop-off pins, owned by Hamza.",
+      "evidence_lines": ["L171", "L183", "L184", "L186", "L273"],
+      "owner": "Hamza",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Pins are essential for Karachi's landmark-style addresses, and Google's search results for Karachi are better than Mapbox's.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D6",
+      "text": "Hold a weekly Friday demo call with Qureshi sahab, which Ayesha sets up and runs.",
+      "evidence_lines": ["L241", "L251", "L252", "L253", "L277"],
+      "owner": "Ayesha",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "So the client sees steady progress and his surprises are caught early rather than in week five.",
+      "depends_on": []
+    },
+    {
+      "id": "P1-D7",
+      "text": "Ship the pilot bilingual in English and Urdu, with Sana managing a freelance translator and the Urdu strings back by the 20th.",
+      "evidence_lines": ["L208", "L209", "L210", "L214", "L215", "L275"],
+      "owner": "Sana",
+      "deadline": "2026-02-20",
+      "deadline_text": "by the twentieth",
+      "reason": "Many older customers and some restaurant staff are more comfortable in Urdu.",
+      "depends_on": []
+    }
+  ],
+  "updates": [],
+  "tasks": [
+    {
+      "id": "P1-T1",
+      "title": "Submit the JazzCash merchant account application",
+      "assignee": "Bilal",
+      "due": "2026-02-06",
+      "decision_id": "P1-D3",
+      "evidence_lines": ["L115", "L116", "L117", "L263"]
+    },
+    {
+      "id": "P1-T2",
+      "title": "Set up the AWS staging environment: VPC, Postgres database and CI pipeline",
+      "assignee": "Bilal",
+      "due": "2026-02-13",
+      "decision_id": "P1-D2",
+      "evidence_lines": ["L087", "L088", "L089", "L265"]
+    },
+    {
+      "id": "P1-T3",
+      "title": "Shortlist and call candidate branch managers in Clifton and DHA",
+      "assignee": "Ayesha",
+      "due": "2026-02-09",
+      "decision_id": "P1-D4",
+      "evidence_lines": ["L162", "L164", "L277"]
+    },
+    {
+      "id": "P1-T4",
+      "title": "Create low-fidelity wireframes for the browse, menu, cart and checkout flow",
+      "assignee": "Sana",
+      "due": "2026-02-11",
+      "decision_id": "P1-D1",
+      "evidence_lines": ["L225", "L227", "L229", "L230", "L275"]
+    },
+    {
+      "id": "P1-T5",
+      "title": "Set up the Flutter project skeleton, navigation and Android CI build",
+      "assignee": "Hamza",
+      "due": "2026-02-11",
+      "decision_id": "P1-D1",
+      "evidence_lines": ["L094", "L095", "L273"]
+    }
+  ],
+  "task_updates": [],
+  "non_decisions": [
+    {
+      "lines": ["L021"],
+      "type": "status_report",
+      "note": "Reports that the contract was signed and the advance paid; nothing is decided."
+    },
+    {
+      "lines": ["L029", "L030"],
+      "type": "opinion",
+      "note": "Complaints that the client brief is vague and contradictory; no action is agreed."
+    },
+    {
+      "lines": ["L035", "L043"],
+      "type": "proposal",
+      "note": "Bilal raises going native Android with Kotlin but drops it himself; nobody adopts it."
+    },
+    {
+      "lines": ["L051", "L052"],
+      "type": "hypothetical",
+      "note": "Discusses what an iOS pilot would require if the client insisted; the client has not asked."
+    },
+    {
+      "lines": ["L055", "L056", "L057", "L058"],
+      "type": "proposal",
+      "note": "Sana suggests a basic rider screen; Ayesha declines it for the pilot and Sana parks it."
+    },
+    {
+      "lines": ["L063", "L064", "L065", "L066"],
+      "type": "rejected",
+      "note": "Running the whole backend on Firebase is rejected as too expensive at scale."
+    },
+    {
+      "lines": ["L091", "L092"],
+      "type": "tentative",
+      "note": "Hamza floats a serverless API; Bilal pushes it to maybe after the pilot."
+    },
+    {
+      "lines": ["L105", "L106"],
+      "type": "question",
+      "note": "Sana asks whether Easypaisa will be supported; the answer is only 'eventually, probably'."
+    },
+    {
+      "lines": ["L107"],
+      "type": "postponed",
+      "note": "The Easypaisa decision is explicitly deferred until JazzCash is working."
+    },
+    {
+      "lines": ["L157", "L158"],
+      "type": "hypothetical",
+      "note": "Adding the other seven restaurants after Eid depends on the pilot going well and on the client."
+    },
+    {
+      "lines": ["L178", "L179"],
+      "type": "tentative",
+      "note": "Caching address lookups is suggested, but Bilal wants to see real costs first."
+    },
+    {
+      "lines": ["L202", "L203", "L204", "L205"],
+      "type": "rejected",
+      "note": "Using Roman Urdu instead of Urdu script is proposed and rejected."
+    },
+    {
+      "lines": ["L216", "L217", "L218"],
+      "type": "tentative",
+      "note": "Dark mode is left as a 'maybe' and is not a priority."
+    },
+    {
+      "lines": ["L219", "L223"],
+      "type": "status_report",
+      "note": "Sana reports that the mood board and draft palette are done and uploaded."
+    },
+    {
+      "lines": ["L234", "L235", "L236", "L237", "L238"],
+      "type": "postponed",
+      "note": "Hamza asks whether to use Twilio for OTP; the vendor choice is deferred to next Monday."
+    },
+    {
+      "lines": ["L282", "L284"],
+      "type": "postponed",
+      "note": "Concern about shorter Ramadan working hours is acknowledged but left for later."
+    }
+  ]
+}

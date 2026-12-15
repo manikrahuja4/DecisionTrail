@@ -1,0 +1,29 @@
+[00:00:04.000] Ayesha: Right, it's the third of February, LMS plugin kick-off. Dr. Kamal, thanks for joining.
+[00:00:09.785] Dr. Kamal: My pleasure. I've been waiting for this for a year.
+[00:00:14.031] Ayesha: So, how do we get the quiz data out of Moodle? Usman?
+[00:00:19.046] Usman: The university won't let us touch the database directly. So the REST API is the only option.
+[00:00:25.985] Ayesha: OK, we'll integrate through the Moodle REST API. Usman, can you take it, by the seventeenth?
+[00:00:32.538] Usman: Yes, I'll take it. But IT has to approve API access first.
+[00:00:37.554] Ayesha: I'll send them the request today.
+[00:00:40.262] Usman: I also need them to generate API keys for us.
+[00:00:44.508] Fatima: Is the API fast enough for big courses?
+[00:00:47.985] Usman: Should be, we only pull once a night.
+[00:00:51.462] Ayesha: Then the main feature, the quiz analytics dashboard. Fatima, that's yours, and it needs the API first.
+[00:00:58.400] Fatima: Sure. Third of March is doable if the API is ready by mid-February.
+[00:01:03.800] Dr. Kamal: I mostly want to see which questions everyone gets wrong.
+[00:01:08.046] Fatima: That will be the first chart.
+[00:01:10.754] Dr. Kamal: What about logging in with our university accounts? Students hate new passwords.
+[00:01:15.769] Ayesha: Single sign-on. Yes, we should do it, someone should look into SSO with the IT department.
+[00:01:22.323] Usman: Yeah, agreed, we'll sort it out.
+[00:01:25.031] Dr. Kamal: The exam office also asked for grades in Excel.
+[00:01:28.892] Usman: I can export grades as CSV, that opens in Excel. By the twenty-fourth.
+[00:01:34.292] Ayesha: Good, CSV export, Usman.
+[00:01:36.231] Fatima: Students in the feedback form asked for dark mode.
+[00:01:40.092] Ayesha: Fine, add a dark mode, Fatima, no rush.
+[00:01:43.569] Fatima: OK.
+[00:01:44.769] Dr. Kamal: Before the whole faculty uses this, I'd like to try it on one of my own courses.
+[00:01:51.708] Ayesha: A pilot with one course. Dr. Kamal, you'll run it, around the tenth of March, after the dashboard?
+[00:01:59.031] Dr. Kamal: Yes, I'll use my second-year databases course.
+[00:02:02.123] Usman: Is the cafeteria still closed, by the way?
+[00:02:05.600] Fatima: Until Thursday, apparently.
+[00:02:07.154] Ayesha: OK, I think that's it. Thanks everyone.

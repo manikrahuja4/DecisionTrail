@@ -1,0 +1,2 @@
+﻿decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+TS3005a.D01,TS3005,TS3005a,1,train,TS3005a.rdhillon.s.9,262,1,789.62,The production cost will be 12.50 Euro maximum.,,,,,,,,HA,

@@ -1,0 +1,13 @@
+[00:00:04.000] Hamza: Twenty-fourth of March. Danish?
+[00:00:05.938] Danish: The map tiles for the city are cached now, so the map loads fast.
+[00:00:11.723] Hamza: Good. The live tracking itself?
+[00:00:14.046] Danish: Still working on it, the driver positions are next.
+[00:00:17.908] Sana: Bad news on check-in. The drivers' phones are too old to run the page, so we can't roll it out.
+[00:00:26.000] Rabia: Most of them have very cheap Android phones.
+[00:00:29.477] Hamza: OK, that's blocked for now. Let's think about it.
+[00:00:33.338] Sana: And ratings, can we push them to after launch? Nobody needs them on day one.
+[00:00:39.508] Hamza: Yes, ratings move to after launch.
+[00:00:42.215] Sana: Thanks.
+[00:00:43.415] Rabia: The drivers want a WhatsApp group for updates.
+[00:00:46.892] Hamza: Fine, set one up.
+[00:00:48.831] Hamza: OK, thanks everyone.

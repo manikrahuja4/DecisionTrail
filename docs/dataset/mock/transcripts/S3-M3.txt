@@ -1,0 +1,13 @@
+[00:00:04.000] Omar: Sixteenth of March. Ali?
+[00:00:05.938] Ali: The supplier cancelled the order completely, so we can't install anything this week.
+[00:00:11.338] Mehwish: Are you serious? After a whole week?
+[00:00:14.431] Ali: I'm looking for another supplier, but nothing is confirmed.
+[00:00:18.292] Omar: OK, printers are blocked then. Keep looking.
+[00:00:21.385] Zara: Better news, offline payments are finished, we tested it with the router unplugged.
+[00:00:26.785] Omar: Excellent. So that's done.
+[00:00:28.723] Mehwish: About loyalty points. Honestly, my customers don't care, let's forget it.
+[00:00:33.354] Omar: OK, we drop the loyalty programme.
+[00:00:36.062] Zara: Fine with me.
+[00:00:37.615] Ali: Does anyone have the supplier list from the old project?
+[00:00:41.862] Zara: I think it's in the shared folder.
+[00:00:44.954] Omar: OK, thanks everyone.

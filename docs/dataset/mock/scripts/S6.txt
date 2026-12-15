@@ -1,0 +1,67 @@
+@scenario S6 | E-commerce checkout redesign | validation
+@persona Kashif | project manager
+@persona Maryam | UX designer
+@persona Talha | backend developer
+@persona Aiman | marketing lead
+@decision S6-D01 | Redesign checkout as a single page | owner=Maryam | deadline=2026-04-24 | reason=most customers drop off on the third checkout step
+@decision S6-D02 | Add JazzCash and Easypaisa payments | owner=Talha | deadline=2026-04-30 | reason=many customers have no card | deps=payment provider contract
+@decision S6-D03 | Allow guest checkout without an account | owner=Unassigned | deps=S6-D01
+@decision S6-D04 | Show a discount banner on the cart page | owner=Aiman
+@decision S6-D05 | A/B test the old checkout against the new one | owner=Aiman | deadline=2026-05-08 | deps=S6-D01
+@decision S6-D06 | Show the discount as a pop-up instead of a banner | owner=Aiman | reason=banners are ignored on mobile
+@task S6-T01 | Draw the one-page checkout wireframes | assignee=Maryam | decision=S6-D01
+
+== S6-M1 2026-04-06
+Kashif: OK, sixth of April, checkout redesign. Maryam, you had numbers?
+Maryam: Yes, most people drop off on the third checkout step. Three pages is too many.
+Kashif: So one-page checkout. Maryam, you own it, by the twenty-fourth? [D S6-D01]
+Maryam: Yes, I'll start with wireframes this week. [D S6-D01]
+Aiman: Customers also keep asking for JazzCash and Easypaisa, lots of them don't have cards.
+Talha: I can integrate both, but we need a signed contract with the payment provider.
+Kashif: OK, add JazzCash and Easypaisa, Talha, by the thirtieth. [D S6-D02]
+Talha: Sure, once the contract is signed. [D S6-D02]
+Maryam: What about people who don't want to make an account?
+Kashif: Guest checkout, yes. It needs the new page first. We'll decide who builds it later. [D S6-D03]
+Talha: Fine, we'll figure it out. [D S6-D03]
+Aiman: For the Eid sale I want a discount banner on the cart.
+Kashif: OK, a discount banner on the cart, Aiman. [D S6-D04]
+Aiman: Great. [D S6-D04]
+Aiman: And I'd like to A/B test the old checkout against the new one.
+Kashif: Good, A/B test, Aiman, after the new page is live, say the eighth of May. [D S6-D05]
+Aiman: Eighth of May works. [D S6-D05]
+Talha: Is the staging server still slow for everyone?
+Maryam: Very.
+Kashif: I'll raise it with IT. Thanks everyone.
+
+== S6-M2 2026-04-13
+Kashif: Thirteenth of April. Talha, payments?
+Talha: The provider contract might not be signed this month, their legal team is slow. [U S6-D02 risk]
+Kashif: Hmm, that puts the thirtieth at risk.
+Maryam: Wireframes are done, I shared them on Friday. [T S6-T01 completed]
+Kashif: Great, I saw them, they look clean.
+Maryam: Now the actual build.
+Aiman: About the banner. Our data says nobody sees banners on mobile.
+Aiman: Instead of a banner, let's show the discount as a pop-up.
+Kashif: OK, pop-up instead of the banner, Aiman. [U S6-D04 replacement new=S6-D06] [D S6-D06]
+Aiman: Thanks, I'll brief the designer. [D S6-D06]
+Talha: Quick update, I just got a message. Legal says the contract is fine, they'll sign tomorrow. [U S6-D02 progress resolved]
+Kashif: Brilliant, then payments are back on track.
+Maryam: Can we order lunch in today?
+Aiman: Biryani, please.
+Kashif: OK, thanks all.
+
+== S6-M3 2026-04-20
+Kashif: Twentieth of April. Maryam?
+Maryam: The one-page checkout needs another round of testing, I can't make the twenty-fourth.
+Kashif: Then let's move it to the fifth of May. [U S6-D01 postponement deadline=2026-05-05]
+Maryam: Thank you, that's safer.
+Aiman: About the A/B test. We don't have enough traffic outside the sale to get a real answer.
+Kashif: OK, let's drop the A/B test. [U S6-D05 cancellation]
+Aiman: Agreed.
+Kashif: Talha, you take guest checkout, it's mostly backend sessions anyway. [U S6-D03 change owner=Talha]
+Talha: OK, I'll do it.
+Aiman: The discount pop-up went live on Friday. [U S6-D06 completion]
+Kashif: Great, so that's done.
+Talha: Is anyone on leave next week?
+Maryam: Me, Thursday only.
+Kashif: OK, thanks everyone.

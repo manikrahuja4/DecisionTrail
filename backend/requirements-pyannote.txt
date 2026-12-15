@@ -1,0 +1,4 @@
+# Optional comparison back end: the original pyannote.audio 3.x PyTorch pipeline.
+# Its weights are gated: python scripts/download_diarization_model.py --backend pyannote (needs HF_TOKEN).
+-r requirements.txt
+pyannote.audio>=3.3,<4

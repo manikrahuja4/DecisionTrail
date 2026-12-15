@@ -1,0 +1,13 @@
+[00:00:04.000] Nadia: Eleventh of March. Faisal, scanners?
+[00:00:06.323] Faisal: The scanners are stuck in customs, so I can't start scanning at all.
+[00:00:11.723] Dr. Saeed: Customs again. It took a month last time.
+[00:00:15.200] Nadia: OK, that's blocked. Dr. Saeed, can the hospital push customs?
+[00:00:19.446] Dr. Saeed: I'll ask our procurement office.
+[00:00:21.769] Iqra: The expiry report is done, the first one went to the pharmacy yesterday.
+[00:00:27.169] Dr. Saeed: Yes, we found twelve expired boxes already.
+[00:00:30.262] Nadia: Great.
+[00:00:31.462] Nadia: About the ward app. Finance cut our budget, it's out of budget now, so we're cancelling the mobile app.
+[00:00:39.169] Faisal: Makes sense.
+[00:00:40.369] Iqra: Should the reports have the hospital logo?
+[00:00:43.462] Nadia: Doesn't matter for now.
+[00:00:45.400] Nadia: OK, thanks.

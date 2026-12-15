@@ -1,0 +1,45 @@
+event_id,decision_id,topic,meeting,status,decision_text,evidence_utts,AMI_ref,notes
+E01,D01,Selling price,ES2002a,APPROVED,The remote will sell for 25 Euro.,"ES2002a-0190, ES2002a-0271",AMI,
+E02,D02,Market,ES2002a,APPROVED,The remote will be sold on an international scale.,"ES2002a-0192, ES2002a-0214",AMI,Added 0192 (the actual statement); AMI linked 0214.
+E03,D03,Production cost limit,ES2002a,APPROVED,Production cost cannot exceed 12.50 Euro.,"ES2002a-0193, ES2002a-0199",AMI,
+E04,D03,Production cost limit,ES2002d,REAFFIRMED,Budget limit restated while reviewing the design.,ES2002d-0903,Ours,"Speaker says ""pounds"" instead of Euro; treat as reaffirmation of the budget limit."
+E05,D04,Teletext,ES2002b,APPROVED,The team will not work with teletext.,"ES2002b-0045, ES2002b-0048, ES2002b-0183",AMI,
+E06,D04,Teletext,ES2002c,REAFFIRMED,No teletext (recap of new requirements).,ES2002c-0061,Ours,
+E07,D05,Devices controlled,ES2002b,APPROVED,The remote will only control televisions.,"ES2002b-0049, ES2002b-0052, ES2002b-0184",AMI,
+E08,D05,Devices controlled,ES2002c,REAFFIRMED,TV only (recap of new requirements).,ES2002c-0061,Ours,
+E09,D06,Corporate colour & slogan,ES2002b,APPROVED,Corporate colour and slogan must be in the design.,"ES2002b-0053, ES2002b-0068",AMI,
+E10,D06,Corporate colour & slogan,ES2002c,REAFFIRMED,Corporate colour taken as yellow; slogan to go on the case.,"ES2002c-0284, ES2002c-0673, ES2002c-0939",Ours,Refines D06 with a concrete colour.
+E11,D06,Corporate colour & slogan,ES2002d,REAFFIRMED,Slogan and yellow colour kept in final design.,"ES2002d-0071, ES2002d-0175",Ours,
+E12,D07,Button functions,ES2002b,APPROVED,"Buttons: on/off, channel up/down, volume up/down, channel numbers.","ES2002b-0165, ES2002b-0170, ES2002b-0208, ES2002b-0850, ES2002b-0851",AMI,
+E13,D08,Look & usability,ES2002b,APPROVED,The remote has to look good and be easy to use.,"ES2002b-0360, ES2002b-0361, ES2002b-0991",AMI,
+E14,D09,Target users,ES2002b,APPROVED,Target users are aged 15 to 35.,"ES2002b-0509, ES2002b-0845, ES2002b-0846",AMI,
+E15,D10,Signal technology,ES2002b,APPROVED,The remote will use infra-red.,"ES2002b-0767, ES2002b-0768",AMI,
+E16,D11,Power source,ES2002b,APPROVED,The remote will use regular (non-rechargeable) batteries.,"ES2002b-0812, ES2002b-0832, ES2002b-0834",AMI,
+E17,D11,Power source,ES2002c,REAFFIRMED,Recap: non-rechargeable battery.,ES2002c-0059,Ours,
+E18,D11,Power source,ES2002c,REVISED,Kinetic power with a battery as backup.,"ES2002c-0766, ES2002c-0793",AMI,AMI lists this decision with no evidence link; evidence added by us.
+E19,D11,Power source,ES2002d,REAFFIRMED,Recap: kinetic power and battery.,ES2002d-0068,Ours,
+E20,D11,Power source,ES2002d,REVERTED,"No kinetic; battery only, because of cost.","ES2002d-0282, ES2002d-0287, ES2002d-0289, ES2002d-0290",AMI,Back to the meeting-b decision.
+E21,D12,Case shape,ES2002c,APPROVED,"The remote will be curvy, snowman-shaped.","ES2002c-0576, ES2002c-0580, ES2002c-0645, ES2002c-0646, ES2002c-0670",AMI,AMI lists curvy and snowman as two decisions; merged into one thread here.
+E22,D12,Case shape,ES2002d,REAFFIRMED,Recap: snowman shape.,ES2002d-0067,Ours,
+E23,D12,Case shape,ES2002d,REAFFIRMED,Case will be double-curved.,"ES2002d-0302, ES2002d-0304, ES2002d-0305",AMI,
+E24,D12,Case shape,ES2002d,PROPOSED,Make it single-curved to save cost.,ES2002d-0381,Ours,Not adopted; final design stayed double-curved.
+E25,D13,Talk-back function,ES2002c,APPROVED,No talk-back function.,"ES2002c-0726, ES2002c-0732, ES2002c-0733",AMI,
+E26,D13,Talk-back function,ES2002d,REAFFIRMED,Recap: no need for talk-back.,ES2002d-0067,Ours,
+E27,D14,Jog dial,ES2002c,PROPOSED,Use a jog dial.,"ES2002c-0857, ES2002c-0912",Ours,
+E28,D14,Jog dial,ES2002c,APPROVED,The remote will have a jog dial.,"ES2002c-0973, ES2002c-0974, ES2002c-0976",AMI,
+E29,D14,Jog dial,ES2002d,REAFFIRMED,"Jog dial kept, used for volume.","ES2002d-0070, ES2002d-0216, ES2002d-0217",Ours,
+E30,D15,Materials,ES2002c,APPROVED,Materials will be plastic and rubber.,"ES2002c-0398, ES2002c-0631, ES2002c-0991, ES2002c-1001",AMI,
+E31,D15,Materials,ES2002d,REVISED,Skip the rubber; plastic only.,"ES2002d-0308, ES2002d-0309, ES2002d-0310, ES2002d-1284",Ours,AMI meeting-d summary does not list this change.
+E32,D16,Case feel,ES2002c,APPROVED,"Case will have a soft, fruit-like feel.","ES2002c-1001, ES2002c-1002, ES2002c-1003",AMI,
+E33,D17,LCD display,ES2002c,APPROVED,No LCD display.,"ES2002c-0715, ES2002c-0720",AMI,AMI lists this decision with no evidence link; evidence added by us.
+E34,D17,LCD display,ES2002d,REAFFIRMED,Recap: no LCD display.,ES2002d-0067,Ours,
+E35,D17,LCD display,ES2002d,REOPENED,UI designer brings back a basic LCD screen.,"ES2002d-0086, ES2002d-0087, ES2002d-0216",Ours,Contradicts the meeting-c decision.
+E36,D17,LCD display,ES2002d,REVERTED,Remove the LCD to cut cost; back to no LCD.,"ES2002d-0389, ES2002d-0404, ES2002d-0405, ES2002d-0484",AMI,
+E37,D18,Feedback display location,ES2002d,APPROVED,Feedback shown on the TV instead of the remote.,"ES2002d-0391, ES2002d-0397, ES2002d-0485",AMI,
+E38,D19,Chip,ES2002d,APPROVED,Use an advanced chip.,"ES2002d-0294, ES2002d-0295, ES2002d-0296",Ours,
+E39,D19,Chip,ES2002d,REVISED,Advanced chip removed; regular chip.,"ES2002d-0406, ES2002d-0408, ES2002d-0409, ES2002d-0410",AMI,
+E40,D20,Button type,ES2002c,APPROVED,The remote will have rubber buttons.,"ES2002c-0805, ES2002c-0807",AMI,
+E41,D20,Button type,ES2002d,REAFFIRMED,Recap: rubber buttons.,ES2002d-0068,Ours,
+E42,D20,Button type,ES2002d,REVISED,Push buttons; rubber skipped.,"ES2002d-0310, ES2002d-0329, ES2002d-0331, ES2002d-0334",AMI,
+E43,D21,Button shape,ES2002d,APPROVED,Buttons will be square.,"ES2002d-0557, ES2002d-0558, ES2002d-0559",AMI,
+E44,D22,Button colour,ES2002d,APPROVED,Buttons will be normal coloured (cost cut).,"ES2002d-0457, ES2002d-0459",AMI,

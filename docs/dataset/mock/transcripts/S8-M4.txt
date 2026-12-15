@@ -1,0 +1,11 @@
+[00:00:04.000] Zainab: Twenty-fifth of May. Komal?
+[00:00:05.938] Komal: Currencies work, but the rates update only once a day, so some invoices might be wrong.
+[00:00:12.492] Shahid: That matters, the dollar moves a lot.
+[00:00:15.585] Zainab: OK, that's a risk, let's think about it.
+[00:00:19.062] Zainab: On tax, the new FBR rules come out in June, so let's push the tax calculation to the fifth of June.
+[00:00:27.538] Shahid: That's sensible.
+[00:00:28.738] Komal: Automatic emails are done, every new invoice goes to the client by email.
+[00:00:34.138] Zainab: Excellent, that's finished.
+[00:00:35.692] Asad: Should we launch on a Monday?
+[00:00:38.400] Zainab: Let's decide next week.
+[00:00:40.338] Zainab: Thanks everyone.

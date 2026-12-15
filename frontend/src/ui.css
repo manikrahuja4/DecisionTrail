@@ -1,0 +1,276 @@
+/*
+  Consistency layer. Loaded after every other stylesheet and scoped to #root .app-shell so it
+  wins over the older page-specific rules: one size, border, radius and font for every form
+  control, one spacing rhythm for forms and filter bars, and fixes for gaps found in a UI audit.
+*/
+#root .app-shell {
+  --control-h: 38px;
+  --control-border: #d8e1d1;
+  --control-border-hover: #c3d0b9;
+  --control-focus: #5f8a4f;
+  --control-radius: 8px;
+  --control-bg: #fff;
+  --control-text: #233630;
+  --control-placeholder: #9aa69a;
+  --control-font: 13px;
+  --gap: 16px;
+}
+
+/* ---------- Text inputs, selects, textareas ---------- */
+#root .app-shell :is(select, textarea, input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]):not([type=hidden])):not(:is(.search, .transcript-search, .command-input, .workspace-search-trigger) *) {
+  font-family: inherit;
+  font-size: var(--control-font);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--control-text);
+  background-color: var(--control-bg);
+  border: 1px solid var(--control-border);
+  border-radius: var(--control-radius);
+  padding: 0 12px;
+  min-height: var(--control-h);
+  height: var(--control-h);
+  max-width: 100%;
+  box-shadow: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+/* The control rule above has a long selector (high specificity), so textareas override it explicitly. */
+#root .app-shell textarea:not(:is(.search, .transcript-search, .command-input) *) {
+  height: auto !important;
+  min-height: 88px !important;
+  padding: 9px 12px !important;
+  line-height: 1.55;
+  resize: vertical;
+}
+#root .app-shell :is(select, textarea, input):not([type=checkbox]):not([type=radio]):hover:not(:disabled):not(:focus):not(:is(.search, .transcript-search, .command-input, .workspace-search-trigger) *) {
+  border-color: var(--control-border-hover);
+}
+#root .app-shell :is(select, textarea, input):not([type=checkbox]):not([type=radio]):focus-visible:not(:is(.search, .transcript-search, .command-input, .workspace-search-trigger) *) {
+  outline: none;
+  border-color: var(--control-focus);
+  box-shadow: 0 0 0 3px #5f8a4f26;
+}
+#root .app-shell :is(select, textarea, input):disabled { background-color: #f4f6f1; color: #8b968a; cursor: not-allowed; }
+#root .app-shell :is(input, textarea)::placeholder { color: var(--control-placeholder); opacity: 1; }
+#root .app-shell input[readonly] { background-color: #f7f9f4; color: #6f7d70; }
+
+/* One chevron for every select instead of the browser default. */
+#root .app-shell select:not([multiple]) {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 34px !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23617561' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+#root .app-shell select:disabled { cursor: not-allowed; }
+
+/* Date inputs: same box, quieter calendar icon. */
+#root .app-shell input[type=date] { min-width: 150px; padding-right: 10px; }
+#root .app-shell input[type=date]::-webkit-calendar-picker-indicator { opacity: .55; cursor: pointer; }
+#root .app-shell input[type=date]::-webkit-calendar-picker-indicator:hover { opacity: .9; }
+
+/* File inputs look like the rest of the form, with a secondary-style button. */
+#root .app-shell input[type=file] {
+  width: 100%;
+  font: inherit;
+  font-size: var(--control-font);
+  color: #6f7d70;
+  background: #fafbf7;
+  border: 1px dashed #cfdac6;
+  border-radius: var(--control-radius);
+  padding: 6px;
+  cursor: pointer;
+}
+#root .app-shell input[type=file]::file-selector-button {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 550;
+  color: #42613e;
+  background: #fff;
+  border: 1px solid #dce3d8;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+#root .app-shell input[type=file]::file-selector-button:hover { background: #f5f8f0; }
+
+/* Checkboxes and radios in the brand colour, one size. */
+#root .app-shell :is(input[type=checkbox], input[type=radio]) {
+  accent-color: #215b46;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+#root .app-shell .checkbox-label { gap: 8px; font-size: 13px; color: #445a47; cursor: pointer; line-height: 1.4; }
+
+/* Search fields with an icon: same height and border as other controls. */
+#root .app-shell label.search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: var(--control-h);
+  height: var(--control-h);
+  padding: 0 12px;
+  border: 1px solid var(--control-border);
+  border-radius: var(--control-radius);
+  background: #fff;
+  color: #8a988a;
+  transition: border-color .15s, box-shadow .15s;
+}
+#root .app-shell label.search:focus-within { border-color: var(--control-focus); box-shadow: 0 0 0 3px #5f8a4f26; }
+#root .app-shell label.search input { border: 0; outline: 0; background: transparent; font-size: var(--control-font); color: var(--control-text); flex: 1; min-width: 0; height: 100%; padding: 0; }
+
+/* ---------- Form layout ---------- */
+#root .app-shell .preview-form { display: grid; gap: var(--gap); }
+#root .app-shell .preview-form label,
+#root .app-shell .review-reason { gap: 7px; font-size: 12.5px; font-weight: 550; color: #3f5741; }
+#root .app-shell .preview-form label > small,
+#root .app-shell .field-optional,
+#root .app-shell .preview-form legend small { font-size: 11px; font-weight: 400; color: #98a58f; margin-left: 4px; }
+#root .app-shell .preview-form label > :is(input, select, textarea) { width: 100%; }
+#root .app-shell .preview-form label.checkbox-label { font-weight: 400; color: #445a47; }
+#root .app-shell .form-two { gap: var(--gap); }
+#root .app-shell .form-two > * { min-width: 0; }
+#root .app-shell .label-row { display: inline-flex; align-items: center; gap: 2px; }
+#root .app-shell .label-row .help-tip { margin-left: 5px; }
+
+/* Dialog forms built from field-label + control pairs had no space between fields. */
+#root .app-shell .field-label { font-size: 12.5px; font-weight: 550; color: #3f5741; margin: 0 0 7px; }
+#root .app-shell form :is(input, select, textarea, .form-two, .field-help, .form-explanation, .drop-zone, .dropzone) + :is(.field-label, .form-two) { margin-top: var(--gap); }
+#root .app-shell .form-two > div > .field-label { margin-top: 0; }
+#root .app-shell .form-two > div > :is(input, select) { width: 100%; }
+#root .app-shell .field-help,
+#root .app-shell .form-explanation { font-size: 11.5px; line-height: 1.55; color: #869385; margin: 6px 0 0; }
+#root .app-shell .dialog-heading { margin-bottom: 18px; }
+#root .app-shell .dialog-heading + .dialog-description { margin-top: -10px; }
+#root .app-shell .dialog-description { margin-bottom: 18px; }
+#root .app-shell .dialog-actions { gap: 10px; }
+
+/* Fieldset (related meetings) matches the other fields. */
+#root .app-shell .meeting-picker { border: 1px solid var(--control-border); border-radius: var(--control-radius); padding: 10px 14px 12px; margin: 0; gap: 8px; }
+#root .app-shell .meeting-picker legend { font-size: 12.5px; font-weight: 550; color: #3f5741; padding: 0 6px; }
+
+/* ---------- Filter bars ---------- */
+#root .app-shell .product-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 18px 20px 12px; }
+#root .app-shell .product-filters > label.search { flex: 1 1 260px; }
+#root .app-shell .product-filters > select { flex: 0 0 auto; width: auto; min-width: 150px; }
+#root .app-shell .product-filters .checkbox-label { margin-left: 4px; }
+
+/* Status filter: pill toggles instead of bare text. */
+#root .app-shell .status-filter { gap: 8px; padding: 0 20px 12px; }
+#root .app-shell .status-filter .filter {
+  font-size: 12px;
+  font-weight: 500;
+  color: #5c6f5e;
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 999px;
+  padding: 5px 12px;
+  line-height: 1.3;
+  transition: background .15s, border-color .15s, color .15s;
+}
+#root .app-shell .status-filter .filter:hover { background: #f3f7ee; border-color: var(--control-border-hover); }
+#root .app-shell .status-filter .filter.active { background: #215b46; border-color: #215b46; color: #fff; font-weight: 550; }
+
+/* Date range row: grouped on the left, count on the right. */
+#root .app-shell .register-subfilters { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 12px 18px; padding: 0 20px 16px; font-size: 12px; color: #6f7d70; }
+#root .app-shell .register-subfilters label { gap: 8px; font-size: 12px; color: #6f7d70; }
+#root .app-shell .register-subfilters :is(select, input) { width: auto; margin: 0; }
+#root .app-shell .register-subfilters > span:last-child { margin-left: auto; font-size: 12px; color: #8a978a; }
+
+/* Graph filters and the record picker. */
+#root .app-shell .graph-filters { border-bottom: 1px solid var(--line, #e3e8e1); }
+#root .app-shell .graph-filters select { min-width: 140px; max-width: 220px; }
+#root .app-shell .graph-filters .subtle-chip select { min-width: 0; height: 28px; min-height: 28px; margin-left: 6px; }
+#root .app-shell .graph-record-picker { display: flex; align-items: center; gap: 12px; padding: 12px 20px; font-size: 12.5px; font-weight: 550; color: #3f5741; border-top: 1px solid var(--line, #e3e8e1); }
+#root .app-shell .graph-record-picker > span { white-space: nowrap; }
+#root .app-shell .graph-record-picker select { flex: 1; max-width: 560px; }
+
+/* ---------- Layout gaps ---------- */
+/* Overview: rows of panels touched each other vertically. */
+#root .app-shell .overview-work-grid + .overview-work-grid { margin-top: 20px; }
+#root .app-shell .overview-work-grid { align-items: stretch; }
+#root .app-shell .overview-work-grid .settings-rows.padded-panel { padding-top: 6px; }
+#root .app-shell .overview-work-grid > .panel > p.caption.padded-panel { padding: 22px 24px; }
+
+/* Panels that held a select bar flush against their top border. */
+#root .app-shell .review-layout { margin-top: 0; }
+#root .app-shell .panel > .product-filters:first-child { border-bottom: 1px solid var(--line, #e3e8e1); padding-bottom: 16px; }
+#root .app-shell .panel > .product-filters:first-child + .status-filter { padding-top: 14px; }
+
+/* Settings forms: buttons row aligned, captions centred on buttons. */
+#root .app-shell .form-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+#root .app-shell .form-buttons > .caption { margin: 0; }
+
+/* Alerts: compact rows, pill sits after the title, actions on one line. */
+#root .app-shell .alert-list > article { padding: 18px 22px; gap: 16px; }
+#root .app-shell .alert-title { justify-content: flex-start; gap: 10px; }
+#root .app-shell .alert-title h3 { flex: 0 1 auto; }
+#root .app-shell .alert-title .unread-dot { margin-left: auto; }
+#root .app-shell .alert-list p { margin: 6px 0 8px; font-size: 12.5px; line-height: 1.6; }
+#root .app-shell .alert-list .evidence-meta { margin-bottom: 10px; }
+#root .app-shell .alert-list .text-action { margin-top: 0; }
+#root .app-shell .alert-list .form-buttons { gap: 6px 18px; }
+
+/* Collapsible history uses the same chevron language as the rest of the app. */
+#root .app-shell details.decision-history > summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 550; color: #42613e; }
+#root .app-shell details.decision-history > summary::-webkit-details-marker { display: none; }
+#root .app-shell details.decision-history > summary::before {
+  content: '';
+  width: 12px; height: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2342613e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E") center / 12px no-repeat;
+  transition: transform .15s;
+}
+#root .app-shell details.decision-history[open] > summary::before { transform: rotate(90deg); }
+
+/* Meeting decision cards: same title weight and size as other record lists. */
+#root .app-shell .meeting-decision-heading h3 { font-size: 14px; font-weight: 600; line-height: 1.45; }
+
+/* Cross-meeting summary tiles match the overview metric tiles (label above number). */
+#root .app-shell .linking-summary div { display: flex; flex-direction: column-reverse; gap: 6px; padding: 14px 16px; border-radius: 10px; background: #fff; }
+#root .app-shell .linking-summary span { font-size: 12px; text-transform: none; letter-spacing: 0; color: #7a877b; }
+#root .app-shell .linking-summary strong { font-size: 24px; font-weight: 500; color: #233630; }
+
+/* Review context: speaker names were printed twice when the transcript already had them. */
+#root .app-shell .review-context { padding: 12px 14px; }
+#root .app-shell .review-context p { display: flex; gap: 8px; align-items: baseline; padding: 2px 6px; }
+#root .app-shell .review-context .timestamp { flex: 0 0 auto; margin: 0; font-variant-numeric: tabular-nums; }
+#root .app-shell .review-detail > label,
+#root .app-shell .review-detail > .form-two { margin-top: var(--gap); }
+
+/* Speaker page: card titles in sentence case like every other card. */
+#root .app-shell .speaker-editor-title { font-size: 14px; font-weight: 600; color: #233630; margin: 0; }
+
+@media (max-width: 760px) {
+  #root .app-shell .product-filters > select,
+  #root .app-shell .graph-filters select { flex: 1 1 140px; max-width: none; }
+  #root .app-shell .register-subfilters > span:last-child { margin-left: 0; }
+  #root .app-shell input[type=date] { min-width: 0; }
+  #root .app-shell .graph-record-picker { flex-direction: column; align-items: stretch; }
+}
+#root .app-shell .review-open-transcript { margin-top: 8px; }
+
+/* Labels with an "optional" hint: hint sits beside the label text, the control below both. */
+#root .app-shell .preview-form label:not(.checkbox-label) { display: grid; grid-template-columns: auto 1fr; column-gap: 6px; row-gap: 7px; align-items: baseline; }
+#root .app-shell .preview-form label:not(.checkbox-label) > :not(small):not(.help-tip):not(.label-row) { grid-column: 1 / -1; }
+#root .app-shell .preview-form label:not(.checkbox-label) > small { margin-left: 0; }
+
+/* Review detail: space between the evidence box, the record link and the form. */
+#root .app-shell .review-detail > .text-action { margin-top: 4px; }
+#root .app-shell .review-detail > .preview-form { margin-top: 18px; }
+
+/* Overview alert list: status pill stays on one line. */
+#root .app-shell .compact-alerts .state-pill { flex-direction: row; flex-shrink: 0; gap: 5px; white-space: nowrap; }
+#root .app-shell .alert-list .form-buttons { margin-top: 0; }
+#root .app-shell .alert-list .evidence-meta { margin-top: 0; }
+
+/* Speaker tab: status bars are cards like the rest of the page; the "no labels yet" note is compact. */
+#root .app-shell .speaker-workspace > .local-extraction { border: 1px solid var(--line, #e3e8e1); border-radius: 10px; background: #fff; }
+#root .app-shell .speaker-empty { min-height: 0; padding: 26px 20px; border: 1px dashed #d8e1d1; border-radius: 10px; background: #fbfcf8; }
+#root .app-shell .meeting-decision-empty { min-height: 0; }

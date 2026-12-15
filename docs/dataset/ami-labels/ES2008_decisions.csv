@@ -1,0 +1,34 @@
+decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+ES2008a.D01,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.12,162,1,455.49,The remote will be sold for 25 Euro.,PM,,,,,,Active,CLAUDE,owner inferred (PM owns finance)
+ES2008a.D02,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.13,162,1,455.49,The profit aim is fifteen million Euro.,PM,,,ES2008a.D01,,,Active,CLAUDE,owner inferred
+ES2008a.D03,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.14,163,1,463.13,The remote will be sold on an international scale.,Unassigned,,"the product is for television, an international market",,,,Active,CLAUDE,
+ES2008a.D04,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.15,165,1,471.89,The maximum production cost for the remote is 12.50 Euro.,PM,,needed to reach the profit aim,ES2008a.D02,,,Active,CLAUDE,owner inferred
+ES2008a.D05,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.16,260,1,761.49,"One remote will contain main functions such as on, off, channel changing, and volume.",UI,,everyday functions only,,,,Active,CLAUDE,tentative; owner inferred
+ES2008a.D06,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.17,257,1,752.48,An additional remote will contain special functions.,UI,,complicated functions are not needed every day,,,,Superseded,CLAUDE,superseded by ES2008b.D09
+ES2008b.D01,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.14,425;426,2,1278.78,The team will not work with teletext.,Unassigned,,teletext has been taken over by the internet,,,,Active,CLAUDE,requirement from management
+ES2008b.D02,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.15,471,1,1365.34,The remote will be used only with televisions.,Unassigned,,otherwise the project becomes too complex,,,,Active,CLAUDE,requirement from management; answers ES2008a.A01
+ES2008b.D03,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.16,477;479,2,1379.89,The corporate image must be recognizable on the remote.,Unassigned,,,,,,Active,CLAUDE,requirement from management; carried out by ES2008d.D03/D04
+ES2008b.D04,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.17,644,1,1709.28,The team's design will focus on simplicity and fashion.,Unassigned,,,,,,Active,CLAUDE,
+ES2008b.D05,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.18,644;725;728;736;748,5,1709.28,"Rather than define a specific target group by age, the team will define objectives such as fashion and simplicity instead.",ME,,the product appeals across a broad range of ages,ES2008b.D04,,,Active,CLAUDE,owner inferred (marketing); restated in ES2008c.D01
+ES2008b.D06,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.19,782,1,1951.13,The remote will contain a function to aid in its recovery when lost.,UI,,,,,,Superseded,CLAUDE,superseded by ES2008d.D02
+ES2008b.D07,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.20,785,1,1956.28,The remote will have large buttons for essential functions.,UI,,,,,,Active,CLAUDE,owner inferred
+ES2008b.D08,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.21,789,1,1972.47,The remote will have a possibility to get extra functions.,UI,,,,,,Active,CLAUDE,owner inferred
+ES2008b.D09,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.22,601;602;603;620;792,5,1640.19,"The buttons for extra, infrequently used functions will be hidden in the design in some manner.",UI,,people who never use the extra buttons never have to see them,ES2008b.D08,ES2008a.D06,replacement,Active,CLAUDE,owner inferred
+ES2008b.D10,ES2008,ES2008b,2,train,ES2008b.rdhillon_cc.s.23,829;847,2,2055.75,The remote will have a charging station.,ID,,the chip needs energy,,,,Superseded,CLAUDE,owner inferred; superseded by ES2008c.D02 (kinetic battery)
+ES2008c.D01,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.12,24,1,96.46,The target group comprises of individuals who can afford the product.,ME,,international appeal,,ES2008b.D05,change,Active,CLAUDE,owner inferred
+ES2008c.D02,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.13,631;632;817,3,1614.21,The remote will use a kinetic battery.,ID,,,,ES2008b.D10,replacement,Active,CLAUDE,owner inferred; noted as expensive in ES2008d (839)
+ES2008c.D03,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.14,740;753;828,3,1828.53,The remote will have a latex case.,ID,,spongy materials are in fashion,,,,Active,CLAUDE,owner inferred; restated as rubber in ES2008d.D08
+ES2008c.D04,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.15,771,1,1880.19,The remote will be made in fruity colors.,ID,,fruit-and-vegetable fashion trend,,,,Active,CLAUDE,owner inferred
+ES2008c.D05,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.16,,0,,The remote will have some sort of a curved case.,ID,,,,,,Active,CLAUDE,no selected evidence utterance; narrowed in ES2008d.D07
+ES2008c.D06,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.17,797;832,2,1919.82,The remote will have pushbuttons.,UI,,keep costs down; allows a simple chip,ES2008c.D08,,,Active,CLAUDE,owner inferred
+ES2008c.D07,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.18,840;853;859,3,2013.72,"The remote will have a power button, volume buttons, channel preset buttons, and a menu button.",UI,,,ES2008c.D06,,,Active,CLAUDE,owner inferred
+ES2008c.D08,ES2008,ES2008c,3,train,ES2008c.rdhillon.s.19,885;886,2,2078.16,The remote will have a simple chip.,ID,,,,,,Active,CLAUDE,owner inferred
+ES2008d.D01,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.11,259;260;262;264;304,5,610.08,The remote will resemble the potato prototype.,Unassigned,,simplicity of the buttons,,,,Active,CLAUDE,
+ES2008d.D02,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.12,177;179;180,3,479.65,There will be no feature to help find the remote when it is misplaced; instead the remote will be in a bright color to address this issue.,Unassigned,,bright designs stand out,,ES2008b.D06,replacement,Active,CLAUDE,
+ES2008d.D03,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.13,471;637;640,3,962.34,The corporate logo will be on the remote.,ID,,corporate image requirement,ES2008b.D03,,,Active,CLAUDE,owner inferred
+ES2008d.D04,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.14,465,1,948.83,One of the color concepts for the remote will contain the corporate colors.,ID,,corporate image requirement,ES2008b.D03,,,Active,CLAUDE,owner inferred
+ES2008d.D05,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.15,742,1,1400.61,The remote will have six buttons.,UI,,,,,,Active,CLAUDE,owner inferred
+ES2008d.D06,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.16,820,1,1476.82,The buttons will all be one color.,ID,,reduce cost,,,,Active,CLAUDE,owner inferred
+ES2008d.D07,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.17,828;834,2,1489.61,The case will be single curve.,ID,,,,ES2008c.D05,change,Active,CLAUDE,owner inferred
+ES2008d.D08,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.18,841,1,1512.22,The case will be made of rubber.,ID,,,,ES2008c.D03,no_relation,Active,CLAUDE,owner inferred
+ES2008d.D09,ES2008,ES2008d,4,train,ES2008d.rdhillon.s.19,842,1,1513.62,The case will have a special color.,ID,,,,,,Active,CLAUDE,owner inferred

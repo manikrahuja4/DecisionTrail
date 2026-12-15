@@ -104,17 +104,48 @@ def test_csrf_and_host_protection(app):
         assert client.post('/api/auth/logout', headers={'Origin':'http://127.0.0.1:8000'}).status_code == 200
 
 
-def test_login_rate_limit_persists(app):
+def test_account_locks_after_five_failed_logins_and_lock_persists(app):
+    """SRS REQ-4: 5 failed logins lock the account for 15 minutes, even with the right password."""
     with client_for(app) as client:
         register(client)
-        for _ in range(10):
+        client.post('/api/auth/logout')
+        for _ in range(4):
             assert client.post('/api/auth/login', json={'email':'owner@example.com','password':'wrong'}).status_code == 401
+        locked = client.post('/api/auth/login', json={'email':'owner@example.com','password':'wrong'})
+        assert locked.status_code == 423 and '15 minutes' in locked.json()['detail']
+        assert client.post('/api/auth/login', json={'email':'owner@example.com','password':'a-long-test-passphrase'}).status_code == 423
+        another_app = create_app(app.state.store.path.parent)
+        with client_for(another_app) as again:
+            assert again.post('/api/auth/login', json={'email':'owner@example.com','password':'a-long-test-passphrase'}).status_code == 423
+        with app.state.store.connection() as db:
+            db.execute("UPDATE account_locks SET locked_until=1")
+        assert client.post('/api/auth/login', json={'email':'owner@example.com','password':'a-long-test-passphrase'}).status_code == 200
+
+
+def test_login_rate_limit_per_address_persists(app):
+    with client_for(app) as client:
+        register(client)
+        for index in range(30):
+            response = client.post('/api/auth/login', json={'email':f'nobody{index}@example.com','password':'wrong'})
+            assert response.status_code == 401
         response = client.post('/api/auth/login', json={'email':'owner@example.com','password':'wrong'})
         assert response.status_code == 429
         assert 'retry-after' in response.headers
         another_app = create_app(app.state.store.path.parent)
         with client_for(another_app) as again:
             assert again.post('/api/auth/login', json={'email':'owner@example.com','password':'wrong'}).status_code == 429
+
+
+def test_idle_session_expires_after_inactivity_but_background_polls_do_not_extend_it(app):
+    with client_for(app) as client:
+        register(client)
+        assert client.get('/api/auth/me').status_code == 200
+        with app.state.store.connection() as db:
+            db.execute("UPDATE sessions SET last_seen=last_seen-1700")
+        assert client.get('/api/health', headers={'X-DecisionTrail-Background': '1'}).status_code == 200
+        with app.state.store.connection() as db:
+            db.execute("UPDATE sessions SET last_seen=last_seen-200")
+        assert client.get('/api/auth/me').status_code == 401
 
 
 def test_password_rules_salts_and_duplicate_accounts(app):

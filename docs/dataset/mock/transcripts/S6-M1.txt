@@ -1,0 +1,20 @@
+[00:00:04.000] Kashif: OK, sixth of April, checkout redesign. Maryam, you had numbers?
+[00:00:08.246] Maryam: Yes, most people drop off on the third checkout step. Three pages is too many.
+[00:00:14.415] Kashif: So one-page checkout. Maryam, you own it, by the twenty-fourth?
+[00:00:18.662] Maryam: Yes, I'll start with wireframes this week.
+[00:00:21.754] Aiman: Customers also keep asking for JazzCash and Easypaisa, lots of them don't have cards.
+[00:00:27.538] Talha: I can integrate both, but we need a signed contract with the payment provider.
+[00:00:33.323] Kashif: OK, add JazzCash and Easypaisa, Talha, by the thirtieth.
+[00:00:37.185] Talha: Sure, once the contract is signed.
+[00:00:39.892] Maryam: What about people who don't want to make an account?
+[00:00:44.138] Kashif: Guest checkout, yes. It needs the new page first. We'll decide who builds it later.
+[00:00:50.308] Talha: Fine, we'll figure it out.
+[00:00:52.631] Aiman: For the Eid sale I want a discount banner on the cart.
+[00:00:57.646] Kashif: OK, a discount banner on the cart, Aiman.
+[00:01:01.123] Aiman: Great.
+[00:01:02.323] Aiman: And I'd like to A/B test the old checkout against the new one.
+[00:01:07.723] Kashif: Good, A/B test, Aiman, after the new page is live, say the eighth of May.
+[00:01:13.892] Aiman: Eighth of May works.
+[00:01:15.831] Talha: Is the staging server still slow for everyone?
+[00:01:19.308] Maryam: Very.
+[00:01:20.508] Kashif: I'll raise it with IT. Thanks everyone.

@@ -1,0 +1,23 @@
+[00:00:04.000] Hamza: OK, third of March, courier tracking kick-off. Rabia, what's hurting most?
+[00:00:08.631] Rabia: Customers phone us all day asking where their parcel is.
+[00:00:12.877] Danish: So live tracking on a map. Google Maps is the easiest to build with.
+[00:00:18.662] Hamza: OK, we'll use the Google Maps API for tracking. Danish, can you have it by the seventeenth?
+[00:00:25.600] Danish: Yes, I'll do it, but the Maps account needs billing approval from finance.
+[00:00:31.000] Rabia: I'll chase finance.
+[00:00:32.554] Sana: Drivers also need to check in when they pick up and drop off.
+[00:00:37.954] Hamza: Right. Sana, build a check-in page for drivers on their phones, by the twenty-fourth. It needs the map first.
+[00:00:45.662] Sana: Sure, twenty-fourth.
+[00:00:46.862] Rabia: And can customers get an SMS when it's delivered?
+[00:00:50.723] Hamza: Yes, we'll send SMS notifications. We'll figure out who builds it later.
+[00:00:55.738] Danish: Fine, we'll sort it out between us.
+[00:00:58.831] Rabia: Every morning I need a list of failed deliveries.
+[00:01:02.692] Hamza: Then a daily delivery report. Rabia, you define and own it?
+[00:01:07.323] Rabia: Yes, I'll own the report.
+[00:01:09.646] Danish: Where do we host this? We already pay for a VPS.
+[00:01:14.277] Hamza: Let's use the existing VPS. Danish, set it up by the tenth.
+[00:01:19.292] Danish: OK.
+[00:01:20.492] Sana: What about ratings? Customers rating the delivery?
+[00:01:23.585] Hamza: Good idea, add a rating after delivery, Sana.
+[00:01:27.062] Sana: Will do.
+[00:01:28.262] Rabia: Is anyone going to the logistics expo next week?
+[00:01:32.123] Hamza: Maybe me. OK, thanks all.

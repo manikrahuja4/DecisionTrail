@@ -1,0 +1,87 @@
+erDiagram
+    USERS {
+        TEXT id PK
+        TEXT name
+        TEXT email UK
+        TEXT password_hash
+        INTEGER created_at
+    }
+    SESSIONS {
+        TEXT token_hash PK
+        TEXT user_id FK
+        INTEGER expires_at
+    }
+    MEETINGS {
+        TEXT id PK
+        TEXT owner_id FK
+        TEXT title
+        TEXT filename
+        TEXT created_at
+        TEXT status
+        TEXT stage
+        REAL progress
+        INTEGER size_bytes
+        REAL duration
+        REAL processing_seconds
+        TEXT error
+        TEXT model
+        TEXT language
+        TEXT source_type
+        TEXT segments
+        TEXT started_at
+        TEXT finished_at
+    }
+    DECISIONS {
+        TEXT id PK
+        TEXT meeting_id FK
+        TEXT owner_id FK
+        TEXT text
+        TEXT owner
+        TEXT deadline
+        TEXT reason
+        INTEGER evidence_segment_id
+        TEXT evidence_text
+        REAL evidence_start
+        REAL evidence_end
+        TEXT status
+        TEXT source
+        TEXT created_at
+    }
+    TASKS {
+        TEXT id PK
+        TEXT meeting_id FK
+        TEXT owner_id FK
+        TEXT decision_id FK
+        TEXT title
+        TEXT description
+        TEXT assignee
+        TEXT due_date
+        TEXT status
+        TEXT source
+        TEXT created_at
+        TEXT updated_at
+    }
+    AUTH_LIMITS {
+        TEXT bucket PK
+        INTEGER count
+        INTEGER window_start
+    }
+    AUTH_SETTINGS {
+        TEXT key PK
+        TEXT value
+    }
+    SERVICE_STATE {
+        TEXT name PK
+        TEXT updated_at
+    }
+    PENDING_DELETIONS {
+        TEXT id PK
+    }
+    USERS ||--o{ SESSIONS : authenticates
+    USERS ||--o{ MEETINGS : owns
+    MEETINGS ||--o| PENDING_DELETIONS : cleanup
+    MEETINGS ||--o{ DECISIONS : contains
+    USERS ||--o{ DECISIONS : owns
+    MEETINGS ||--o{ TASKS : contains
+    USERS ||--o{ TASKS : owns
+    DECISIONS o|--o{ TASKS : parent

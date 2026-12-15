@@ -1,0 +1,16 @@
+[00:00:04.000] Omar: Ninth of March. Ali, printers?
+[00:00:06.323] Ali: The supplier says stock is low, they're not sure they can send all six.
+[00:00:12.108] Omar: Hmm. Can we take three now and three later?
+[00:00:15.969] Ali: I asked, they'll confirm on Friday.
+[00:00:18.677] Zara: About SQLite. I tested it and the stock counts drift between terminals.
+[00:00:23.692] Omar: That's bad for the kitchen.
+[00:00:26.015] Zara: Instead of SQLite on each terminal, I'd use one local server in the back office.
+[00:00:32.185] Omar: OK, let's do that, one local server for all terminals.
+[00:00:36.431] Zara: I'll set it up on the old office PC.
+[00:00:40.292] Mehwish: About the training. Can we do it earlier, the twenty-second? The new waiters start then.
+[00:00:46.462] Omar: Sure, move the training to the twenty-second.
+[00:00:49.554] Mehwish: Great.
+[00:00:50.754] Zara: Offline payments are about half done.
+[00:00:53.462] Mehwish: Do we still need the paper backup book?
+[00:00:56.938] Omar: Keep it until everything is installed.
+[00:00:59.646] Omar: OK, thanks.

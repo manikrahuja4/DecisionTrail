@@ -1,0 +1,27 @@
+.brand-logo {
+  display: block;
+  width: 174px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.brand-logo--light {
+  filter: brightness(0) invert(1);
+}
+
+.auth-story .brand-logo {
+  width: 235px;
+  max-width: 100%;
+}
+
+.brand-symbol {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 680px) {
+  .auth-story .brand-logo {
+    width: 205px;
+  }
+}

@@ -1,0 +1,15 @@
+[00:00:04.000] Kashif: Thirteenth of April. Talha, payments?
+[00:00:06.323] Talha: The provider contract might not be signed this month, their legal team is slow.
+[00:00:12.108] Kashif: Hmm, that puts the thirtieth at risk.
+[00:00:15.200] Maryam: Wireframes are done, I shared them on Friday.
+[00:00:18.677] Kashif: Great, I saw them, they look clean.
+[00:00:21.769] Maryam: Now the actual build.
+[00:00:23.708] Aiman: About the banner. Our data says nobody sees banners on mobile.
+[00:00:28.338] Aiman: Instead of a banner, let's show the discount as a pop-up.
+[00:00:32.969] Kashif: OK, pop-up instead of the banner, Aiman.
+[00:00:36.062] Aiman: Thanks, I'll brief the designer.
+[00:00:38.385] Talha: Quick update, I just got a message. Legal says the contract is fine, they'll sign tomorrow.
+[00:00:44.938] Kashif: Brilliant, then payments are back on track.
+[00:00:48.031] Maryam: Can we order lunch in today?
+[00:00:50.738] Aiman: Biryani, please.
+[00:00:51.938] Kashif: OK, thanks all.

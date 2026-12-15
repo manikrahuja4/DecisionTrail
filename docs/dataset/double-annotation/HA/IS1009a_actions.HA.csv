@@ -1,0 +1,4 @@
+﻿action_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,action_text,draft_owner_role,draft_owner_name,draft_source,owner,deadline,linked_decision_id,annotator,notes
+IS1009a.A01,IS1009,IS1009a,1,train,IS1009a.elana.s.11,259;265,2,701.63,The industrial designer will work on the working design and technical function.,ID,Industrial Designer,pattern match on AMI action sentence; confirm,,,,HA,
+IS1009a.A02,IS1009,IS1009a,1,train,IS1009a.elana.s.12,269;271,2,718.0,The interface specialist will do the working design and functional design.,,,,,,,HA,
+IS1009a.A03,IS1009,IS1009a,1,train,IS1009a.elana.s.13,273;274,2,724.39,The marketing manager will look for user requirement specifications such as friendliness,ME,Marketing Expert,pattern match on AMI action sentence; confirm,,,,HA,

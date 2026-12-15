@@ -1,6 +1,6 @@
 # DecisionTrail project instructions
 
-DecisionTrail is a two-semester BSCS final-year project. Read README.md and docs/STATUS.md before changing it.
+DecisionTrail is a two-semester BSCS final-year project. Read README.md and docs/STATUS.md before changing it. For the complete proposal requirements read docs/PROJECT_SPEC.md; for the boundary between working transcription and preview-only project screens read docs/UI_SCOPE.md.
 
 Current milestone: audio upload, local English transcription, saved meeting history, timestamped playback, and transcript downloads for the midterm. Preserve the path toward speaker mapping, decision extraction, cross-meeting linking, status inference, task management, and a dependency graph.
 

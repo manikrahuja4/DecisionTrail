@@ -1,0 +1,6 @@
+# NVIDIA CUDA 12 runtime libraries for GPU transcription (CTranslate2 4.x / faster-whisper).
+# Installed into .venv by setup.ps1 so no system-wide CUDA Toolkit is required.
+# Skip with: .\setup.ps1 -CpuOnly   (then set WHISPER_DEVICE=cpu explicitly)
+nvidia-cuda-runtime-cu12==12.*
+nvidia-cublas-cu12==12.*
+nvidia-cudnn-cu12==9.*

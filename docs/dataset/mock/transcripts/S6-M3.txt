@@ -1,0 +1,14 @@
+[00:00:04.000] Kashif: Twentieth of April. Maryam?
+[00:00:05.938] Maryam: The one-page checkout needs another round of testing, I can't make the twenty-fourth.
+[00:00:11.338] Kashif: Then let's move it to the fifth of May.
+[00:00:15.200] Maryam: Thank you, that's safer.
+[00:00:17.138] Aiman: About the A/B test. We don't have enough traffic outside the sale to get a real answer.
+[00:00:24.077] Kashif: OK, let's drop the A/B test.
+[00:00:26.785] Aiman: Agreed.
+[00:00:27.985] Kashif: Talha, you take guest checkout, it's mostly backend sessions anyway.
+[00:00:32.231] Talha: OK, I'll do it.
+[00:00:34.169] Aiman: The discount pop-up went live on Friday.
+[00:00:37.262] Kashif: Great, so that's done.
+[00:00:39.200] Talha: Is anyone on leave next week?
+[00:00:41.908] Maryam: Me, Thursday only.
+[00:00:43.462] Kashif: OK, thanks everyone.

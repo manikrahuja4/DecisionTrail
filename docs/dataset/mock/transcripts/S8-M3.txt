@@ -1,0 +1,11 @@
+[00:00:04.000] Zainab: Eighteenth of May. Komal?
+[00:00:05.938] Komal: I checked again, the free tier is enough after all, so currencies are unblocked.
+[00:00:11.723] Zainab: Great, no money needed then.
+[00:00:14.046] Asad: About Stripe. It isn't available for Pakistani accounts.
+[00:00:17.523] Zainab: Then we drop Stripe.
+[00:00:19.462] Shahid: Bank transfer is what everyone uses anyway.
+[00:00:22.554] Zainab: Shahid, you're busy with tax season, so I'll take over the tax calculation.
+[00:00:27.954] Shahid: Thank you, I'll send you my rule sheet.
+[00:00:31.431] Komal: Can we use dark colours for the dashboard?
+[00:00:34.908] Zainab: Let's keep it simple for now.
+[00:00:37.615] Zainab: OK, thanks all.

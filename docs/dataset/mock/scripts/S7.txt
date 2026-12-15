@@ -1,0 +1,79 @@
+@scenario S7 | School attendance system | train
+@persona Rehan | project manager
+@persona Saba | backend developer
+@persona Noman | frontend developer
+@persona Ms. Farah | school principal (client)
+@decision S7-D01 | Take student attendance with QR codes | owner=Saba | deadline=2026-04-21 | reason=paper registers take ten minutes of every class | deps=tablet purchase
+@decision S7-D02 | Send parents an SMS when their child is absent | owner=Noman | deadline=2026-05-05 | deps=S7-D01
+@decision S7-D03 | Build a teacher dashboard | owner=Noman
+@decision S7-D04 | Import the student list from Excel | owner=Unassigned | deadline=2026-04-14
+@decision S7-D05 | Keep paper registers as a backup for one term | owner=Ms. Farah | reason=in case the system fails during exams
+@decision S7-D06 | Use only the school Wi-Fi, no mobile data | owner=Saba | reason=mobile data costs
+@decision S7-D07 | Allow offline attendance with sync when the Wi-Fi returns | owner=Saba | reason=Wi-Fi does not reach the top floor
+
+== S7-M1 2026-04-07
+Rehan: OK, seventh of April, school attendance project. Ms. Farah, thank you for hosting.
+Ms. Farah: Welcome. The paper registers take ten minutes of every class.
+Saba: QR codes would make it a few seconds. Students scan, done.
+Rehan: OK, QR-code attendance. Saba, by the twenty-first? [D S7-D01]
+Saba: Yes, I'll own it, but we need the tablets bought first. [D S7-D01]
+Ms. Farah: The tablets are ordered, they should come next week.
+Ms. Farah: Parents also want to know the same day when a child is absent.
+Rehan: Parent SMS on absence then. Noman, after QR attendance works, by the fifth of May. [D S7-D02]
+Noman: OK, fifth of May. [D S7-D02]
+Noman: Teachers will want a dashboard too.
+Rehan: Yes, Noman, a teacher dashboard. [D S7-D03]
+Noman: Sure. [D S7-D03]
+Saba: The student list is all in Excel.
+Rehan: We'll import it from Excel by the fourteenth, we'll see who has time. [D S7-D04]
+Saba: Fine, we'll manage it. [D S7-D04]
+Ms. Farah: I want to keep the paper registers for one term, just in case.
+Rehan: That's sensible, Ms. Farah, you keep them as a backup this term. [D S7-D05]
+Ms. Farah: I will. [D S7-D05]
+Saba: And the tablets should only use the school Wi-Fi, mobile data is too expensive.
+Rehan: Agreed, Wi-Fi only. Saba owns that setup. [D S7-D06]
+Saba: OK. [D S7-D06]
+Noman: Is sports day still on the twentieth?
+Ms. Farah: Yes, you're all invited.
+Rehan: Thanks, everyone.
+
+== S7-M2 2026-04-14
+Rehan: Fourteenth of April. Saba, QR codes?
+Saba: The app is ready, but the tablets might arrive late, the supplier said maybe next week. [U S7-D01 risk]
+Rehan: Hmm, that's a risk for the twenty-first.
+Ms. Farah: I'll call the supplier myself.
+Noman: Teacher dashboard is going well, the class list and today's attendance are showing. [U S7-D03 progress]
+Ms. Farah: The teachers will love that.
+Saba: Should we print QR cards or put them on student ID cards?
+Ms. Farah: ID cards, they always carry those.
+Rehan: OK, thanks all.
+
+== S7-M3 2026-04-21
+Rehan: Twenty-first of April. Saba?
+Saba: The tablets didn't arrive, so we can't start QR attendance at all. [U S7-D01 blocker]
+Ms. Farah: The supplier promised Friday. I'm very disappointed.
+Rehan: OK, it's blocked until they come.
+Saba: Also, the Wi-Fi doesn't reach the top floor classrooms.
+Saba: Instead of Wi-Fi only, let's allow offline attendance that syncs when the Wi-Fi is back.
+Rehan: Yes, offline sync instead of Wi-Fi only. Saba owns it. [U S7-D06 replacement new=S7-D07] [D S7-D07]
+Saba: OK, I'll build it. [D S7-D07]
+Noman: For the dashboard, can we cut it down? Teachers only look at the daily view.
+Rehan: Yes, the dashboard shows only the daily view, nothing else. [U S7-D03 change scope=daily_view_only]
+Noman: That makes it much smaller.
+Ms. Farah: Can the canteen use the tablets too?
+Rehan: Let's discuss that after launch.
+Rehan: OK, thanks everyone.
+
+== S7-M4 2026-04-28
+Rehan: Twenty-eighth of April. Tablets?
+Saba: The tablets arrived on Monday, so we're unblocked. [U S7-D01 progress resolved]
+Ms. Farah: Finally.
+Saba: But we lost two weeks, and teachers need training first.
+Rehan: Then the new go-live is the twelfth of May. [U S7-D01 postponement deadline=2026-05-12]
+Saba: Yes, twelfth of May.
+Noman: The teacher dashboard is finished, the daily view is live for all classes. [U S7-D03 completion]
+Ms. Farah: I saw it this morning, very clear.
+Rehan: Great, that one's done.
+Noman: Should we add a holiday calendar?
+Ms. Farah: Maybe next term.
+Rehan: OK, thanks all.

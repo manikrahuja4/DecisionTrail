@@ -1,0 +1,23 @@
+[00:00:04.000] Sara: OK, clinic app meeting, ninth of February. Let's go round quickly.
+[00:00:08.631] Ahmed: Migration first. The plan is written and shared, it's in the drive.
+[00:00:13.646] Sara: Great, thanks. So we're ready to start?
+[00:00:16.738] Ahmed: Mostly. But the DBA might not be around next week, he mentioned some family thing.
+[00:00:22.908] Sara: Hmm, that's a worry. We can't do the cut-over without him.
+[00:00:27.538] Ahmed: I can still prepare the schema without him, it's only the data move that needs him.
+[00:00:34.092] Sara: OK, keep going and let's watch it.
+[00:00:37.185] Hina: Flutter side is going well. Login and the clinic list are working on both phones.
+[00:00:43.354] Sara: Nice. On iPhone too?
+[00:00:45.292] Hina: Yes, Bilal tested it on his.
+[00:00:48.000] Bilal: My phone is ancient, so if it runs there it runs anywhere.
+[00:00:53.015] Hina: True.
+[00:00:54.215] Bilal: Regression, I ran the first Friday run last week. Found two booking bugs.
+[00:00:59.615] Sara: Good catch. Are they fixed?
+[00:01:01.938] Ahmed: One is, the time zone one is still open.
+[00:01:05.800] Bilal: I'm writing the automated job now so it runs by itself every Friday.
+[00:01:11.200] Sara: Perfect.
+[00:01:12.400] Hina: Should we change the app colours? The clinics said the blue looks too cold.
+[00:01:18.185] Sara: Let's not touch design right now, we have enough on.
+[00:01:22.431] Hina: Fair.
+[00:01:23.631] Ahmed: Also, the hosting invoice came, someone has to approve it.
+[00:01:27.877] Sara: Send it to me, I'll approve it.
+[00:01:30.969] Sara: Anything else? No? OK, thanks everyone.

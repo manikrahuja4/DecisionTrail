@@ -1,0 +1,7 @@
+﻿decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+ES2008a.D01,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.12,162,1,455.49,The remote will be sold for 25 Euro.,,,,,,,,KKR,
+ES2008a.D02,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.13,162,1,455.49,The profit aim is fifteen million Euro.,,,,,,,,KKR,
+ES2008a.D03,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.14,163,1,463.13,The remote will be sold on an international scale.,,,,,,,,KKR,
+ES2008a.D04,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.15,165,1,471.89,The maximum production cost for the remote is 12.50 Euro.,,,,,,,,KKR,
+ES2008a.D05,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.16,260,1,761.49,"One remote will contain main functions such as on, off, channel changing, and volume.",,,,,,,,KKR,
+ES2008a.D06,ES2008,ES2008a,1,train,ES2008a.rdhillon_cc.s.17,257,1,752.48,An additional remote will contain special functions.,,,,,,,,KKR,

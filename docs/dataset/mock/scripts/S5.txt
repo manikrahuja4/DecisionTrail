@@ -1,0 +1,77 @@
+@scenario S5 | Hospital inventory system | train
+@persona Nadia | project manager
+@persona Faisal | backend developer
+@persona Iqra | data and reports analyst
+@persona Dr. Saeed | head of pharmacy (client)
+@decision S5-D01 | Add barcode scanning for medicine stock | owner=Faisal | deadline=2026-03-18 | reason=manual counting causes mistakes | deps=scanner hardware delivery
+@decision S5-D02 | Send low-stock alerts to the pharmacy | owner=Iqra | deadline=2026-03-25 | deps=S5-D01
+@decision S5-D03 | Produce a monthly expiry report | owner=Iqra | reason=expired medicines are found too late
+@decision S5-D04 | Migrate the old Excel stock records | owner=Unassigned | deadline=2026-03-20
+@decision S5-D05 | Add role-based access for nurses | owner=Faisal | reason=nurses should not edit stock levels
+@decision S5-D06 | Build a mobile app for ward staff | owner=Nadia
+
+== S5-M1 2026-03-04
+Nadia: OK, fourth of March, hospital inventory meeting. Dr. Saeed, welcome.
+Dr. Saeed: Thank you. Our counting mistakes are getting dangerous.
+Faisal: Barcode scanning would fix most of that.
+Nadia: Agreed. We'll add barcode scanning for medicine stock. Faisal, by the eighteenth? [D S5-D01]
+Faisal: Yes, I'll own it. The scanners have to arrive first though. [D S5-D01]
+Dr. Saeed: We ordered them from abroad last week.
+Iqra: Once scanning works, I can send low-stock alerts to the pharmacy.
+Nadia: Good, low-stock alerts, Iqra, by the twenty-fifth, after scanning. [D S5-D02]
+Iqra: OK. [D S5-D02]
+Dr. Saeed: We also find expired medicines far too late.
+Iqra: I can do a monthly expiry report.
+Nadia: Yes, a monthly expiry report, Iqra. [D S5-D03]
+Iqra: I'll start on it. [D S5-D03]
+Faisal: All the old stock is in Excel files. Somebody has to move it.
+Nadia: We'll migrate the Excel records by the twentieth, we'll share it somehow. [D S5-D04]
+Faisal: Sure, we'll sort it out. [D S5-D04]
+Dr. Saeed: Nurses should see stock but not change it.
+Nadia: Role-based access for nurses then. Faisal? [D S5-D05]
+Faisal: Fine, I'll add it. [D S5-D05]
+Nadia: And ward staff asked for a phone app. I'll look after that myself. [D S5-D06]
+Dr. Saeed: Good. [D S5-D06]
+Iqra: Is the parking still closed for the renovation?
+Dr. Saeed: Until April, sadly.
+Nadia: OK, thanks everyone.
+
+== S5-M2 2026-03-11
+Nadia: Eleventh of March. Faisal, scanners?
+Faisal: The scanners are stuck in customs, so I can't start scanning at all. [U S5-D01 blocker]
+Dr. Saeed: Customs again. It took a month last time.
+Nadia: OK, that's blocked. Dr. Saeed, can the hospital push customs?
+Dr. Saeed: I'll ask our procurement office.
+Iqra: The expiry report is done, the first one went to the pharmacy yesterday. [U S5-D03 completion]
+Dr. Saeed: Yes, we found twelve expired boxes already.
+Nadia: Great.
+Nadia: About the ward app. Finance cut our budget, it's out of budget now, so we're cancelling the mobile app. [U S5-D06 cancellation]
+Faisal: Makes sense.
+Iqra: Should the reports have the hospital logo?
+Nadia: Doesn't matter for now.
+Nadia: OK, thanks.
+
+== S5-M3 2026-03-18
+Nadia: Eighteenth of March. Faisal?
+Faisal: Customs says the scanners will be released early April.
+Nadia: Then let's push barcode scanning to the tenth of April. [U S5-D01 postponement deadline=2026-04-10]
+Faisal: Yes, that's realistic.
+Dr. Saeed: Fine, as long as it's a firm date.
+Nadia: Faisal, you're overloaded with scanning, so Iqra will do the nurse access instead. [U S5-D05 change owner=Iqra]
+Iqra: OK, I'll take role-based access.
+Faisal: I'll send you my notes on the roles.
+Dr. Saeed: The new pharmacist starts on Monday, by the way.
+Nadia: Good, we'll add her account.
+Nadia: Thanks everyone.
+
+== S5-M4 2026-03-25
+Nadia: Twenty-fifth of March. Iqra, alerts?
+Iqra: If scanning slips again, the low-stock alerts slip too, they need scanned data. [U S5-D02 risk]
+Nadia: Right, that's a risk for the alerts.
+Faisal: The scanners are still on track for early April.
+Iqra: Role-based access for nurses is done, the nurses tested it this morning. [U S5-D05 completion]
+Dr. Saeed: Yes, they can see everything but edit nothing. Perfect.
+Nadia: Great, that's finished.
+Faisal: Can we get a second monitor in the store room?
+Dr. Saeed: I'll ask admin.
+Nadia: OK, thanks all.

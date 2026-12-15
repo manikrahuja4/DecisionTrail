@@ -1,0 +1,7 @@
+decision_id,scenario,split,meeting_id,evidence_utterance_keys,decision_text,owner,initial_owner,deadline,initial_deadline,reason,tasks,dependencies,replaces,superseded_by,final_status,status_history,owner_history,deadline_history,annotator,notes
+S3-D01,S3,test,S3-M1,S3-M1:0003;S3-M1:0004,Replace the receipt printers with thermal printers,Ali,Ali,2026-03-12,2026-03-12,the old printers jam and need ink,,printer supplier,,,Blocked,"M1 Active (T1); M2 At Risk (T2, risk); M3 Blocked (T4, blocker)",,,CLAUDE,
+S3-D02,S3,test,S3-M1,S3-M1:0009;S3-M1:0010,Add offline mode for card payments,Zara,Zara,2026-03-20,2026-03-20,the internet drops during the dinner rush,,,,,Completed,"M1 Active (T1); M3 Completed (T11, completion)",,,CLAUDE,
+S3-D03,S3,test,S3-M1,S3-M1:0017;S3-M1:0018,Start a loyalty points programme,Unassigned,Unassigned,,,,,S3-D02,,,Cancelled,"M1 Active (T1); M3 Cancelled (T14, cancellation)",,,CLAUDE,
+S3-D04,S3,test,S3-M1,S3-M1:0020;S3-M1:0021,Train the staff on the new POS,Mehwish,Mehwish,2026-03-22,2026-03-25,,,S3-D01,,,Active,"M1 Active (T1); M2 Active (T13, change)",,M2 2026-03-25 -> 2026-03-22,CLAUDE,
+S3-D05,S3,test,S3-M1,S3-M1:0014;S3-M1:0015,Use SQLite on each terminal,Zara,Zara,,,terminals keep working without the network,,,,S3-D06,Superseded,"M1 Active (T1); M2 Superseded (T15, replacement)",,,CLAUDE,
+S3-D06,S3,test,S3-M2,S3-M2:0007;S3-M2:0008,Use one local server for all terminals instead of SQLite on each,Zara,Zara,,,keeps the stock count consistent between terminals,,,S3-D05,,Active,M2 Active (T1),,,CLAUDE,

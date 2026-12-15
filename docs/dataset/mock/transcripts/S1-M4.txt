@@ -1,0 +1,20 @@
+[00:00:04.000] Sara: OK, twenty-third of February, last meeting this month. Migration first.
+[00:00:08.246] Ahmed: The DBA is back on the second of March, so the earliest we can finish is around the twentieth.
+[00:00:15.954] Sara: OK, so let's push the migration to the twentieth of March.
+[00:00:20.585] Ahmed: Yes, that's realistic.
+[00:00:22.138] Bilal: So the reminders move too?
+[00:00:24.462] Sara: They depend on it, yes, we'll see.
+[00:00:27.554] Ahmed: On SMS, I got a quote from the local SMS gateway. It's a lot cheaper than Twilio and it delivers better to local numbers.
+[00:00:37.185] Sara: How much cheaper?
+[00:00:38.738] Ahmed: About a third of the price per message.
+[00:00:42.215] Sara: OK then. Instead of Twilio, let's use the local SMS gateway.
+[00:00:46.846] Ahmed: Great, I'll switch it over.
+[00:00:49.169] Hina: Good news from me, the app shell is shipped to testers.
+[00:00:53.800] Sara: Excellent, so the Flutter app is done for this phase.
+[00:00:58.046] Hina: Yes, the clinics have the test build.
+[00:01:01.138] Bilal: I'll include it in Friday's regression.
+[00:01:03.846] Sara: Great. Anyone heard from the Saddar clinic about the new hours?
+[00:01:08.477] Hina: They open at nine now, not eight.
+[00:01:11.569] Sara: OK, update the clinic list when you can.
+[00:01:15.046] Hina: Will do.
+[00:01:16.246] Sara: Alright, thanks all, see you next week.

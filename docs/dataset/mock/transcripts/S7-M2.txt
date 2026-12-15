@@ -1,0 +1,9 @@
+[00:00:04.000] Rehan: Fourteenth of April. Saba, QR codes?
+[00:00:06.708] Saba: The app is ready, but the tablets might arrive late, the supplier said maybe next week.
+[00:00:13.262] Rehan: Hmm, that's a risk for the twenty-first.
+[00:00:16.354] Ms. Farah: I'll call the supplier myself.
+[00:00:18.677] Noman: Teacher dashboard is going well, the class list and today's attendance are showing.
+[00:00:24.077] Ms. Farah: The teachers will love that.
+[00:00:26.400] Saba: Should we print QR cards or put them on student ID cards?
+[00:00:31.415] Ms. Farah: ID cards, they always carry those.
+[00:00:34.123] Rehan: OK, thanks all.

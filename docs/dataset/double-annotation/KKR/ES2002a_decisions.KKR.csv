@@ -1,0 +1,4 @@
+﻿decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+ES2002a.D01,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.7,148;229,2,470.01,The remote will sell for 25 Euro.,,,,,,,,KKR,
+ES2002a.D02,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.8,172;179,2,532.46,The remote will be sold on an international scale.,,,,,,,,KKR,
+ES2002a.D03,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.9,151,1,487.21,The production costs cannot exceed 12.50 Euro.,,,,,,,,KKR,

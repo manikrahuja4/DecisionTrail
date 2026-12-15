@@ -1,0 +1,3 @@
+task_id,scenario,title,assignee,decision_id,final_status,evidence_utterance_keys,source,annotator
+S1-T01,S1,Write the database migration plan,Ahmed,S1-D01,Completed,S1-M2:0001,Meeting Extracted,CLAUDE
+S1-T02,S1,Set up the Friday regression test job,Bilal,S1-D04,Completed,S1-M3:0014,Meeting Extracted,CLAUDE

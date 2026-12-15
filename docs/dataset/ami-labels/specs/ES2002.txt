@@ -1,0 +1,113 @@
+# ES2002 (validation split). Labels follow docs/dataset/ANNOTATION_GUIDELINE.md v1.0.
+# U meeting segment | is_decision | decision_id | linked_decision_id | update_type | status | notes
+
+# --- ES2002a (kick-off)
+U ES2002a 148 | yes | ES2002a.D01 | | | Active |
+U ES2002a 150 | yes | ES2002a.D02 | | | Active | disagree-AMI: AMI links 172/179; 150 is the statement of the decision
+U ES2002a 151 | yes | ES2002a.D03 | | | Active |
+U ES2002a 172 | no | | | | | disagree-AMI: question about the consequences of D02, not a statement of it
+U ES2002a 179 | no | | | | | disagree-AMI: brainstorm about region zones, no commitment
+U ES2002a 229 | yes | ES2002a.D01 | | | Active | restates the adopted price
+U ES2002a 379 | no | | | | | task ES2002a.A01 (work assignment, not a decision)
+U ES2002a 382 | no | | | | | task ES2002a.A02
+U ES2002a 385 | no | | | | | task ES2002a.A03
+U ES2002a 386 | no | | | | | task ES2002a.A03
+
+# --- ES2002b (functional design)
+U ES2002b 17 | yes | ES2002b.D01 | | | Active | requirement from management adopted by the team
+U ES2002b 20 | yes | ES2002b.D01 | | | Active |
+U ES2002b 21 | yes | ES2002b.D02 | | | Active |
+U ES2002b 24 | yes | ES2002b.D02 | | | Active |
+U ES2002b 25 | yes | ES2002b.D03 | | | Active |
+U ES2002b 40 | yes | ES2002b.D01;ES2002b.D02;ES2002b.D03 | | | Active;Active;Active | recap confirming the three requirements; disagree-AMI: not linked by AMI
+U ES2002b 137 | yes | ES2002b.D04 | | | Active | proposal accepted at 179-180
+U ES2002b 142 | yes | ES2002b.D04 | | | Active |
+U ES2002b 179 | yes | ES2002b.D04 | | | Active |
+U ES2002b 180 | yes | ES2002b.D04 | | | Active |
+U ES2002b 332 | yes | ES2002b.D05 | | | Active | tentative
+U ES2002b 333 | yes | ES2002b.D05 | | | Active | tentative
+U ES2002b 481 | yes | ES2002b.D06 | | | Active |
+U ES2002b 513 | no | | | | | question; speech recognition was never agreed
+U ES2002b 739 | yes | ES2002b.D07 | | | Active |
+U ES2002b 740 | yes | ES2002b.D07 | | | Active |
+U ES2002b 804 | yes | ES2002b.D08 | | | Active |
+U ES2002b 806 | yes | ES2002b.D08 | | | Active |
+U ES2002b 817 | yes | ES2002b.D06 | | | Active |
+U ES2002b 818 | yes | ES2002b.D06 | | | Active | acceptance
+U ES2002b 822 | yes | ES2002b.D04 | | | Active |
+U ES2002b 823 | yes | ES2002b.D04 | | | Active |
+U ES2002b 878 | no | | | | | task ES2002b.A01
+U ES2002b 879 | no | | | | | task ES2002b.A02
+U ES2002b 880 | no | | | | | task ES2002b.A03
+U ES2002b 963 | yes | ES2002b.D05 | | | Active |
+
+# --- ES2002c (conceptual design)
+U ES2002c 537 | yes | ES2002c.D01 | | | Active | proposal accepted at 541
+U ES2002c 541 | yes | ES2002c.D01 | | | Active |
+U ES2002c 592 | yes | ES2002c.D05 | | | Active | tentative; disagree-AMI: not linked by AMI
+U ES2002c 606 | yes | ES2002c.D02 | | | Active |
+U ES2002c 608 | yes | ES2002c.D02 | | | Active |
+U ES2002c 693 | yes | ES2002c.D03 | | | Active |
+U ES2002c 766 | yes | ES2002c.D09 | | | Active |
+U ES2002c 768 | yes | ES2002c.D09 | | | Active | acceptance; disagree-AMI: not linked by AMI
+U ES2002c 923 | no | | | | | task ES2002c.A01 (meeting logistics)
+U ES2002c 926 | no | | | | | task ES2002c.A01
+U ES2002c 935 | yes | ES2002c.D04 | | | Active |
+U ES2002c 937 | yes | ES2002c.D04 | | | Active |
+U ES2002c 962 | yes | ES2002c.D05 | | | Active |
+U ES2002c 964 | yes | ES2002c.D06 | | | Active |
+
+# --- ES2002d (detailed design)
+U ES2002d 28 | no | | | | | proposal to reintroduce a basic LCD (against ES2002c.D07); withdrawn at 331
+U ES2002d 224 | yes | ES2002d.D01 | ES2002c.D08 | cancellation | Active;Cancelled | kinetic battery dropped; regular battery kept
+U ES2002d 225 | yes | ES2002d.D01 | ES2002c.D08 | cancellation | Active;Cancelled |
+U ES2002d 231 | yes | ES2002d.D01 | | | Active | reason: cost
+U ES2002d 232 | yes | ES2002d.D01 | | | Active |
+U ES2002d 246 | yes | ES2002d.D03 | ES2002c.D01 | change | Active;Active | curvy refined to double-curved (scope change)
+U ES2002d 252 | no | | ES2002c.D05 | change | Active | rubber dropped from the materials; scope change of ES2002c.D05; ambiguous
+U ES2002d 273 | yes | ES2002d.D04 | ES2002c.D09 | replacement | Active;Superseded | push buttons instead of rubber buttons
+U ES2002d 331 | yes | ES2002d.D02;ES2002d.D05 | ES2002c.D07 | no_relation | Active;Active;Active | no LCD restated from ES2002c.D07; regular chip instead of advanced
+U ES2002d 339 | yes | ES2002d.D06 | | | Active |
+U ES2002d 399 | yes | ES2002d.D07 | | | Active |
+U ES2002d 500 | yes | ES2002d.D08 | | | Active |
+U ES2002d 501 | yes | ES2002d.D08 | | | Active | acceptance
+
+# DEC decision_id | owner | deadline | reason | dependencies | linked_decision_id | update_type | status | notes
+DEC ES2002a.D01 | PM | | set by the project brief | | | | Active | owner inferred (PM owns finance)
+DEC ES2002a.D02 | Unassigned | | set by the project brief | | | | Active |
+DEC ES2002a.D03 | PM | | production cost is fifty percent of the selling price | ES2002a.D01 | | | Active | owner inferred (PM owns finance)
+DEC ES2002b.D01 | Unassigned | | teletext is outdated because the internet is popular | | | | Active | requirement from management
+DEC ES2002b.D02 | Unassigned | | a more complex product would take longer to reach the market | | | | Active | requirement from management
+DEC ES2002b.D03 | Unassigned | | company requirement | | | | Active | requirement from management
+DEC ES2002b.D04 | UI | | keep the remote as simple as possible | ES2002b.D02 | | | Active | owner inferred (ES2002b.A02: UI works on the user interface)
+DEC ES2002b.D05 | Unassigned | | | | | | Active |
+DEC ES2002b.D06 | ME | | | | | | Active | owner inferred (marketing)
+DEC ES2002b.D07 | ID | | infra-red is tried and tested | | | | Active | owner inferred (ES2002b.A01: ID works on components)
+DEC ES2002b.D08 | ID | | the remote does not use enough power to need recharging | | | | Superseded | owner inferred; superseded by ES2002c.D08 (kinetic battery)
+DEC ES2002c.D01 | UI | | should sit comfortably in the hand | | | | Active | owner inferred; refined to double-curved in ES2002d.D03 (change)
+DEC ES2002c.D02 | UI | | | ES2002c.D01 | | | Active |
+DEC ES2002c.D03 | Unassigned | | | | | | Active |
+DEC ES2002c.D04 | UI | | jog dials are easier than many buttons | | | | Active | owner inferred
+DEC ES2002c.D05 | ID | | textured plastic can feel soft in the hand | | | | Active | owner inferred; rubber dropped in ES2002d (change, ES2002d 252)
+DEC ES2002c.D06 | ID | | follows the fruit-and-vegetables fashion trend | ES2002c.D05 | | | Active | owner inferred
+DEC ES2002c.D07 | UI | | | | | | Active | restated in ES2002d.D05
+DEC ES2002c.D08 | ID | | | | ES2002b.D08 | replacement | Cancelled | no selected evidence utterance in ES2002c; dropped in ES2002d for cost (ES2002d.D01)
+DEC ES2002c.D09 | UI | | | | | | Superseded | superseded by ES2002d.D04 (push buttons)
+DEC ES2002d.D01 | ID | | cost restraints | | ES2002c.D08 | cancellation | Active | decision to drop the kinetic battery
+DEC ES2002d.D02 | ID | | cost | | | | Active |
+DEC ES2002d.D03 | UI | | | | ES2002c.D01 | change | Active |
+DEC ES2002d.D04 | UI | | | | ES2002c.D09 | replacement | Active |
+DEC ES2002d.D05 | UI | | the television responds, so the remote needs no screen | | ES2002c.D07 | no_relation | Active | restates ES2002c.D07
+DEC ES2002d.D06 | UI | | | ES2002d.D05 | | | Active |
+DEC ES2002d.D07 | ID | | cutting cost | | | | Active |
+DEC ES2002d.D08 | UI | | | | | | Active |
+
+# ACT action_id | owner | deadline | linked_decision_id | notes
+ACT ES2002a.A01 | ID | "next meeting" | | confirmed from 379
+ACT ES2002a.A02 | UI | "next meeting" | | confirmed from 382
+ACT ES2002a.A03 | ME | "next meeting" | | confirmed from 385-386
+ACT ES2002b.A01 | ID | "next meeting" | | confirmed from 878
+ACT ES2002b.A02 | UI | "next meeting" | | confirmed from 879
+ACT ES2002b.A03 | ME | "next meeting" | | confirmed from 880
+ACT ES2002c.A01 | ID;UI | "next meeting" | | the designers build the Play-doh prototype (926)
+ACT ES2002d.A01 | | | | AMI action sentence is *NA*; no action

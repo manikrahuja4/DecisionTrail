@@ -1,0 +1,83 @@
+@scenario S4 | Courier tracking web app | train
+@persona Hamza | project manager
+@persona Sana | frontend developer
+@persona Danish | backend developer
+@persona Rabia | operations manager (client)
+@decision S4-D01 | Use the Google Maps API for live parcel tracking | owner=Danish | deadline=2026-03-17 | reason=customers keep phoning to ask where their parcel is | deps=billing approval for the Maps account
+@decision S4-D02 | Build a mobile check-in page for drivers | owner=Sana | deadline=2026-03-24 | deps=S4-D01; S4-D07 (from M3) | notes=dependency moved from S4-D01 to S4-D07 in M3
+@decision S4-D03 | Send SMS notifications when a parcel is delivered | owner=Unassigned
+@decision S4-D04 | Produce a daily delivery report for operations | owner=Rabia | reason=ops needs failed deliveries every morning
+@decision S4-D05 | Host the app on the company's existing VPS | owner=Danish | deadline=2026-03-10 | reason=already paid for
+@decision S4-D06 | Ask customers for a rating after delivery | owner=Sana
+@decision S4-D07 | Use OpenStreetMap instead of Google Maps for live tracking | owner=Danish | reason=no billing approval needed
+@task S4-T01 | Cache the map tiles for the city | assignee=Danish | decision=S4-D07
+
+== S4-M1 2026-03-03
+Hamza: OK, third of March, courier tracking kick-off. Rabia, what's hurting most?
+Rabia: Customers phone us all day asking where their parcel is.
+Danish: So live tracking on a map. Google Maps is the easiest to build with.
+Hamza: OK, we'll use the Google Maps API for tracking. Danish, can you have it by the seventeenth? [D S4-D01]
+Danish: Yes, I'll do it, but the Maps account needs billing approval from finance. [D S4-D01]
+Rabia: I'll chase finance.
+Sana: Drivers also need to check in when they pick up and drop off.
+Hamza: Right. Sana, build a check-in page for drivers on their phones, by the twenty-fourth. It needs the map first. [D S4-D02]
+Sana: Sure, twenty-fourth. [D S4-D02]
+Rabia: And can customers get an SMS when it's delivered?
+Hamza: Yes, we'll send SMS notifications. We'll figure out who builds it later. [D S4-D03]
+Danish: Fine, we'll sort it out between us. [D S4-D03]
+Rabia: Every morning I need a list of failed deliveries.
+Hamza: Then a daily delivery report. Rabia, you define and own it? [D S4-D04]
+Rabia: Yes, I'll own the report. [D S4-D04]
+Danish: Where do we host this? We already pay for a VPS.
+Hamza: Let's use the existing VPS. Danish, set it up by the tenth. [D S4-D05]
+Danish: OK. [D S4-D05]
+Sana: What about ratings? Customers rating the delivery?
+Hamza: Good idea, add a rating after delivery, Sana. [D S4-D06]
+Sana: Will do. [D S4-D06]
+Rabia: Is anyone going to the logistics expo next week?
+Hamza: Maybe me. OK, thanks all.
+
+== S4-M2 2026-03-10
+Hamza: Tenth of March. Danish, maps?
+Danish: Finance still hasn't approved billing, and they say it might take a while. [U S4-D01 risk]
+Rabia: I've emailed them twice.
+Hamza: OK, that's a risk. Let's keep an eye on it.
+Danish: The VPS is set up, the app is deployed there already. [U S4-D05 completion]
+Hamza: Great, that one's done.
+Sana: Check-in page has the layout, waiting on the map for the location part.
+Rabia: Drivers asked if it works without data.
+Sana: Partly, we'll see.
+Hamza: Did the new van arrive, Rabia?
+Rabia: Yesterday, finally.
+Hamza: OK, thanks everyone.
+
+== S4-M3 2026-03-17
+Hamza: Seventeenth of March. Any news from finance?
+Danish: Nothing. Honestly, instead of Google Maps, let's use OpenStreetMap, there's no billing at all.
+Hamza: Does it look as good?
+Danish: Good enough for tracking, and I've used it before.
+Hamza: OK, we switch: OpenStreetMap instead of Google Maps, Danish owns it. [U S4-D01 replacement new=S4-D07] [D S4-D07]
+Danish: Yes, I'll start today. [D S4-D07]
+Sana: So my check-in page now depends on the OpenStreetMap work, not Google. [U S4-D02 change scope=dependency_moved_to_S4-D07]
+Hamza: Right, it follows Danish's new map.
+Rabia: About the daily report. I'm on leave a lot next month, Hamza, can you take it over?
+Hamza: Sure, I'll own the daily report. [U S4-D04 change owner=Hamza]
+Rabia: Thank you.
+Danish: Should we rename the project? Tracker sounds boring.
+Hamza: Let's not spend time on that.
+Hamza: OK, thanks all.
+
+== S4-M4 2026-03-24
+Hamza: Twenty-fourth of March. Danish?
+Danish: The map tiles for the city are cached now, so the map loads fast. [T S4-T01 completed]
+Hamza: Good. The live tracking itself?
+Danish: Still working on it, the driver positions are next.
+Sana: Bad news on check-in. The drivers' phones are too old to run the page, so we can't roll it out. [U S4-D02 blocker]
+Rabia: Most of them have very cheap Android phones.
+Hamza: OK, that's blocked for now. Let's think about it.
+Sana: And ratings, can we push them to after launch? Nobody needs them on day one.
+Hamza: Yes, ratings move to after launch. [U S4-D06 postponement deadline="after_launch"]
+Sana: Thanks.
+Rabia: The drivers want a WhatsApp group for updates.
+Hamza: Fine, set one up.
+Hamza: OK, thanks everyone.

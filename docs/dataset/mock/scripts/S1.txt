@@ -1,0 +1,126 @@
+@scenario S1 | Clinic appointment app | train
+@persona Sara | project manager
+@persona Ahmed | backend developer
+@persona Hina | mobile developer
+@persona Bilal | QA engineer
+@decision S1-D01 | Move the backend from Firebase to PostgreSQL | owner=Ahmed | deadline=2026-02-20 | reason=Firebase costs are rising with the number of clinics | deps=DBA access
+@decision S1-D02 | Release SMS appointment reminders after the database migration | owner=Hina | deadline=2026-03-06 | reason=patients miss appointments | deps=S1-D01
+@decision S1-D03 | Build the mobile app in Flutter | owner=Hina | reason=one codebase for Android and iOS and Hina already knows Dart
+@decision S1-D04 | Run regression testing every Friday | owner=Bilal | reason=releases keep breaking booking
+@decision S1-D05 | Add Urdu language support to the app | owner=Unassigned | deadline=2026-03-15 | reason=many patients prefer Urdu
+@decision S1-D06 | Use Twilio to send the SMS reminders | owner=Ahmed | deps=S1-D02
+@decision S1-D07 | Use the local SMS gateway instead of Twilio | owner=Ahmed | reason=cheaper per message and delivers to local numbers more reliably | deps=S1-D02
+@task S1-T01 | Write the database migration plan | assignee=Ahmed | decision=S1-D01
+@task S1-T02 | Set up the Friday regression test job | assignee=Bilal | decision=S1-D04
+
+== S1-M1 2026-02-02
+Sara: OK, it's the second of February, clinic app meeting. Um, can everyone hear me?
+Ahmed: Yeah, loud and clear.
+Hina: Yes.
+Sara: Good. So first thing, the database. Firebase is getting really expensive now that we have six clinics on it.
+Bilal: How expensive are we talking?
+Sara: The bill almost doubled last month.
+Ahmed: Yeah, the reads on the booking screen are killing us.
+Sara: So I think we should move to PostgreSQL.
+Hina: Would that break the mobile app?
+Ahmed: Not if we keep the same API. It's mostly backend work.
+Sara: Right, so we'll move to PostgreSQL, and let's target the twentieth. Ahmed, can you lead it? [D S1-D01]
+Ahmed: Sure, I'll handle it. I'll need DBA access though. [D S1-D01]
+Bilal: Is that the same DBA from the hospital project?
+Sara: Yeah, I'll ask him today.
+Ahmed: And I'll write up a migration plan first, so we know what moves when.
+Sara: Great, do that this week.
+Sara: Once the migration is done we release the SMS reminders. Hina, that's yours, early March. [D S1-D02]
+Hina: Fine, the sixth of March works for me. [D S1-D02]
+Sara: Patients keep missing appointments, so the clinics really want those reminders.
+Sara: Next, the app itself. Are we still thinking React Native?
+Hina: I'd rather not. Flutter gives us one codebase and I already know Dart.
+Bilal: React Native has more libraries though.
+Hina: True, but the calendar widgets in Flutter are much better for booking.
+Sara: OK, let's go with Flutter then. Hina owns the app. [D S1-D03]
+Hina: Sounds good. [D S1-D03]
+Bilal: Can I raise testing? Every release breaks the booking flow somehow.
+Sara: Go on.
+Bilal: I'd like a full regression run every Friday. I can own that. [D S1-D04]
+Sara: Yes, please do. Fridays it is. [D S1-D04]
+Ahmed: Did anyone see the cricket last night, by the way?
+Hina: Don't remind me.
+Sara: Ha. OK, last thing. We keep saying Urdu support.
+Hina: A lot of patients at the Saddar clinic asked for it.
+Sara: Let's say we'll add Urdu by mid March, we'll figure out who does it at some point. [D S1-D05]
+Ahmed: Fine by me. [D S1-D05]
+Bilal: Do we need a translator for that?
+Sara: Probably, but let's not get into it today.
+Sara: OK, that's everything. Thanks all.
+
+== S1-M2 2026-02-09
+Sara: OK, clinic app meeting, ninth of February. Let's go round quickly.
+Ahmed: Migration first. The plan is written and shared, it's in the drive. [T S1-T01 completed]
+Sara: Great, thanks. So we're ready to start?
+Ahmed: Mostly. But the DBA might not be around next week, he mentioned some family thing. [U S1-D01 risk]
+Sara: Hmm, that's a worry. We can't do the cut-over without him.
+Ahmed: I can still prepare the schema without him, it's only the data move that needs him.
+Sara: OK, keep going and let's watch it.
+Hina: Flutter side is going well. Login and the clinic list are working on both phones. [U S1-D03 progress]
+Sara: Nice. On iPhone too?
+Hina: Yes, Bilal tested it on his.
+Bilal: My phone is ancient, so if it runs there it runs anywhere.
+Hina: True.
+Bilal: Regression, I ran the first Friday run last week. Found two booking bugs. [U S1-D04 progress]
+Sara: Good catch. Are they fixed?
+Ahmed: One is, the time zone one is still open.
+Bilal: I'm writing the automated job now so it runs by itself every Friday.
+Sara: Perfect.
+Hina: Should we change the app colours? The clinics said the blue looks too cold.
+Sara: Let's not touch design right now, we have enough on.
+Hina: Fair.
+Ahmed: Also, the hosting invoice came, someone has to approve it.
+Sara: Send it to me, I'll approve it.
+Sara: Anything else? No? OK, thanks everyone.
+
+== S1-M3 2026-02-16
+Sara: Sixteenth of February, clinic app. Ahmed, start with the migration.
+Ahmed: Bad news. The DBA is on leave this month, so the migration can't start. [U S1-D01 blocker]
+Sara: The whole month?
+Ahmed: Yeah, till the end of February. And nobody else has access to the production server.
+Sara: OK, that's blocked then. I'll escalate it.
+Bilal: Can we ask the hospital IT team?
+Sara: I'll try, but don't count on it.
+Sara: For the SMS reminders, which provider are we using?
+Ahmed: I'd say Twilio. Good docs, I've used it before.
+Sara: OK, we'll use Twilio for the SMS. Ahmed, you set that up. [D S1-D06]
+Ahmed: Yes, I'll do it. [D S1-D06]
+Sara: And actually, Ahmed, you take the SMS reminders as a whole, since it's all backend now. [U S1-D02 change owner=Ahmed]
+Hina: That's fine with me, I've got the app screens anyway.
+Ahmed: OK, I'll own the reminders.
+Bilal: Regression. The Friday setup is done and running automatically now. [U S1-D04 completion] [T S1-T02 completed]
+Sara: Brilliant, so that's finished.
+Bilal: Yes, it emails us the report every Friday evening.
+Hina: The app is almost ready for testers, just the booking confirmation screen left. [U S1-D03 progress]
+Sara: Good. When do you think?
+Hina: Next week, hopefully.
+Ahmed: Oh, is the office closed on Friday? I heard something about a strike.
+Sara: Not that I know of. I'll check and message the group.
+Sara: OK, thanks everyone.
+
+== S1-M4 2026-02-23
+Sara: OK, twenty-third of February, last meeting this month. Migration first.
+Ahmed: The DBA is back on the second of March, so the earliest we can finish is around the twentieth.
+Sara: OK, so let's push the migration to the twentieth of March. [U S1-D01 postponement deadline=2026-03-20]
+Ahmed: Yes, that's realistic.
+Bilal: So the reminders move too?
+Sara: They depend on it, yes, we'll see.
+Ahmed: On SMS, I got a quote from the local SMS gateway. It's a lot cheaper than Twilio and it delivers better to local numbers.
+Sara: How much cheaper?
+Ahmed: About a third of the price per message.
+Sara: OK then. Instead of Twilio, let's use the local SMS gateway. [U S1-D06 replacement new=S1-D07] [D S1-D07]
+Ahmed: Great, I'll switch it over. [D S1-D07]
+Hina: Good news from me, the app shell is shipped to testers. [U S1-D03 completion]
+Sara: Excellent, so the Flutter app is done for this phase.
+Hina: Yes, the clinics have the test build.
+Bilal: I'll include it in Friday's regression.
+Sara: Great. Anyone heard from the Saddar clinic about the new hours?
+Hina: They open at nine now, not eight.
+Sara: OK, update the clinic list when you can.
+Hina: Will do.
+Sara: Alright, thanks all, see you next week.

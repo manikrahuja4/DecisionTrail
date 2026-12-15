@@ -1,0 +1,71 @@
+@scenario S3 | Restaurant POS upgrade | test
+@persona Omar | project manager
+@persona Zara | backend developer
+@persona Ali | hardware and IT
+@persona Mehwish | restaurant owner (client)
+@decision S3-D01 | Replace the receipt printers with thermal printers | owner=Ali | deadline=2026-03-12 | reason=the old printers jam and need ink | deps=printer supplier
+@decision S3-D02 | Add offline mode for card payments | owner=Zara | deadline=2026-03-20 | reason=the internet drops during the dinner rush
+@decision S3-D03 | Start a loyalty points programme | owner=Unassigned | deps=S3-D02
+@decision S3-D04 | Train the staff on the new POS | owner=Mehwish | deadline=2026-03-25 | deps=S3-D01
+@decision S3-D05 | Use SQLite on each terminal | owner=Zara | reason=terminals keep working without the network
+@decision S3-D06 | Use one local server for all terminals instead of SQLite on each | owner=Zara | reason=keeps the stock count consistent between terminals
+
+== S3-M1 2026-03-02
+Omar: OK, second of March, POS upgrade meeting. Mehwish, thanks for coming in.
+Mehwish: Of course. Honestly, the printers are my biggest headache.
+Ali: The old ones jam every night and they need ink.
+Omar: So let's replace them with thermal printers. Ali, by the twelfth? [D S3-D01]
+Ali: Yes, I'll order them this week. It depends on the supplier having stock. [D S3-D01]
+Mehwish: Which supplier?
+Ali: The one in Saddar, they did the kitchen screens.
+Mehwish: The other problem is card payments when the internet drops. We lose sales at dinner.
+Zara: I can add an offline mode, cards get queued and sent when the line is back.
+Omar: Good, offline mode for card payments, Zara, twentieth of March. [D S3-D02]
+Zara: OK, twentieth. [D S3-D02]
+Zara: For that, I'd keep a SQLite database on each terminal.
+Ali: Is that safe if one terminal dies?
+Zara: The data syncs back, it's fine.
+Omar: OK, we'll use SQLite on each terminal. [D S3-D05]
+Zara: Good, I'll set it up. [D S3-D05]
+Mehwish: My nephew keeps saying we need loyalty points.
+Omar: That needs offline payments first. We'll sort out loyalty later, as a team. [D S3-D03]
+Mehwish: Fine, later is fine. [D S3-D03]
+Omar: And once the printers are in, someone has to train the staff.
+Mehwish: I'll train them myself, by the twenty-fifth. [D S3-D04]
+Omar: Perfect, thank you. [D S3-D04]
+Ali: Can we get a second router for the kitchen too?
+Omar: Let's price it first.
+Omar: OK, that's it for today.
+
+== S3-M2 2026-03-09
+Omar: Ninth of March. Ali, printers?
+Ali: The supplier says stock is low, they're not sure they can send all six. [U S3-D01 risk]
+Omar: Hmm. Can we take three now and three later?
+Ali: I asked, they'll confirm on Friday.
+Zara: About SQLite. I tested it and the stock counts drift between terminals.
+Omar: That's bad for the kitchen.
+Zara: Instead of SQLite on each terminal, I'd use one local server in the back office.
+Omar: OK, let's do that, one local server for all terminals. [U S3-D05 replacement new=S3-D06] [D S3-D06]
+Zara: I'll set it up on the old office PC. [D S3-D06]
+Mehwish: About the training. Can we do it earlier, the twenty-second? The new waiters start then.
+Omar: Sure, move the training to the twenty-second. [U S3-D04 change deadline=2026-03-22]
+Mehwish: Great.
+Zara: Offline payments are about half done.
+Mehwish: Do we still need the paper backup book?
+Omar: Keep it until everything is installed.
+Omar: OK, thanks.
+
+== S3-M3 2026-03-16
+Omar: Sixteenth of March. Ali?
+Ali: The supplier cancelled the order completely, so we can't install anything this week. [U S3-D01 blocker]
+Mehwish: Are you serious? After a whole week?
+Ali: I'm looking for another supplier, but nothing is confirmed.
+Omar: OK, printers are blocked then. Keep looking.
+Zara: Better news, offline payments are finished, we tested it with the router unplugged. [U S3-D02 completion]
+Omar: Excellent. So that's done.
+Mehwish: About loyalty points. Honestly, my customers don't care, let's forget it.
+Omar: OK, we drop the loyalty programme. [U S3-D03 cancellation]
+Zara: Fine with me.
+Ali: Does anyone have the supplier list from the old project?
+Zara: I think it's in the shared folder.
+Omar: OK, thanks everyone.

@@ -1,0 +1,24 @@
+[00:00:04.000] Zainab: OK, fourth of May, invoicing tool kick-off. Shahid, thanks for joining.
+[00:00:08.631] Shahid: Happy to. Freelancers send me the worst invoices you can imagine.
+[00:00:13.262] Asad: First thing is a proper PDF invoice.
+[00:00:16.354] Zainab: Agreed, we generate PDF invoices. Asad, by the eighteenth?
+[00:00:20.215] Asad: Yes, I'll do the PDFs.
+[00:00:22.538] Shahid: Most of them are paid in dollars but taxed in rupees.
+[00:00:27.169] Komal: So multi-currency, PKR and USD. I'd need an exchange-rate API for that.
+[00:00:32.185] Zainab: OK, multi-currency support, Komal, by the twenty-fifth.
+[00:00:35.277] Komal: Fine, twenty-fifth.
+[00:00:36.477] Shahid: Monthly clients want the same invoice every month.
+[00:00:39.954] Zainab: Recurring invoices, yes, after the PDFs work. We'll sort out who does it.
+[00:00:45.354] Asad: Sure, we'll figure it out.
+[00:00:47.677] Shahid: The tax has to follow FBR rules, and those change all the time.
+[00:00:53.077] Zainab: Shahid, can you own the tax calculation, by the twentieth?
+[00:00:57.323] Shahid: Yes, I'll write the rules and check the numbers.
+[00:01:01.185] Asad: Should clients be able to pay online? Stripe is easy.
+[00:01:05.431] Zainab: OK, Stripe integration, Asad.
+[00:01:07.369] Asad: I'll look at it.
+[00:01:09.308] Komal: And the invoice should be emailed to the client automatically.
+[00:01:13.554] Zainab: Yes, automatic emails, Komal, once the PDF exists.
+[00:01:17.031] Komal: OK, I'll start with the invoice template.
+[00:01:20.123] Asad: Do we have a logo yet?
+[00:01:22.831] Zainab: My cousin is drawing one.
+[00:01:25.154] Zainab: OK, thanks all.

@@ -1,0 +1,14 @@
+[00:00:04.000] Hamza: Seventeenth of March. Any news from finance?
+[00:00:07.092] Danish: Nothing. Honestly, instead of Google Maps, let's use OpenStreetMap, there's no billing at all.
+[00:00:12.877] Hamza: Does it look as good?
+[00:00:15.200] Danish: Good enough for tracking, and I've used it before.
+[00:00:19.062] Hamza: OK, we switch: OpenStreetMap instead of Google Maps, Danish owns it.
+[00:00:23.692] Danish: Yes, I'll start today.
+[00:00:25.631] Sana: So my check-in page now depends on the OpenStreetMap work, not Google.
+[00:00:30.646] Hamza: Right, it follows Danish's new map.
+[00:00:33.354] Rabia: About the daily report. I'm on leave a lot next month, Hamza, can you take it over?
+[00:00:40.292] Hamza: Sure, I'll own the daily report.
+[00:00:43.000] Rabia: Thank you.
+[00:00:44.200] Danish: Should we rename the project? Tracker sounds boring.
+[00:00:47.677] Hamza: Let's not spend time on that.
+[00:00:50.385] Hamza: OK, thanks all.

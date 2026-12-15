@@ -1,0 +1,96 @@
+@scenario S2 | University LMS plugin | train
+@persona Ayesha | project manager
+@persona Usman | backend developer
+@persona Fatima | frontend developer
+@persona Dr. Kamal | client (faculty)
+@decision S2-D01 | Integrate with Moodle through its REST API | owner=Usman | deadline=2026-02-17 | reason=direct database access is not allowed by the university | deps=IT approval for API access
+@decision S2-D02 | Build the quiz analytics dashboard | owner=Fatima | deadline=2026-03-03 | reason=faculty want to see which questions students get wrong | deps=S2-D01
+@decision S2-D03 | Support single sign-on with university accounts | owner=Unassigned | deps=IT department
+@decision S2-D04 | Export grades as CSV | owner=Usman | deadline=2026-02-24 | reason=the exam office works in Excel
+@decision S2-D05 | Add a dark mode to the plugin | owner=Fatima | reason=students asked for it
+@decision S2-D06 | Pilot the plugin with one course before rollout | owner=Dr. Kamal | deadline=2026-03-10 | reason=limit the damage if something breaks | deps=S2-D02
+@task S2-T01 | Generate Moodle API keys | assignee=Usman | decision=S2-D01
+
+== S2-M1 2026-02-03
+Ayesha: Right, it's the third of February, LMS plugin kick-off. Dr. Kamal, thanks for joining.
+Dr. Kamal: My pleasure. I've been waiting for this for a year.
+Ayesha: So, how do we get the quiz data out of Moodle? Usman?
+Usman: The university won't let us touch the database directly. So the REST API is the only option.
+Ayesha: OK, we'll integrate through the Moodle REST API. Usman, can you take it, by the seventeenth? [D S2-D01]
+Usman: Yes, I'll take it. But IT has to approve API access first. [D S2-D01]
+Ayesha: I'll send them the request today.
+Usman: I also need them to generate API keys for us.
+Fatima: Is the API fast enough for big courses?
+Usman: Should be, we only pull once a night.
+Ayesha: Then the main feature, the quiz analytics dashboard. Fatima, that's yours, and it needs the API first. [D S2-D02]
+Fatima: Sure. Third of March is doable if the API is ready by mid-February. [D S2-D02]
+Dr. Kamal: I mostly want to see which questions everyone gets wrong.
+Fatima: That will be the first chart.
+Dr. Kamal: What about logging in with our university accounts? Students hate new passwords.
+Ayesha: Single sign-on. Yes, we should do it, someone should look into SSO with the IT department. [D S2-D03]
+Usman: Yeah, agreed, we'll sort it out. [D S2-D03]
+Dr. Kamal: The exam office also asked for grades in Excel.
+Usman: I can export grades as CSV, that opens in Excel. By the twenty-fourth. [D S2-D04]
+Ayesha: Good, CSV export, Usman. [D S2-D04]
+Fatima: Students in the feedback form asked for dark mode.
+Ayesha: Fine, add a dark mode, Fatima, no rush. [D S2-D05]
+Fatima: OK. [D S2-D05]
+Dr. Kamal: Before the whole faculty uses this, I'd like to try it on one of my own courses.
+Ayesha: A pilot with one course. Dr. Kamal, you'll run it, around the tenth of March, after the dashboard? [D S2-D06]
+Dr. Kamal: Yes, I'll use my second-year databases course. [D S2-D06]
+Usman: Is the cafeteria still closed, by the way?
+Fatima: Until Thursday, apparently.
+Ayesha: OK, I think that's it. Thanks everyone.
+
+== S2-M2 2026-02-10
+Ayesha: Tenth of February. Usman, API?
+Usman: IT hasn't approved API access, so we can't start the integration. [U S2-D01 blocker]
+Ayesha: Still nothing? I sent the request a week ago.
+Usman: They said the person who signs it is travelling.
+Dr. Kamal: I can call the IT director, I know him.
+Ayesha: Please do, that would help.
+Fatima: Dark mode is half done, the colour tokens are in. [U S2-D05 progress]
+Ayesha: Nice.
+Usman: I started the CSV export with sample data, so it's not waiting on the API. [U S2-D04 progress]
+Fatima: Can we use the university logo on the dashboard?
+Dr. Kamal: You'll need permission from marketing for that.
+Ayesha: Let's leave the logo out for now.
+Fatima: OK, plain header then.
+Ayesha: Anything else? No. Thanks.
+
+== S2-M3 2026-02-17
+Ayesha: Seventeenth of February. Usman?
+Usman: Good news, the approval came in yesterday, so we can start on the API now. [U S2-D01 progress resolved]
+Dr. Kamal: My call worked, then.
+Ayesha: Thank you, Dr. Kamal. Usman, we're back on track then?
+Usman: Yes, I'll have the first sync running this week.
+Fatima: About dark mode. Honestly, nobody in the pilot will use it and it's doubling my CSS.
+Ayesha: Hmm. Let's drop dark mode then. [U S2-D05 cancellation]
+Dr. Kamal: I agree, the dashboard matters far more.
+Fatima: OK, I'll remove the half-finished bits.
+Ayesha: And Usman, now that you have the API work, let Fatima take the CSV export. [U S2-D04 change owner=Fatima]
+Fatima: Sure, I'll finish it, the hard part is done.
+Usman: I'll send you my branch.
+Dr. Kamal: Will students see their own analytics?
+Ayesha: Not in this version, only teachers.
+Dr. Kamal: That's fine.
+Ayesha: OK, thanks all.
+
+== S2-M4 2026-02-24
+Ayesha: Twenty-fourth of February. Usman, how's the API?
+Usman: The keys are generated and the sync runs. [T S2-T01 completed]
+Usman: But the API rate limit might be a problem for big courses, we hit it twice yesterday. [U S2-D01 risk]
+Ayesha: How bad is it?
+Usman: It still works, it just slows down. I'm adding a retry.
+Ayesha: OK, keep an eye on it.
+Fatima: For the dashboard, I can't finish by the third with the API this late. Can we move it?
+Ayesha: Let's move the dashboard to the seventeenth of March. [U S2-D02 postponement deadline=2026-03-17]
+Fatima: Thanks, that's realistic.
+Dr. Kamal: Then my pilot moves a bit too, I suppose.
+Ayesha: Probably, let's see next week.
+Fatima: The CSV export is done, the exam office already tested it. [U S2-D04 completion]
+Ayesha: Great, that's one finished.
+Dr. Kamal: They were very happy with it.
+Usman: Do we have a name for the plugin yet?
+Ayesha: Not yet, let's think about it.
+Ayesha: OK, thanks everyone.

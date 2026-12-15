@@ -1,0 +1,24 @@
+[00:00:04.000] Rehan: OK, seventh of April, school attendance project. Ms. Farah, thank you for hosting.
+[00:00:09.400] Ms. Farah: Welcome. The paper registers take ten minutes of every class.
+[00:00:13.646] Saba: QR codes would make it a few seconds. Students scan, done.
+[00:00:18.277] Rehan: OK, QR-code attendance. Saba, by the twenty-first?
+[00:00:21.369] Saba: Yes, I'll own it, but we need the tablets bought first.
+[00:00:26.000] Ms. Farah: The tablets are ordered, they should come next week.
+[00:00:29.862] Ms. Farah: Parents also want to know the same day when a child is absent.
+[00:00:35.262] Rehan: Parent SMS on absence then. Noman, after QR attendance works, by the fifth of May.
+[00:00:41.431] Noman: OK, fifth of May.
+[00:00:43.369] Noman: Teachers will want a dashboard too.
+[00:00:46.077] Rehan: Yes, Noman, a teacher dashboard.
+[00:00:48.400] Noman: Sure.
+[00:00:49.600] Saba: The student list is all in Excel.
+[00:00:52.692] Rehan: We'll import it from Excel by the fourteenth, we'll see who has time.
+[00:00:58.092] Saba: Fine, we'll manage it.
+[00:01:00.031] Ms. Farah: I want to keep the paper registers for one term, just in case.
+[00:01:05.431] Rehan: That's sensible, Ms. Farah, you keep them as a backup this term.
+[00:01:10.446] Ms. Farah: I will.
+[00:01:11.646] Saba: And the tablets should only use the school Wi-Fi, mobile data is too expensive.
+[00:01:17.431] Rehan: Agreed, Wi-Fi only. Saba owns that setup.
+[00:01:20.523] Saba: OK.
+[00:01:21.723] Noman: Is sports day still on the twentieth?
+[00:01:24.815] Ms. Farah: Yes, you're all invited.
+[00:01:26.754] Rehan: Thanks, everyone.

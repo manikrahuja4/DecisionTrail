@@ -1,0 +1,98 @@
+# IS1009 (train split). Labels follow docs/dataset/ANNOTATION_GUIDELINE.md v1.0.
+# U meeting segment | is_decision | decision_id | linked_decision_id | update_type | status | notes
+
+# --- IS1009a
+U IS1009a 110 | yes | IS1009a.D01 | | | Active |
+U IS1009a 111 | yes | IS1009a.D02 | | | Active |
+U IS1009a 136 | yes | IS1009a.D03 | | | Active |
+U IS1009a 141 | yes | IS1009a.D03 | | | Active |
+U IS1009a 142 | yes | IS1009a.D03 | | | Active |
+U IS1009a 160 | yes | IS1009a.D03 | | | Active | PM supports a different design; tentative; disagree-AMI: not linked by AMI
+U IS1009a 165 | yes | IS1009a.D03 | | | Active |
+U IS1009a 182 | yes | IS1009a.D04 | | | Active | proposal
+U IS1009a 191 | yes | IS1009a.D04 | | | Active |
+U IS1009a 193 | yes | IS1009a.D04 | | | Active | beep or blinking light; disagree-AMI: not linked by AMI
+U IS1009a 259 | no | | | | | task IS1009a.A01
+U IS1009a 265 | no | | | | | task IS1009a.A01 (acceptance)
+U IS1009a 269 | no | | | | | task IS1009a.A02
+U IS1009a 271 | no | | | | | task IS1009a.A02
+U IS1009a 273 | no | | | | | task IS1009a.A03
+U IS1009a 274 | no | | | | | task IS1009a.A03
+
+# --- IS1009b
+U IS1009b 82 | yes | IS1009b.D01 | IS1009a.D03 | change | Active;Active | whole-house control not possible within budget; multi-purpose scope narrowed
+U IS1009b 87 | yes | IS1009b.D01 | | | Active |
+U IS1009b 93 | yes | IS1009b.D02 | | | Active |
+U IS1009b 107 | yes | IS1009b.D03 | | | Active |
+U IS1009b 115 | yes | IS1009b.D02 | | | Active | restatement; disagree-AMI: not linked by AMI
+U IS1009b 145 | no | | IS1009a.D04 | no_relation | Active | finder features restated; no new information
+U IS1009b 597 | yes | IS1009b.D04 | | | Active |
+U IS1009b 662 | yes | IS1009b.D04 | | | Active |
+U IS1009b 663 | yes | IS1009b.D04 | | | Active | sub-groups only if money permits; tentative; disagree-AMI: not linked by AMI
+
+# --- IS1009c
+U IS1009c 447 | yes | IS1009c.D02 | | | Active |
+U IS1009c 451 | yes | IS1009c.D02 | | | Active |
+U IS1009c 452 | yes | IS1009c.D02 | | | Active | reason: most cost-effective
+U IS1009c 463 | yes | IS1009c.D01 | | | Active | disagree-AMI: not linked by AMI
+U IS1009c 465 | yes | IS1009c.D01 | | | Active |
+U IS1009c 471 | yes | IS1009c.D01 | | | Active |
+U IS1009c 507 | no | | | | | task IS1009c.A03 (U_I_D_ = user interface designer)
+U IS1009c 509 | no | | | | | task IS1009c.A01
+U IS1009c 511 | no | | | | | task IS1009c.A02
+U IS1009c 513 | no | | | | | task IS1009c.A04
+
+# --- IS1009d
+U IS1009d 59 | yes | IS1009d.D01 | IS1009c.D01 | progress | Active;Active | prototype carries out the bright, colourful design decision
+U IS1009d 62 | yes | IS1009d.D01 | | | Active |
+U IS1009d 64 | yes | IS1009d.D01 | | | Active |
+U IS1009d 68 | yes | IS1009d.D02 | IS1009a.D03 | no_relation | Active;Active | compactness restated
+U IS1009d 81 | yes | IS1009d.D04 | | | Active |
+U IS1009d 91 | yes | IS1009d.D07 | | | Active |
+U IS1009d 105 | yes | IS1009d.D05 | | | Active |
+U IS1009d 107 | yes | IS1009d.D05 | | | Active |
+U IS1009d 111 | yes | IS1009d.D05 | | | Active |
+U IS1009d 114 | yes | IS1009d.D05 | | | Active |
+U IS1009d 116 | yes | IS1009d.D05 | | | Active | disagree-AMI: not linked by AMI; listed in the decision
+U IS1009d 118 | yes | IS1009d.D05 | | | Active |
+U IS1009d 132 | yes | IS1009d.D05 | | | Active |
+U IS1009d 212 | yes | IS1009d.D06 | | | Active |
+U IS1009d 246 | yes | IS1009d.D03 | | | Active |
+U IS1009d 249 | yes | IS1009d.D03 | | | Active |
+U IS1009d 412 | yes | IS1009d.D08 | | | Active |
+U IS1009d 510 | yes | IS1009d.D08 | IS1009c.D03 | completion | Active;Completed | cost check done; voice recognition left out
+U IS1009d 520 | yes | IS1009d.D09 | | | Active |
+U IS1009d 531 | yes | IS1009d.D09 | | | Active |
+
+# DEC decision_id | owner | deadline | reason | dependencies | linked_decision_id | update_type | status | notes
+DEC IS1009a.D01 | PM | | | | | | Active | owner inferred (PM owns finance)
+DEC IS1009a.D02 | PM | | | IS1009a.D01 | | | Active | owner inferred
+DEC IS1009a.D03 | Unassigned | | current remotes are long and single-purpose | | | | Active | multi-purpose scope narrowed in IS1009b.D01
+DEC IS1009a.D04 | Unassigned | | | | | | Active |
+DEC IS1009b.D01 | Unassigned | | not possible within the budget | | IS1009a.D03 | change | Active |
+DEC IS1009b.D02 | Unassigned | | instruction from management | | | | Active | requirement from management
+DEC IS1009b.D03 | Unassigned | | the product must be identifiable as the company's | | | | Active | requirement from management
+DEC IS1009b.D04 | ME | | a family cannot buy three different remotes | | | | Active | owner inferred (marketing)
+DEC IS1009c.D01 | Unassigned | | | | | | Active | voice recognition later left out (IS1009d 510)
+DEC IS1009c.D02 | ID | | most cost-effective | | | | Active | owner inferred
+DEC IS1009c.D03 | ID | "before the next meeting" | | | | | Completed | no selected evidence utterance in IS1009c; completed by the cost evaluation in IS1009d (510)
+DEC IS1009d.D01 | ID | | attractive | IS1009c.D01 | | | Active | owner inferred (ID presented the model)
+DEC IS1009d.D02 | ID | | fits easily into the hand | | IS1009a.D03 | no_relation | Active | owner inferred
+DEC IS1009d.D03 | UI | | | | | | Active | owner inferred
+DEC IS1009d.D04 | ID | | | | | | Active | owner inferred
+DEC IS1009d.D05 | UI | | | | | | Active | owner inferred (UI presented the features)
+DEC IS1009d.D06 | UI | | | IS1009d.D05 | | | Active | owner inferred
+DEC IS1009d.D07 | ID | | | | | | Active | owner inferred
+DEC IS1009d.D08 | PM | | | | IS1009c.D03 | completion | Active | owner inferred (PM ran the cost evaluation)
+DEC IS1009d.D09 | Unassigned | | 4.30 euro of budget left | IS1009d.D08 | | | Active |
+
+# ACT action_id | owner | deadline | linked_decision_id | notes
+ACT IS1009a.A01 | ID | "next meeting" | |
+ACT IS1009a.A02 | UI | "next meeting" | |
+ACT IS1009a.A03 | ME | "next meeting" | |
+ACT IS1009b.A01 | | | | AMI action sentence is *NA*; no action
+ACT IS1009c.A01 | ME | "next meeting" | |
+ACT IS1009c.A02 | ID;UI | "next meeting" | | "the two of you" (511)
+ACT IS1009c.A03 | UI | "next meeting" | | disagree-AMI: the summary says industrial designer, but 507 assigns it to the U_I_D_
+ACT IS1009c.A04 | external (coaches) | | | not a team task
+ACT IS1009d.A01 | | | | AMI action sentence is *NA*; no action

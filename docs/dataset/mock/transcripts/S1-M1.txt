@@ -1,0 +1,38 @@
+[00:00:04.000] Sara: OK, it's the second of February, clinic app meeting. Um, can everyone hear me?
+[00:00:09.785] Ahmed: Yeah, loud and clear.
+[00:00:11.723] Hina: Yes.
+[00:00:12.923] Sara: Good. So first thing, the database. Firebase is getting really expensive now that we have six clinics on it.
+[00:00:20.631] Bilal: How expensive are we talking?
+[00:00:22.954] Sara: The bill almost doubled last month.
+[00:00:25.662] Ahmed: Yeah, the reads on the booking screen are killing us.
+[00:00:29.908] Sara: So I think we should move to PostgreSQL.
+[00:00:33.385] Hina: Would that break the mobile app?
+[00:00:36.092] Ahmed: Not if we keep the same API. It's mostly backend work.
+[00:00:40.723] Sara: Right, so we'll move to PostgreSQL, and let's target the twentieth. Ahmed, can you lead it?
+[00:00:47.277] Ahmed: Sure, I'll handle it. I'll need DBA access though.
+[00:00:51.138] Bilal: Is that the same DBA from the hospital project?
+[00:00:55.000] Sara: Yeah, I'll ask him today.
+[00:00:57.323] Ahmed: And I'll write up a migration plan first, so we know what moves when.
+[00:01:03.108] Sara: Great, do that this week.
+[00:01:05.431] Sara: Once the migration is done we release the SMS reminders. Hina, that's yours, early March.
+[00:01:11.600] Hina: Fine, the sixth of March works for me.
+[00:01:15.077] Sara: Patients keep missing appointments, so the clinics really want those reminders.
+[00:01:19.708] Sara: Next, the app itself. Are we still thinking React Native?
+[00:01:23.954] Hina: I'd rather not. Flutter gives us one codebase and I already know Dart.
+[00:01:29.354] Bilal: React Native has more libraries though.
+[00:01:32.062] Hina: True, but the calendar widgets in Flutter are much better for booking.
+[00:01:37.077] Sara: OK, let's go with Flutter then. Hina owns the app.
+[00:01:41.323] Hina: Sounds good.
+[00:01:42.523] Bilal: Can I raise testing? Every release breaks the booking flow somehow.
+[00:01:47.154] Sara: Go on.
+[00:01:48.354] Bilal: I'd like a full regression run every Friday. I can own that.
+[00:01:53.369] Sara: Yes, please do. Fridays it is.
+[00:01:56.077] Ahmed: Did anyone see the cricket last night, by the way?
+[00:02:00.323] Hina: Don't remind me.
+[00:02:01.877] Sara: Ha. OK, last thing. We keep saying Urdu support.
+[00:02:05.738] Hina: A lot of patients at the Saddar clinic asked for it.
+[00:02:10.369] Sara: Let's say we'll add Urdu by mid March, we'll figure out who does it at some point.
+[00:02:17.308] Ahmed: Fine by me.
+[00:02:18.862] Bilal: Do we need a translator for that?
+[00:02:21.954] Sara: Probably, but let's not get into it today.
+[00:02:25.431] Sara: OK, that's everything. Thanks all.

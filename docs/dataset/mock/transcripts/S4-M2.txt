@@ -1,0 +1,12 @@
+[00:00:04.000] Hamza: Tenth of March. Danish, maps?
+[00:00:06.323] Danish: Finance still hasn't approved billing, and they say it might take a while.
+[00:00:11.723] Rabia: I've emailed them twice.
+[00:00:13.662] Hamza: OK, that's a risk. Let's keep an eye on it.
+[00:00:17.908] Danish: The VPS is set up, the app is deployed there already.
+[00:00:22.538] Hamza: Great, that one's done.
+[00:00:24.477] Sana: Check-in page has the layout, waiting on the map for the location part.
+[00:00:29.877] Rabia: Drivers asked if it works without data.
+[00:00:32.969] Sana: Partly, we'll see.
+[00:00:34.523] Hamza: Did the new van arrive, Rabia?
+[00:00:37.231] Rabia: Yesterday, finally.
+[00:00:38.431] Hamza: OK, thanks everyone.

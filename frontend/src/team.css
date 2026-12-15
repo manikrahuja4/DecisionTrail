@@ -1,0 +1,55 @@
+/* Project switcher, Team & access screen and member pickers. */
+.app-shell .project-switcher { position:relative; margin:24px 2px 14px; padding-bottom:14px; border-bottom:1px solid #ffffff15; }
+.project-switcher-trigger { display:flex; align-items:center; gap:10px; width:100%; padding:8px 9px; border:1px solid transparent; border-radius:9px; background:transparent; color:#e0ebdf; font:inherit; text-align:left; cursor:pointer; transition:background .15s, border-color .15s; }
+.project-switcher-trigger:hover, .project-switcher-trigger[aria-expanded="true"] { background:#ffffff0d; border-color:#ffffff1a; }
+.project-switcher-trigger:focus-visible { outline:2px solid #9fd0b3; outline-offset:2px; }
+.project-switcher-trigger .workspace-emblem { flex:none; width:30px; height:30px; border-radius:8px; background:#315e4a; color:#dfeccf; font-size:13px; font-weight:700; display:grid; place-items:center; }
+.project-switcher-text { display:flex; flex-direction:column; flex:1; min-width:0; gap:3px; }
+.project-switcher-text strong { font-size:12.5px; font-weight:600; color:#eef5ec; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.project-switcher-text small { font-size:10px; color:#9fbbab; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.project-switcher-chevron { flex:none; color:#9fbbab; }
+.project-menu { position:absolute; z-index:30; top:calc(100% - 8px); left:0; right:0; padding:6px; background:#fff; color:#233630; border:1px solid #dfe6dc; border-radius:10px; box-shadow:0 14px 34px #0b231a38, 0 2px 6px #0b231a1f; animation:project-menu-in .12s ease-out; }
+@keyframes project-menu-in { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:none; } }
+.project-menu-heading { padding:6px 8px 5px; font-size:9.5px; font-weight:650; letter-spacing:.6px; text-transform:uppercase; color:#8a968d; }
+.project-menu-list { max-height:260px; overflow-y:auto; }
+.project-menu-item { display:flex; align-items:center; gap:9px; width:100%; padding:7px 8px; border:0; border-radius:7px; background:transparent; color:inherit; font:inherit; text-align:left; cursor:pointer; }
+.project-menu-item:hover, .project-menu-item:focus-visible { background:#eef4ea; outline:none; }
+.project-menu-item[aria-checked="true"] { background:#e7f0e1; }
+.project-menu-emblem { flex:none; width:24px; height:24px; border-radius:6px; display:grid; place-items:center; background:#e4ecdc; color:#4f6b43; font-size:11px; font-weight:700; }
+.project-menu-item[aria-checked="true"] .project-menu-emblem { background:#194f40; color:#e6f0dd; }
+.project-menu-text { display:flex; flex-direction:column; flex:1; min-width:0; gap:2px; }
+.project-menu-text>span { font-size:12px; font-weight:550; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.project-menu-text small { font-size:10px; color:#7a867e; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.project-menu-check { flex:none; color:#194f40; }
+.project-menu-separator { height:1px; margin:5px 2px; background:#e8ede5; }
+.project-menu-create { color:#194f40; }
+.project-menu-create .project-menu-emblem { background:transparent; border:1px dashed #b9c9b3; color:#194f40; }
+
+.project-summary-row { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+.project-summary h2 { font-size:19px; font-weight:600; letter-spacing:-.4px; margin-bottom:8px; overflow-wrap:anywhere; }
+.project-summary .caption { display:block; margin-top:10px; }
+.project-summary .form-buttons { display:flex; gap:10px; }
+
+.you-tag { display:inline-block; margin-left:8px; padding:1px 6px; border-radius:4px; background:#edf4e7; color:#5c7d45; font-size:9px; font-weight:600; vertical-align:middle; }
+.role-select { border:1px solid #dce4d5; border-radius:7px; padding:7px 9px; font-size:11px; background:#fcfdf9; color:inherit; }
+.member-confirm { display:flex; align-items:center; gap:8px; font-size:11px; color:#9e4e34; white-space:nowrap; }
+.add-member-form { display:grid; grid-template-columns:minmax(0,1fr) 170px auto; gap:12px; align-items:end; padding:20px 25px 6px; border-top:1px solid var(--line); }
+.add-member-form label { display:flex; flex-direction:column; gap:8px; font-size:12px; font-weight:550; }
+.add-member-form select { border:1px solid #dce4d5; border-radius:7px; padding:11px; font-size:12px; background:#fcfdf9; color:inherit; }
+.add-member-note { padding:6px 25px 20px; }
+
+.assignee-field { display:flex; flex-direction:column; gap:8px; }
+.assignee-field>label { display:flex; flex-direction:column; gap:8px; }
+.reassign-note { color:#9e6a34; font-size:10px; line-height:1.6; }
+.reassign-flag { display:inline-block; margin-left:6px; padding:2px 7px; border-radius:4px; background:#fbf2df; color:#9a7330; font-size:9px; font-weight:600; letter-spacing:.2px; white-space:nowrap; }
+.inline-reassign { margin-top:10px; padding:12px; border:1px solid var(--line); border-radius:8px; background:#fafcf7; }
+.inline-reassign .assignee-field select, .inline-reassign .assignee-field input { border:1px solid #dce4d5; border-radius:7px; padding:9px; font-size:12px; background:#fff; color:inherit; }
+.speaker-assignee { margin:18px 0 12px; }
+
+@media(max-width:760px) {
+  .add-member-form { grid-template-columns:1fr; padding:18px 16px 6px; }
+  .add-member-note { padding:6px 16px 18px; }
+  .project-summary-row { flex-direction:column; }
+  .member-row .role-select { max-width:120px; font-size:10px; }
+  .member-confirm { white-space:normal; flex-wrap:wrap; }
+}

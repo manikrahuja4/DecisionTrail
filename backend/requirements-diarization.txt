@@ -1,0 +1,3 @@
+# Local speaker identification (sherpa-onnx, CPU, no PyTorch).
+# Models: scripts/download_diarization_model.py (checksum-verified, no account needed).
+sherpa-onnx>=2.0,<3

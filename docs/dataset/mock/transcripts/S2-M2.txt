@@ -1,0 +1,14 @@
+[00:00:04.000] Ayesha: Tenth of February. Usman, API?
+[00:00:06.323] Usman: IT hasn't approved API access, so we can't start the integration.
+[00:00:10.954] Ayesha: Still nothing? I sent the request a week ago.
+[00:00:14.815] Usman: They said the person who signs it is travelling.
+[00:00:18.677] Dr. Kamal: I can call the IT director, I know him.
+[00:00:22.538] Ayesha: Please do, that would help.
+[00:00:24.862] Fatima: Dark mode is half done, the colour tokens are in.
+[00:00:29.108] Ayesha: Nice.
+[00:00:30.308] Usman: I started the CSV export with sample data, so it's not waiting on the API.
+[00:00:36.477] Fatima: Can we use the university logo on the dashboard?
+[00:00:40.338] Dr. Kamal: You'll need permission from marketing for that.
+[00:00:43.431] Ayesha: Let's leave the logo out for now.
+[00:00:46.523] Fatima: OK, plain header then.
+[00:00:48.462] Ayesha: Anything else? No. Thanks.

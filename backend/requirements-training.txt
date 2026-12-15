@@ -1,0 +1,12 @@
+# QLoRA fine-tuning of the local extraction model (FYP-I Gantt row 11).
+# Install into a separate environment so the app's .venv stays small:
+#   py -3.12 -m venv .venv-train
+#   .venv-train\Scripts\python -m pip install torch --index-url https://download.pytorch.org/whl/cu126
+#   .venv-train\Scripts\python -m pip install -r backend/requirements-training.txt
+transformers>=4.46
+peft>=0.13
+bitsandbytes>=0.45
+trl>=0.12
+datasets>=3.0
+accelerate>=1.0
+pydantic>=2.0

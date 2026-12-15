@@ -1,0 +1,2 @@
+task_id,scenario,title,assignee,decision_id,final_status,evidence_utterance_keys,source,annotator
+S8-T01,S8,Design the invoice template,Komal,S8-D06,Completed,S8-M2:0008,Meeting Extracted,CLAUDE

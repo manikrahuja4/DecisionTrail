@@ -1,4 +1,5 @@
 .venv/
+.venv-train/
 node_modules/
 dist/
 data/
@@ -12,3 +13,13 @@ __pycache__/
 *.log
 test-results/
 playwright-report/
+
+# Recorded meetings for the dataset: scripts and answer keys are kept, audio is not
+recordings/**/*.m4a
+recordings/**/*.mp3
+recordings/**/*.wav
+recordings/**/*.aac
+recordings/**/*.ogg
+recordings/**/*.flac
+recordings/**/*.webm
+recordings/**/*.mp4

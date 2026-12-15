@@ -1,0 +1,44 @@
+{
+  "mock": {
+    "utterance_precision": 0.522,
+    "utterance_recall": 0.667,
+    "utterance_f1": 0.586,
+    "decision_recall": 0.889,
+    "decision_precision": 0.515,
+    "owner_accuracy": 0.438,
+    "deadline_accuracy": 0.688,
+    "gold_decisions": 18,
+    "predicted_decisions": 33,
+    "chunks": 12,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 3.408
+  },
+  "mock/test": {
+    "utterance_precision": 0.567,
+    "utterance_recall": 0.708,
+    "utterance_f1": 0.63,
+    "decision_recall": 0.917,
+    "decision_precision": 0.522,
+    "owner_accuracy": 0.273,
+    "deadline_accuracy": 0.545,
+    "gold_decisions": 12,
+    "predicted_decisions": 23,
+    "chunks": 9,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 3.302
+  },
+  "mock/validation": {
+    "utterance_precision": 0.438,
+    "utterance_recall": 0.583,
+    "utterance_f1": 0.5,
+    "decision_recall": 0.833,
+    "decision_precision": 0.5,
+    "owner_accuracy": 0.8,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 6,
+    "predicted_decisions": 10,
+    "chunks": 3,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 3.723
+  }
+}

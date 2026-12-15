@@ -1,0 +1,10 @@
+[00:00:04.000] Nadia: Twenty-fifth of March. Iqra, alerts?
+[00:00:06.323] Iqra: If scanning slips again, the low-stock alerts slip too, they need scanned data.
+[00:00:11.723] Nadia: Right, that's a risk for the alerts.
+[00:00:14.815] Faisal: The scanners are still on track for early April.
+[00:00:18.677] Iqra: Role-based access for nurses is done, the nurses tested it this morning.
+[00:00:23.692] Dr. Saeed: Yes, they can see everything but edit nothing. Perfect.
+[00:00:27.554] Nadia: Great, that's finished.
+[00:00:29.108] Faisal: Can we get a second monitor in the store room?
+[00:00:33.354] Dr. Saeed: I'll ask admin.
+[00:00:34.908] Nadia: OK, thanks all.

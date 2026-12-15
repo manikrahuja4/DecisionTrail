@@ -1,0 +1,5 @@
+﻿decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+IS1009a.D01,IS1009,IS1009a,1,train,IS1009a.elana.s.14,110,1,372.72,Selling price will be twenty five Euro.,,,,,,,,HA,
+IS1009a.D02,IS1009,IS1009a,1,train,IS1009a.elana.s.15,111,1,377.25,Company aims to profit fifty million Euro.,,,,,,,,HA,
+IS1009a.D03,IS1009,IS1009a,1,train,IS1009a.elana.s.16,136;141;142;165,4,461.46,"It should be compact, multi-functional, different in shape/color/material.",,,,,,,,HA,
+IS1009a.D04,IS1009,IS1009a,1,train,IS1009a.elana.s.17,182;191,2,542.32,Have a locator to help find the remote when it is lost.,,,,,,,,HA,

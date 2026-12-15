@@ -1,0 +1,7 @@
+decision_id,scenario,split,meeting_id,evidence_utterance_keys,decision_text,owner,initial_owner,deadline,initial_deadline,reason,tasks,dependencies,replaces,superseded_by,final_status,status_history,owner_history,deadline_history,annotator,notes
+S5-D01,S5,train,S5-M1,S5-M1:0003;S5-M1:0004,Add barcode scanning for medicine stock,Faisal,Faisal,2026-04-10,2026-03-18,manual counting causes mistakes,,scanner hardware delivery,,,Delayed,"M1 Active (T1); M2 Blocked (T5, blocker); M3 Delayed (T9, postponement)",,M3 2026-03-18 -> 2026-04-10,CLAUDE,
+S5-D02,S5,train,S5-M1,S5-M1:0007;S5-M1:0008,Send low-stock alerts to the pharmacy,Iqra,Iqra,2026-03-25,2026-03-25,,,S5-D01,,,At Risk,"M1 Active (T1); M4 At Risk (T2, risk)",,,CLAUDE,
+S5-D03,S5,train,S5-M1,S5-M1:0011;S5-M1:0012,Produce a monthly expiry report,Iqra,Iqra,,,expired medicines are found too late,,,,,Completed,"M1 Active (T1); M2 Completed (T11, completion)",,,CLAUDE,
+S5-D04,S5,train,S5-M1,S5-M1:0014;S5-M1:0015,Migrate the old Excel stock records,Unassigned,Unassigned,2026-03-20,2026-03-20,,,,,,Active,M1 Active (T1),,,CLAUDE,
+S5-D05,S5,train,S5-M1,S5-M1:0017;S5-M1:0018,Add role-based access for nurses,Iqra,Faisal,,,nurses should not edit stock levels,,,,,Completed,"M1 Active (T1); M3 Active (T13, change); M4 Completed (T11, completion)",M3 Faisal -> Iqra,,CLAUDE,
+S5-D06,S5,train,S5-M1,S5-M1:0019;S5-M1:0020,Build a mobile app for ward staff,Nadia,Nadia,,,,,,,,Cancelled,"M1 Active (T1); M2 Cancelled (T14, cancellation)",,,CLAUDE,

@@ -1,0 +1,7 @@
+decision_id,scenario,split,meeting_id,evidence_utterance_keys,decision_text,owner,initial_owner,deadline,initial_deadline,reason,tasks,dependencies,replaces,superseded_by,final_status,status_history,owner_history,deadline_history,annotator,notes
+S8-D01,S8,test,S8-M1,S8-M1:0003;S8-M1:0004,Generate invoices as PDF files,Asad,Asad,2026-05-18,2026-05-18,clients expect a PDF they can print,,,,,Completed,"M1 Active (T1); M2 Completed (T11, completion)",,,CLAUDE,
+S8-D02,S8,test,S8-M1,S8-M1:0007;S8-M1:0008,Support multiple currencies (PKR and USD),Komal,Komal,2026-05-25,2026-05-25,most freelancers are paid in dollars,,exchange-rate API,,,At Risk,"M1 Active (T1); M2 Blocked (T5, blocker); M3 Active (T6, progress); M4 At Risk (T2, risk)",,,CLAUDE,
+S8-D03,S8,test,S8-M1,S8-M1:0010;S8-M1:0011,Add recurring invoices,Unassigned,Unassigned,,,,,S8-D01,,,Active,M1 Active (T1),,,CLAUDE,
+S8-D04,S8,test,S8-M1,S8-M1:0013;S8-M1:0014,Calculate tax according to FBR rules,Zainab,Shahid,2026-06-05,2026-05-20,,,,,,Delayed,"M1 Active (T1); M3 Active (T13, change); M4 Delayed (T7, postponement)",M3 Shahid -> Zainab,M4 2026-05-20 -> 2026-06-05,CLAUDE,
+S8-D05,S8,test,S8-M1,S8-M1:0016;S8-M1:0017,Integrate Stripe for online payment,Asad,Asad,,,,,,,,Cancelled,"M1 Active (T1); M3 Cancelled (T14, cancellation)",,,CLAUDE,
+S8-D06,S8,test,S8-M1,S8-M1:0019;S8-M1:0020,Email invoices to clients automatically,Komal,Komal,,,,S8-T01,S8-D01,,,Completed,"M1 Active (T1); M4 Completed (T11, completion)",,,CLAUDE,

@@ -1,0 +1,123 @@
+# TS3005 (train split). Labels follow docs/dataset/ANNOTATION_GUIDELINE.md v1.0.
+# U meeting segment | is_decision | decision_id | linked_decision_id | update_type | status | notes
+
+# --- TS3005a
+U TS3005a 262 | yes | TS3005a.D01 | | | Active |
+U TS3005a 499 | no | | | | | task TS3005a.A01
+U TS3005a 500 | no | | | | | task TS3005a.A03
+U TS3005a 514 | no | | | | | task TS3005a.A02
+
+# --- TS3005b
+U TS3005b 286 | yes | TS3005b.D01 | | | Active | reason for the requirement
+U TS3005b 288 | yes | TS3005b.D01 | | | Active |
+U TS3005b 289 | yes | TS3005b.D02 | | | Active |
+U TS3005b 290 | yes | TS3005b.D02 | | | Active | reason
+U TS3005b 294 | yes | TS3005b.D03 | | | Active |
+U TS3005b 296 | yes | TS3005b.D04 | | | Active |
+U TS3005b 297 | yes | TS3005b.D04 | | | Active |
+U TS3005b 419 | yes | TS3005b.D06 | | | Active | proposal
+U TS3005b 459 | yes | TS3005b.D06 | | | Active | question confirming the proposal
+U TS3005b 461 | yes | TS3005b.D06 | | | Active | acceptance
+U TS3005b 546 | yes | TS3005b.D06 | | | Active | tentative ("for now")
+U TS3005b 586 | yes | TS3005b.D05 | | | Active |
+U TS3005b 590 | yes | TS3005b.D05 | | | Active |
+U TS3005b 593 | yes | TS3005b.D05 | | | Active |
+U TS3005b 604 | yes | TS3005b.D07 | | | Active |
+U TS3005b 609 | yes | TS3005b.D05 | | | Active |
+U TS3005b 661 | yes | TS3005b.D08 | | | Active |
+U TS3005b 664 | yes | TS3005b.D09 | | | Active |
+U TS3005b 679 | yes | TS3005b.D10 | | | Active |
+U TS3005b 686 | yes | TS3005b.D11 | | | Active |
+U TS3005b 688 | yes | TS3005b.D11 | | | Active |
+U TS3005b 777 | yes | TS3005b.D13 | | | Active |
+U TS3005b 778 | yes | TS3005b.D13 | | | Active |
+U TS3005b 868 | yes | TS3005b.D12 | | | Active | question
+U TS3005b 869 | yes | TS3005b.D12 | | | Active | conditional on cost; tentative
+U TS3005b 926 | yes | TS3005b.D12 | | | Active | tentative
+U TS3005b 957 | yes | TS3005b.D12 | | | Active | only if money is left
+U TS3005b 960 | yes | TS3005b.D05 | | | Active | recap
+U TS3005b 964 | yes | TS3005b.D13 | | | Active |
+U TS3005b 988 | yes | TS3005b.D05 | | | Active |
+U TS3005b 1006 | yes | TS3005b.D07 | | | Active |
+U TS3005b 1081 | yes | TS3005b.D05 | | | Active |
+U TS3005b 1219 | yes | TS3005b.D15 | | | Active |
+U TS3005b 1314 | yes | TS3005b.D15 | | | Active |
+U TS3005b 1319 | yes | TS3005b.D15 | | | Active |
+
+# --- TS3005c
+U TS3005c 105 | yes | TS3005c.D02 | | | Active |
+U TS3005c 106 | yes | TS3005c.D02 | TS3005b.D11 | change | Active;Active | charger becomes a docking station (scope change)
+U TS3005c 505 | yes | TS3005c.D01 | | | Active |
+U TS3005c 556 | yes | TS3005c.D02 | | | Active |
+U TS3005c 557 | yes | TS3005c.D02 | TS3005b.D11 | no_relation | Active;Active | "we already decided that"
+U TS3005c 560 | yes | TS3005c.D02 | | | Active |
+U TS3005c 580 | no | | | | | disagree-AMI: describes the rejected alternative (plain batteries)
+U TS3005c 590 | yes | TS3005c.D03 | | | Active |
+U TS3005c 623 | yes | TS3005c.D03 | | | Active | reason
+U TS3005c 652 | yes | TS3005c.D05 | | | Active |
+U TS3005c 688 | yes | TS3005c.D04 | | | Active | proposal
+U TS3005c 692 | yes | TS3005c.D04 | | | Active | acceptance
+U TS3005c 720 | yes | TS3005c.D04;TS3005c.D05 | | | Active;Active |
+U TS3005c 1021 | yes | TS3005c.D07 | | | Active |
+U TS3005c 1027 | yes | TS3005c.D07 | | | Active |
+U TS3005c 1032 | yes | TS3005c.D07 | | | Active |
+U TS3005c 1152 | no | | | | | task TS3005c.A01
+
+# --- TS3005d
+U TS3005d 257 | yes | TS3005d.D04 | | | Active | tentative
+U TS3005d 279 | yes | TS3005d.D04 | | | Active |
+U TS3005d 1095 | yes | TS3005d.D01 | TS3005c.D02 | replacement | Active;Superseded | one conventional battery instead of rechargeable batteries
+U TS3005d 1105 | yes | TS3005d.D03 | TS3005c.D03 | change | Active;Active | chip on print specified as an advanced chip
+U TS3005d 1120 | yes | TS3005d.D04 | TS3005c.D04 | no_relation | Active;Active | single curve restated
+U TS3005d 1152 | yes | TS3005d.D05 | TS3005c.D05 | no_relation | Active;Active | rubber restated
+U TS3005d 1215 | no | | | | | counter-proposal (no curve); not adopted (1285)
+U TS3005d 1275 | yes | TS3005d.D02 | | | Active | question
+U TS3005d 1278 | yes | TS3005d.D02 | TS3005b.D12 | cancellation | Active;Cancelled | speech recognition dropped
+U TS3005d 1285 | yes | TS3005d.D04 | | | Active |
+U TS3005d 1331 | yes | TS3005d.D02 | | | Active |
+U TS3005d 1396 | yes | TS3005d.D06 | | | Active |
+U TS3005d 1406 | yes | TS3005d.D06 | | | Active | cost reason
+U TS3005d 1488 | yes | TS3005d.D02 | TS3005c.D06 | cancellation | Active;Cancelled | microphone dropped with speech recognition
+U TS3005d 1497 | yes | TS3005d.D06 | TS3005c.D07 | cancellation | Active;Cancelled | scroll wheel dropped
+U TS3005d 2058 | no | | | | | task TS3005d.A02
+U TS3005d 2076 | no | | | | | task TS3005d.A01
+
+# DEC decision_id | owner | deadline | reason | dependencies | linked_decision_id | update_type | status | notes
+DEC TS3005a.D01 | PM | | | | | | Active | owner inferred (PM owns finance)
+DEC TS3005b.D01 | Unassigned | | teletext is outdated since the internet became popular | | | | Active | requirement from management
+DEC TS3005b.D02 | Unassigned | | otherwise the project becomes more complex | | | | Active | requirement from management
+DEC TS3005b.D03 | Unassigned | | | | | | Active | requirement from management
+DEC TS3005b.D04 | Unassigned | | | | | | Active | requirement from management
+DEC TS3005b.D05 | UI | | | TS3005b.D06 | | | Active | owner inferred
+DEC TS3005b.D06 | UI | | easiest option | | | | Active | owner inferred; tentative ("for now")
+DEC TS3005b.D07 | UI | | less attention to teletext | TS3005b.D06; TS3005b.D01 | | | Active | owner inferred
+DEC TS3005b.D08 | ID | | | | | | Active | owner inferred
+DEC TS3005b.D09 | ID | | | | | | Active | owner inferred
+DEC TS3005b.D10 | UI | | | TS3005b.D06 | | | Active | owner inferred
+DEC TS3005b.D11 | ID | | | | | | Superseded | owner inferred; changed to a docking station (TS3005c.D02), then superseded by TS3005d.D01
+DEC TS3005b.D12 | Unassigned | | | money left in the budget | | | Cancelled | conditional decision; dropped in TS3005d (1278)
+DEC TS3005b.D13 | UI | | helps elderly users | TS3005b.D06 | | | Active | owner inferred
+DEC TS3005b.D14 | UI | | | TS3005b.D06 | | | Active | no selected evidence utterance; owner inferred
+DEC TS3005b.D15 | UI | | looks more fancy | TS3005b.D06 | | | Active | owner inferred
+DEC TS3005c.D01 | Unassigned | | | | | | Active |
+DEC TS3005c.D02 | ID | | charges itself instead of plugging in | | TS3005b.D11 | change | Superseded | owner inferred; superseded by TS3005d.D01
+DEC TS3005c.D03 | ID | | the LCD needs a more advanced print plate | TS3005b.D06 | | | Active | owner inferred; specified as an advanced chip in TS3005d.D03
+DEC TS3005c.D04 | ID | | | | | | Active | owner inferred
+DEC TS3005c.D05 | ID | | | | | | Active | owner inferred
+DEC TS3005c.D06 | ID | | | TS3005b.D12 | | | Cancelled | no selected evidence utterance in TS3005c; dropped in TS3005d (1488)
+DEC TS3005c.D07 | UI | | handy for scrolling through channel settings | | | | Cancelled | owner inferred; dropped in TS3005d (1497)
+DEC TS3005d.D01 | ID | | | | TS3005c.D02 | replacement | Active | owner inferred
+DEC TS3005d.D02 | Unassigned | budget | | | TS3005b.D12 | cancellation | Active | the team drops speech recognition and the sample speaker
+DEC TS3005d.D03 | ID | | | | TS3005c.D03 | change | Active | owner inferred
+DEC TS3005d.D04 | ID | | | | TS3005c.D04 | no_relation | Active | owner inferred
+DEC TS3005d.D05 | ID | | | | TS3005c.D05 | no_relation | Active | owner inferred
+DEC TS3005d.D06 | Unassigned | | cost | | TS3005c.D07 | cancellation | Active |
+
+# ACT action_id | owner | deadline | linked_decision_id | notes
+ACT TS3005a.A01 | ME | "next meeting" | |
+ACT TS3005a.A02 | ID | "next meeting" | |
+ACT TS3005a.A03 | UI | "next meeting" | |
+ACT TS3005b.A01 | | | | AMI action sentence is *NA*; no action
+ACT TS3005c.A01 | ID;UI | "next meeting" | |
+ACT TS3005d.A01 | PM;ID;UI;ME | | | every team member
+ACT TS3005d.A02 | PM | | |

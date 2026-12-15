@@ -1,0 +1,44 @@
+{
+  "ami-full": {
+    "utterance_precision": 0.038,
+    "utterance_recall": 0.339,
+    "utterance_f1": 0.068,
+    "decision_recall": 0.54,
+    "decision_precision": 0.044,
+    "owner_accuracy": 1.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 211,
+    "predicted_decisions": 3343,
+    "chunks": 1747,
+    "failed_chunks": 45,
+    "seconds_per_chunk": 10.024
+  },
+  "ami-full/test": {
+    "utterance_precision": 0.039,
+    "utterance_recall": 0.357,
+    "utterance_f1": 0.07,
+    "decision_recall": 0.561,
+    "decision_precision": 0.046,
+    "owner_accuracy": 1.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 114,
+    "predicted_decisions": 1893,
+    "chunks": 993,
+    "failed_chunks": 27,
+    "seconds_per_chunk": 9.729
+  },
+  "ami-full/validation": {
+    "utterance_precision": 0.036,
+    "utterance_recall": 0.315,
+    "utterance_f1": 0.065,
+    "decision_recall": 0.515,
+    "decision_precision": 0.041,
+    "owner_accuracy": 1.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 97,
+    "predicted_decisions": 1450,
+    "chunks": 754,
+    "failed_chunks": 18,
+    "seconds_per_chunk": 10.413
+  }
+}

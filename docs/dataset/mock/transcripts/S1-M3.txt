@@ -1,0 +1,23 @@
+[00:00:04.000] Sara: Sixteenth of February, clinic app. Ahmed, start with the migration.
+[00:00:08.246] Ahmed: Bad news. The DBA is on leave this month, so the migration can't start.
+[00:00:14.031] Sara: The whole month?
+[00:00:15.585] Ahmed: Yeah, till the end of February. And nobody else has access to the production server.
+[00:00:21.754] Sara: OK, that's blocked then. I'll escalate it.
+[00:00:24.846] Bilal: Can we ask the hospital IT team?
+[00:00:27.938] Sara: I'll try, but don't count on it.
+[00:00:31.031] Sara: For the SMS reminders, which provider are we using?
+[00:00:34.892] Ahmed: I'd say Twilio. Good docs, I've used it before.
+[00:00:38.754] Sara: OK, we'll use Twilio for the SMS. Ahmed, you set that up.
+[00:00:43.769] Ahmed: Yes, I'll do it.
+[00:00:45.708] Sara: And actually, Ahmed, you take the SMS reminders as a whole, since it's all backend now.
+[00:00:52.262] Hina: That's fine with me, I've got the app screens anyway.
+[00:00:56.508] Ahmed: OK, I'll own the reminders.
+[00:00:58.831] Bilal: Regression. The Friday setup is done and running automatically now.
+[00:01:03.077] Sara: Brilliant, so that's finished.
+[00:01:05.015] Bilal: Yes, it emails us the report every Friday evening.
+[00:01:08.877] Hina: The app is almost ready for testers, just the booking confirmation screen left.
+[00:01:14.277] Sara: Good. When do you think?
+[00:01:16.600] Hina: Next week, hopefully.
+[00:01:18.154] Ahmed: Oh, is the office closed on Friday? I heard something about a strike.
+[00:01:23.554] Sara: Not that I know of. I'll check and message the group.
+[00:01:28.185] Sara: OK, thanks everyone.

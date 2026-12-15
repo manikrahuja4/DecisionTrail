@@ -1,0 +1,11 @@
+[00:00:04.000] Nadia: Eighteenth of March. Faisal?
+[00:00:05.938] Faisal: Customs says the scanners will be released early April.
+[00:00:09.800] Nadia: Then let's push barcode scanning to the tenth of April.
+[00:00:14.046] Faisal: Yes, that's realistic.
+[00:00:15.600] Dr. Saeed: Fine, as long as it's a firm date.
+[00:00:19.077] Nadia: Faisal, you're overloaded with scanning, so Iqra will do the nurse access instead.
+[00:00:24.477] Iqra: OK, I'll take role-based access.
+[00:00:26.800] Faisal: I'll send you my notes on the roles.
+[00:00:30.277] Dr. Saeed: The new pharmacist starts on Monday, by the way.
+[00:00:34.138] Nadia: Good, we'll add her account.
+[00:00:36.462] Nadia: Thanks everyone.

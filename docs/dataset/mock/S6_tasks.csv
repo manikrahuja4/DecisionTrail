@@ -1,0 +1,2 @@
+task_id,scenario,title,assignee,decision_id,final_status,evidence_utterance_keys,source,annotator
+S6-T01,S6,Draw the one-page checkout wireframes,Maryam,S6-D01,Completed,S6-M2:0003,Meeting Extracted,CLAUDE

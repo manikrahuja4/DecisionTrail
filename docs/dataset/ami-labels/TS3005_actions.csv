@@ -1,0 +1,8 @@
+action_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,action_text,draft_owner_role,draft_owner_name,draft_source,owner,deadline,linked_decision_id,annotator,notes
+TS3005a.A01,TS3005,TS3005a,1,train,TS3005a.rdhillon.s.6,499,1,1168.89,The marketing expert will look at user requirement specifications.,ME,Marketing Expert,pattern match on AMI action sentence; confirm,ME,"""next meeting""",,CLAUDE,
+TS3005a.A02,TS3005,TS3005a,1,train,TS3005a.rdhillon.s.7,514,1,1187.33,The industrial designer will look at the working design.,ID,Industrial Designer,pattern match on AMI action sentence; confirm,ID,"""next meeting""",,CLAUDE,
+TS3005a.A03,TS3005,TS3005a,1,train,TS3005a.rdhillon.s.8,500,1,1173.46,The user interface designer will look at the technical functions design,UI,User Interface Designer,pattern match on AMI action sentence; confirm,UI,"""next meeting""",,CLAUDE,
+TS3005b.A01,TS3005,TS3005b,2,train,TS3005b.rdhillon.s.6,,0,,*NA*,,,,,,,CLAUDE,AMI action sentence is *NA*; no action
+TS3005c.A01,TS3005,TS3005c,3,train,TS3005c.rdhillon.s.7,1152,1,2330.34,The industrial designer and user interface designer will work together on a prototype drawing on a smart board,ID,Industrial Designer,pattern match on AMI action sentence; confirm,ID;UI,"""next meeting""",,CLAUDE,
+TS3005d.A01,TS3005,TS3005d,4,train,TS3005d.rdhillon.s.8,2076,1,2494.4,The team members will go to their own rooms.,,,,PM;ID;UI;ME,,,CLAUDE,every team member
+TS3005d.A02,TS3005,TS3005d,4,train,TS3005d.rdhillon.s.9,2058,1,2475.01,The project manager will create a final report,PM,Project Manager,pattern match on AMI action sentence; confirm,PM,,,CLAUDE,

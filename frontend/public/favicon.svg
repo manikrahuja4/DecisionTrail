@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#194f40"/><path d="M10 17v6m5-12v18m5-14v10m5-16v22m5-14v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>DecisionTrail</title>
+  <rect width="64" height="64" rx="15" fill="#173f33" />
+  <g fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round">
+    <path d="M16 21V15H30C42 15 50 23 50 34M16 36V49H30C37 49 43 47 47 43" />
+    <path d="M16 28H24C29 28 29 34 34 38C37 41 42 40 49 40" stroke-linecap="round" />
+  </g>
+  <g fill="#fff">
+    <circle cx="16" cy="28" r="4.5" />
+    <circle cx="31" cy="34" r="4" />
+    <circle cx="49" cy="40" r="4.5" />
+  </g>
+</svg>

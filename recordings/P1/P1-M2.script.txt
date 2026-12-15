@@ -1,0 +1,301 @@
+L001 | Ayesha | Okay, it's ten past. Let's get going. Where's Sana?
+L002 | Hamza | She texted, she's stuck in a rickshaw on Tariq Road. Ten minutes, she says.
+L003 | Bilal | Ten minutes on Tariq Road means thirty.
+L004 | Ayesha | Let's start with the small stuff, then. How was everyone's weekend?
+L005 | Hamza | I went to a mehndi on Saturday. I danced. I regret everything.
+L006 | Bilal | Is there video?
+L007 | Hamza | There's video. It will never leave my cousin's phone if I can help it.
+L008 | Ayesha | I spent my weekend on the phone with restaurant managers, so, you know. Very glamorous.
+L009 | Bilal | I fixed my mother's TV. Twice. Same problem both times.
+L010 | Hamza | Was it the remote batteries?
+L011 | Bilal | It was the remote batteries. Both times.
+L012 | Ayesha | Ha. Okay, let's start without Sana, she can catch up. A quick round of updates first, then the new stuff.
+L013 | Ayesha | I'll go first. The client confirmed the five pilot restaurants on Saturday, so that's done.
+L014 | Bilal | Saturday? He works Saturdays?
+L015 | Ayesha | He works every day. He sent the email at eleven at night.
+L016 | Hamza | Which five did he pick?
+L017 | Ayesha | Saltanat Grill in Clifton Block 5, Karahi Corner at Khadda Market, Nihari House on Khayaban-e-Ittehad, Café Zamzama, and the Lahori Tikka branch in Phase 6.
+L018 | Bilal | Nice, those are all close together. That's what we wanted.
+L019 | Ayesha | Yeah. And the calls I made last week helped. I'd already shortlisted those five, so he mostly just agreed with my list.
+L020 | Hamza | So he thinks it was his idea.
+L021 | Ayesha | Exactly how it should be.
+L022 | Bilal | Did he push back about the other seven?
+L023 | Ayesha | A bit, on Friday's call. But he came around.
+L024 | Hamza | How did Friday's demo go, by the way? I only caught the first ten minutes before my build broke.
+L025 | Ayesha | It went well, actually. The first demo's done. He liked the splash screen and the colours, and he was on time, which is a miracle.
+L026 | Bilal | Splash screen. We showed him a logo and he was happy.
+L027 | Ayesha | Hey, it's week one. He also asked about something I'll come back to later, about iPhones.
+L028 | Hamza | Oh no.
+L029 | Ayesha | Later. Bilal, JazzCash. Where are we?
+L030 | Bilal | So, the good news is the application went in on Thursday. A day early.
+L031 | Ayesha | Nice.
+L032 | Bilal | The bad news is they came back on Friday asking for the client's NTN certificate and a letter from his bank confirming the account. And we don't have either.
+L033 | Hamza | Didn't you send the client a document list last week?
+L034 | Bilal | I sent it to Ayesha and she forwarded it. Those two were on it. Nothing's come back.
+L035 | Ayesha | I followed up once on Thursday. He said his accountant has them.
+L036 | Bilal | So right now it's completely stuck. JazzCash won't move the merchant account forward until those documents are in. There's nothing more I can do on my side.
+L037 | Hamza | Do we at least have sandbox access?
+L038 | Bilal | Partly. I can log in, but half the test features are locked until the merchant account is approved.
+L039 | Bilal | Honestly, their merchant portal looks like it was built in 2009. Half the buttons don't do anything.
+L040 | Hamza | Very on-brand for a payment gateway.
+L041 | Ayesha | Okay. If the documents don't come in time, what happens to the twentieth?
+L042 | Bilal | Then the twentieth is gone, simple as that.
+L043 | Hamza | And if JazzCash isn't approved by launch at all, we'd just go live with cash on delivery only, right?
+L044 | Ayesha | In that case, I suppose we'd have to. But I really don't want to end up there.
+L045 | Ayesha | Okay, I'll chase him properly. Not a WhatsApp message, a call, and I'll go to his office if I have to. I'll get both documents by Wednesday.
+L046 | Bilal | Wednesday would be great. That gives JazzCash the rest of the week.
+L047 | Hamza | Take Bilal with you. He can stare at the accountant.
+L048 | Bilal | I'm very good at staring.
+L049 | Ayesha | Okay. Staging, Bilal?
+L050 | Bilal | Staging's about sixty percent there. The VPC and the database are up, and the CI pipeline is half done.
+L051 | Ayesha | Still on track for Friday?
+L052 | Bilal | Friday the thirteenth, yes. Ominous, but yes.
+L053 | Hamza | Let's not launch anything on Friday the thirteenth.
+L054 | Bilal | It's staging. If staging is cursed, that's fine.
+L055 | Sana | Hi, hi, sorry. The rickshaw driver took a shortcut through Bahadurabad, and it was not a shortcut.
+L056 | Ayesha | No worries. We've just done restaurants, the demo, JazzCash and staging. JazzCash is stuck on the client's documents.
+L057 | Sana | Of course it is.
+L058 | Hamza | You missed Bilal's TV story. It was the remote batteries.
+L059 | Sana | It's always the remote batteries.
+L060 | Ayesha | Hamza, your update.
+L061 | Hamza | So, the Flutter skeleton is done. Navigation's in, the theme uses Sana's colours, and the Android build runs in CI on every push.
+L062 | Sana | Already? That was due Wednesday.
+L063 | Hamza | I had a quiet weekend. Well, apart from the mehndi.
+L064 | Hamza | Also, the Google Play developer account is registered under the company now. The twenty-five dollars went on the company card.
+L065 | Ayesha | Good. Finance was surprisingly quick for once.
+L066 | Bilal | Did the Google Maps billing go on the same card?
+L067 | Hamza | Yes, same card. Finance put a limit on it, though, so we'll see.
+L068 | Ayesha | Sana, you?
+L069 | Sana | The wireframes are done. The whole ordering flow, browse to checkout. They're in the design folder, and I've shared the link in the group.
+L070 | Hamza | I saw them last night. They're clean.
+L071 | Sana | Thank you. One thing, though, honestly: their logo is awful at small sizes. On the app icon it looks like a blurry orange egg.
+L072 | Bilal | A blurry orange egg is kind of on-brand for a food app.
+L073 | Sana | Bilal, please.
+L074 | Ayesha | Yeah, I've noticed. He's very attached to that logo, though.
+L075 | Hamza | His grandfather drew it, apparently.
+L076 | Sana | Then it stays. Okay.
+L077 | Ayesha | Okay, updates are done. New stuff. First, OTP, which we pushed from last week. Bilal, you were getting quotes.
+L078 | Bilal | Yes. So I got three: Twilio, a local one called SwiftSMS PK, and another local one called TextLink.
+L079 | Hamza | And Twilio is how much?
+L080 | Bilal | Around twenty-five rupees per SMS to Pakistani numbers. SwiftSMS is about one rupee twenty, and TextLink is about one fifty, but they want a six-month contract.
+L081 | Sana | Twenty-five rupees per login? That's almost a fifth of a delivery fee.
+L082 | Hamza | Okay, Twilio's out, then.
+L083 | Bilal | Twilio's out. The question is the two local ones.
+L084 | Hamza | Could we do WhatsApp OTP instead? Everyone has WhatsApp, and it's cheaper.
+L085 | Bilal | In theory, but you need Meta business verification for the client, and that's another round of documents.
+L086 | Ayesha | Another round of documents from Qureshi sahab. No. Absolutely not.
+L087 | Sana | Yeah, let's not. We can't even get his NTN.
+L088 | Sana | What's the catch with SwiftSMS? Why is it so cheap?
+L089 | Bilal | They're smaller. Their delivery was fine in my test, though. I sent twenty messages to Jazz and Telenor numbers and they all arrived within ten seconds.
+L090 | Hamza | Did you test Zong?
+L091 | Bilal | Um, no. Nobody in my house has Zong.
+L092 | Ayesha | Okay. So is the proposal SwiftSMS?
+L093 | Bilal | Yes. No contract, cheapest, and it worked in my test.
+L094 | Sana | Makes sense to me. We can always switch later if they turn out bad.
+L095 | Hamza | Yeah, go with SwiftSMS.
+L096 | Ayesha | Okay, SwiftSMS for OTP login. Bilal, are you integrating it?
+L097 | Bilal | Yes, I'll take it. Integration by the twentieth, the same week JazzCash was supposed to be done.
+L098 | Ayesha | By the twentieth. Okay.
+L099 | Hamza | Wait, sorry, so OTP is the only login? No password?
+L100 | Bilal | OTP only. Phone number and a code. Nobody remembers passwords anyway.
+L101 | Sana | My mother has one password for everything and it's my birthday.
+L102 | Hamza | Now we all know it.
+L103 | Sana | She changed it. I think.
+L104 | Ayesha | Can I ask one thing that's been bugging me? Do we need a privacy policy for the Play Store?
+L105 | Hamza | We do, if we collect phone numbers. Google will reject the listing without one.
+L106 | Ayesha | So who writes it? Us? The client's lawyer?
+L107 | Bilal | Not me. I'm not a lawyer, I just play one in standups.
+L108 | Sana | Honestly, I don't know. Let's not solve it today.
+L109 | Ayesha | Fair. Hmm, my phone. It's finance, one second.
+L110 | Ayesha | Hi, yes, Ayesha here. Okay... okay. Can I call you back in twenty minutes? We're in a meeting. Thanks.
+L111 | Hamza | Is it the card limit?
+L112 | Ayesha | It's the card. They want to know why Google charged a small amount on Friday.
+L113 | Bilal | Google charges a small amount to verify the card, then refunds it.
+L114 | Ayesha | I'll tell them that. They panic about every dollar.
+L115 | Sana | Speaking of money, I brought mithai from the wedding. It's in the box by the window.
+L116 | Hamza | Why didn't you say that at the start?
+L117 | Sana | Because you'd have stopped listening.
+L118 | Bilal | Is it the gulab jamun?
+L119 | Sana | Gulab jamun and some barfi. Grab some before Hamza finishes it.
+L120 | Hamza | I'm offended. Accurate, but offended.
+L121 | Ayesha | Okay, mithai in hand, let's keep going. Next is how restaurants manage their menus.
+L122 | Hamza | Right, I wanted to ask about this. Do they edit menus inside the app? Like, a restaurant mode?
+L123 | Bilal | I'd really rather not put that in the app. A web dashboard is much easier. They open it in the tablet's browser, log in, and edit items and prices.
+L124 | Sana | The tablets have Chrome, I checked when I visited Saltanat. So a browser works.
+L125 | Hamza | But then the incoming-orders screen, is that web too?
+L126 | Bilal | Same dashboard, yes. Orders on one tab, menu on another.
+L127 | Hamza | Then my app stays customer-only. I like that a lot.
+L128 | Sana | And I design one dashboard instead of two restaurant screens. Fewer things for me to test.
+L129 | Ayesha | So we're saying restaurants manage menus and prices through a web dashboard, not in the app?
+L130 | Hamza | Yes, web dashboard. Agreed.
+L131 | Sana | Agreed.
+L132 | Ayesha | Bilal, it's your baby then. When can it be ready?
+L133 | Bilal | Menu editing, image upload, the order list... give me till the end of the month. Friday the twenty-seventh.
+L134 | Ayesha | Okay, the twenty-seventh for the dashboard.
+L135 | Hamza | That's a lot in three weeks, with JazzCash and OTP too.
+L136 | Bilal | JazzCash is stuck anyway, so I suddenly have time. Silver lining.
+L137 | Sana | How are the menus getting in, though? Five restaurants, and some of them have about eighty items.
+L138 | Bilal | We could maybe import them from their Excel sheets. Ayesha said they keep their menus in Excel for printing.
+L139 | Hamza | If the Excel is clean. Which it won't be.
+L140 | Bilal | Yeah, it's just an idea. Depends on the files.
+L141 | Ayesha | Karahi Corner's menu is a photo of a whiteboard, just so you know.
+L142 | Sana | Oh no.
+L143 | Hamza | And if the restaurants can't manage the dashboard at all? Some of those managers barely use WhatsApp.
+L144 | Ayesha | Then I guess we'd end up entering the menus ourselves for the pilot. But let's see first.
+L145 | Sana | If it comes to that, I'm not typing eighty kinds of karahi.
+L146 | Bilal | There are only about four kinds of karahi.
+L147 | Sana | You haven't seen their menu.
+L148 | Ayesha | Okay. Next, the delivery fee. The client asked us to suggest something, and I want us to agree before Friday's demo.
+L149 | Sana | I think it should be distance-based. Like fifty rupees per kilometre. That's fairer for people who live close by.
+L150 | Bilal | Distance-based means calculating routes, which means more map calls, which means bigger Google bills.
+L151 | Hamza | And customers hate fees that change. They see two-twenty, then two-sixty, and they think we're cheating them.
+L152 | Sana | Okay, fair. Not distance-based, then. Too complicated for a pilot.
+L153 | Hamza | What about free delivery over two thousand rupees? As an incentive to order more.
+L154 | Ayesha | Who pays for that? Us? The restaurant?
+L155 | Hamza | The restaurant, I guess?
+L156 | Bilal | Have you met a restaurant owner? They won't agree to that in the pilot.
+L157 | Hamza | Okay, okay. Forget it.
+L158 | Bilal | My vote is a flat fee. One number, inside a radius. Simple to explain, simple to code.
+L159 | Ayesha | What number?
+L160 | Bilal | The riders currently charge about one-fifty in Clifton and DHA, from what the managers said.
+L161 | Sana | One-fifty within five kilometres? Most of our five restaurants are within five k of each other anyway.
+L162 | Hamza | Yeah, a flat one-fifty within five kilometres. That works.
+L163 | Ayesha | Okay. So for the pilot, a flat delivery fee of one hundred and fifty rupees within five kilometres.
+L164 | Bilal | Done.
+L165 | Sana | Someone should tell the restaurants, though, so they don't charge extra at the door.
+L166 | Ayesha | Yeah, someone should. Anyway.
+L167 | Hamza | And how does the client make money on each order? Are we taking a commission from the restaurants inside the app?
+L168 | Ayesha | No, the commission is in the client's contract with the restaurants. It's settled offline every month. Not our problem.
+L169 | Hamza | So the app doesn't track it at all?
+L170 | Ayesha | Not in phase one.
+L171 | Bilal | Small break? I need more chai before notifications.
+L172 | Ayesha | Two minutes.
+L173 | Sana | Did anyone watch the match last night? I fell asleep in the second innings.
+L174 | Hamza | I watched till the end. You didn't miss much. Same collapse as always.
+L175 | Bilal | Don't talk about it. I'm still recovering.
+L176 | Ayesha | Okay, we're back. Notifications. When an order is accepted, being cooked, out for delivery, how do we tell the customer?
+L177 | Bilal | We could send an SMS at each step. Everyone reads SMS.
+L178 | Sana | Four SMS per order? At one-twenty each, that adds up with hundreds of orders.
+L179 | Hamza | And people hate getting four texts. No, SMS for order status is a bad idea.
+L180 | Bilal | Okay, yeah, I take it back. Too expensive and too annoying.
+L181 | Hamza | Push notifications are the obvious way. I'd use Firebase Cloud Messaging. It's free, and Flutter supports it properly.
+L182 | Sana | Wait, didn't we say no Firebase last week?
+L183 | Bilal | We said no Firebase for the backend. FCM is just a messaging service. It's free and it doesn't touch our database.
+L184 | Sana | Okay, fine. Then push makes sense.
+L185 | Ayesha | So order-status updates go out as push notifications through Firebase Cloud Messaging?
+L186 | Bilal | Yes, agreed.
+L187 | Ayesha | Hamza, that's yours.
+L188 | Hamza | Yeah, I'll handle it. No separate date needed, it's part of the order flow.
+L189 | Sana | And if a customer turns notifications off?
+L190 | Hamza | Then they open the app and look. Like animals.
+L191 | Ayesha | Ha. Okay. Next, testing. Sana, you wanted to talk about a beta.
+L192 | Sana | Yes. I want a closed beta before the public sees anything. Twenty testers placing real orders on staging, with cash on delivery.
+L193 | Bilal | Real food? From the five restaurants?
+L194 | Sana | From whichever of them agree. Otherwise, test orders that the restaurant cancels. But I want real phones, real networks and real addresses.
+L195 | Hamza | Who are the twenty?
+L196 | Sana | Office people, friends, family. A mix of ages. I want at least a few aunties who'll break everything.
+L197 | Bilal | My mother. She'll break it in thirty seconds.
+L198 | Sana | Perfect, she's in.
+L199 | Ayesha | When would it start?
+L200 | Sana | Monday the twenty-third. Two weeks from today.
+L201 | Bilal | It can't start before staging is fully up, though. And the payment and OTP parts need to be there.
+L202 | Sana | Of course, it depends on staging. That's why I'm picking the twenty-third and not earlier.
+L203 | Hamza | That's during Ramadan, by the way. People will be ordering at iftar.
+L204 | Sana | Even better. That's real load.
+L205 | Ayesha | Okay. So a closed beta with twenty testers on staging, starting on the twenty-third, once staging's ready. Sana leads it.
+L206 | Hamza | Yeah, agreed.
+L207 | Bilal | Agreed. Staging won't embarrass us.
+L208 | Sana | Before that I need to recruit the twenty people and write the test plan. What to test, how to report bugs, a feedback form.
+L209 | Ayesha | When can you have that?
+L210 | Sana | By the twentieth. Um, Friday the twentieth. That gives me the weekend to brief everyone.
+L211 | Ayesha | Okay, testers and test plan by the twentieth.
+L212 | Hamza | Do the beta testers get anything? A discount code or something?
+L213 | Sana | We could maybe give them a free-delivery voucher afterwards. Just as a thank-you.
+L214 | Ayesha | Maybe. Let's see what the client thinks. It's his money.
+L215 | Bilal | It's always his money until it's our hours.
+L216 | Ayesha | Ha. Okay, iOS. I said I'd come back to it.
+L217 | Hamza | Here we go.
+L218 | Ayesha | So on Friday, Qureshi sahab asked if he could see the app on his iPhone. He wants to show his partners at a dinner.
+L219 | Sana | His partners all have iPhones, I'm guessing.
+L220 | Ayesha | All of them. He said, and I quote, "Nobody in DHA uses Android."
+L221 | Bilal | Ninety percent of Karachi would disagree.
+L222 | Hamza | So, the problem. To give him an iOS build, we need TestFlight. For TestFlight, we need an Apple developer account. And for a company account, Apple wants a D-U-N-S number.
+L223 | Sana | A what number?
+L224 | Hamza | D-U-N-S. It's a business ID from Dun and Bradstreet. Apple checks it, and for Pakistani companies it can take a while.
+L225 | Bilal | How long is a while?
+L226 | Hamza | I've seen one week. I've seen six weeks.
+L227 | Ayesha | Could we use our own company's account instead of his?
+L228 | Hamza | For TestFlight, technically yes. But we don't have one either. It's the same D-U-N-S process.
+L229 | Bilal | So it's an account, a number and a Mac to build on. Do we even have a Mac?
+L230 | Hamza | I have my personal MacBook. It's old, but it builds.
+L231 | Sana | And testing on iOS means I need an iPhone. I'll borrow my sister's.
+L232 | Ayesha | Look, I know it's extra work. But he's the client and he asked nicely. I'd like to give him something.
+L233 | Bilal | Is this in scope, though? We agreed on Android first.
+L234 | Ayesha | It's a review build, not a launch. The pilot is still Android only. I don't want to bill a change request for a demo build.
+L235 | Hamza | Okay. If it's just a TestFlight build for him to look at, I can do it. Flutter makes the build itself easy. The account is the slow part.
+L236 | Sana | Fine by me, as long as nobody expects me to test every screen on iOS too.
+L237 | Ayesha | Just the main flow. So we give the client an iOS TestFlight build to review. Hamza, you own it.
+L238 | Hamza | I'll own it. When does he want it?
+L239 | Ayesha | Before the client demo on the twenty-seventh. That's the last Friday of the month.
+L240 | Bilal | Agreed, if the Apple account cooperates.
+L241 | Hamza | It won't, but we'll try.
+L242 | Sana | Optimism, Hamza.
+L243 | Hamza | That was optimism. You should hear me when I'm pessimistic.
+L244 | Ayesha | Okay. One more thing from Friday's call. He asked what the app is going to be called on the Play Store.
+L245 | Bilal | Isn't it just "Karachi Bites"?
+L246 | Sana | There's already a food blog called Karachi Bites on Instagram. We'd get mixed up in search results.
+L247 | Hamza | "Karachi Bites Delivery"? "KB Eats"?
+L248 | Sana | "KB Eats" sounds like a bank.
+L249 | Ayesha | Let's not name it today. We'll decide next week, after he's had a say.
+L250 | Bilal | Good. Naming things is the hardest problem in computer science anyway.
+L251 | Hamza | That and cache invalidation.
+L252 | Bilal | And off-by-one errors.
+L253 | Sana | I don't get it, but I'm laughing to be polite.
+L254 | Ayesha | Okay. Hamza, you need to leave soon, right?
+L255 | Hamza | Yeah, at twelve. I have to pick my sister up from university, the van driver's sick.
+L256 | Ayesha | Then let's do the recap now, while you're here.
+L257 | Hamza | Thanks.
+L258 | Ayesha | My side first. I chase Qureshi sahab for the NTN certificate and the bank letter, and I get both by Wednesday.
+L259 | Bilal | Please. Even a scan is enough for JazzCash to get started.
+L260 | Ayesha | Bilal: SwiftSMS integrated by the twentieth, and the restaurant web dashboard by the twenty-seventh.
+L261 | Bilal | Yes. And staging by Friday, as before.
+L262 | Ayesha | Hamza: push notifications through Firebase, and the iOS TestFlight build before the demo on the twenty-seventh.
+L263 | Hamza | Yes. Both.
+L264 | Ayesha | Sana: twenty testers and the test plan by the twentieth, and the beta starts on the twenty-third.
+L265 | Sana | Got it. Assuming staging is alive.
+L266 | Bilal | It'll be alive.
+L267 | Ayesha | And the delivery fee is a flat one-fifty within five kilometres for the pilot.
+L268 | Sana | Which someone still needs to tell the restaurants.
+L269 | Ayesha | Yes, yes. Someone.
+L270 | Hamza | Okay, I'm off. Save me a gulab jamun.
+L271 | Sana | No promises.
+L272 | Hamza | Bilal, guard it with your life.
+L273 | Bilal | I'll guard it with my stomach.
+L274 | Ayesha | Bye, Hamza. Drive safe.
+L275 | Sana | Okay, while he's gone, can I complain about something?
+L276 | Ayesha | Always.
+L277 | Sana | The client keeps sending design feedback as WhatsApp voice notes. Four minutes long. At midnight.
+L278 | Bilal | At least he's engaged.
+L279 | Sana | He's engaged at midnight. I'm asleep at midnight.
+L280 | Ayesha | That's what the Friday calls are for. I've told him that before.
+L281 | Bilal | He'll learn eventually.
+L282 | Ayesha | Or he won't, and we'll survive.
+L283 | Bilal | Honestly, there's one thing I'm a bit worried about. SwiftSMS is cheap, and cheap vendors sometimes disappear.
+L284 | Sana | You said we could switch later, though.
+L285 | Bilal | We can. I'm keeping the code generic anyway, that's normal practice.
+L286 | Ayesha | Good. That's sensible.
+L287 | Sana | Ayesha, is Qureshi sahab coming to see the beta at all?
+L288 | Ayesha | He might drop by one of the restaurants. He likes surprises. Well, giving them.
+L289 | Bilal | Great, so the beta comes with a surprise inspection.
+L290 | Sana | My aunties will be on their best behaviour.
+L291 | Ayesha | Ha. Okay, anything else? Bilal, anything blocking you besides JazzCash?
+L292 | Bilal | No. JazzCash is the only real blocker. Everything else is just work.
+L293 | Sana | Same, I'm fine. I just need to get the dashboard designs out of my head and into Figma this week.
+L294 | Ayesha | Okay, good meeting, then. I'll write up the notes and send them this afternoon.
+L295 | Bilal | Can you put the delivery fee in big letters? So the restaurants actually read it.
+L296 | Ayesha | Big letters, bold, maybe a little nihari emoji.
+L297 | Sana | Not the blurry egg logo, though.
+L298 | Ayesha | Never the egg. Okay, thanks, everyone. Same time next week.
+L299 | Bilal | Thanks.
+L300 | Sana | Bye. And Bilal, that gulab jamun is Hamza's.
+L301 | Bilal | It was Hamza's.

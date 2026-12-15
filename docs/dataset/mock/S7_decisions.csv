@@ -1,0 +1,8 @@
+decision_id,scenario,split,meeting_id,evidence_utterance_keys,decision_text,owner,initial_owner,deadline,initial_deadline,reason,tasks,dependencies,replaces,superseded_by,final_status,status_history,owner_history,deadline_history,annotator,notes
+S7-D01,S7,train,S7-M1,S7-M1:0003;S7-M1:0004,Take student attendance with QR codes,Saba,Saba,2026-05-12,2026-04-21,paper registers take ten minutes of every class,,tablet purchase,,,Delayed,"M1 Active (T1); M2 At Risk (T2, risk); M3 Blocked (T4, blocker); M4 Active (T6, progress); M4 Delayed (T7, postponement)",,M4 2026-04-21 -> 2026-05-12,CLAUDE,
+S7-D02,S7,train,S7-M1,S7-M1:0007;S7-M1:0008,Send parents an SMS when their child is absent,Noman,Noman,2026-05-05,2026-05-05,,,S7-D01,,,Active,M1 Active (T1),,,CLAUDE,
+S7-D03,S7,train,S7-M1,S7-M1:0010;S7-M1:0011,Build a teacher dashboard,Noman,Noman,,,,,,,,Completed,"M1 Active (T1); M3 Active (T13, change); M4 Completed (T11, completion)",,,CLAUDE,
+S7-D04,S7,train,S7-M1,S7-M1:0013;S7-M1:0014,Import the student list from Excel,Unassigned,Unassigned,2026-04-14,2026-04-14,,,,,,Active,M1 Active (T1),,,CLAUDE,
+S7-D05,S7,train,S7-M1,S7-M1:0016;S7-M1:0017,Keep paper registers as a backup for one term,Ms. Farah,Ms. Farah,,,in case the system fails during exams,,,,,Active,M1 Active (T1),,,CLAUDE,
+S7-D06,S7,train,S7-M1,S7-M1:0019;S7-M1:0020,"Use only the school Wi-Fi, no mobile data",Saba,Saba,,,mobile data costs,,,,S7-D07,Superseded,"M1 Active (T1); M3 Superseded (T15, replacement)",,,CLAUDE,
+S7-D07,S7,train,S7-M3,S7-M3:0006;S7-M3:0007,Allow offline attendance with sync when the Wi-Fi returns,Saba,Saba,,,Wi-Fi does not reach the top floor,,,S7-D06,,Active,M3 Active (T1),,,CLAUDE,

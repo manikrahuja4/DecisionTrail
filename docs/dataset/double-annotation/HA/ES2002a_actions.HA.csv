@@ -1,0 +1,4 @@
+﻿action_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,action_text,draft_owner_role,draft_owner_name,draft_source,owner,deadline,linked_decision_id,annotator,notes
+ES2002a.A01,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.4,379,1,985.49,The industrial designer will work on the working design of the remote.,ID,Industrial Designer,pattern match on AMI action sentence; confirm,,,,HA,
+ES2002a.A02,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.5,382,1,996.69,The user interface designer will work on the technical functions of the remote.,UI,User Interface Designer,pattern match on AMI action sentence; confirm,,,,HA,
+ES2002a.A03,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.6,385;386,2,1004.08,The marketing executive will work on what requirements the remote has to fulfill,ME,Marketing Expert,pattern match on AMI action sentence; confirm,,,,HA,

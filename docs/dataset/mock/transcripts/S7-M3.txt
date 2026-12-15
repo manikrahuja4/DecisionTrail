@@ -1,0 +1,14 @@
+[00:00:04.000] Rehan: Twenty-first of April. Saba?
+[00:00:05.938] Saba: The tablets didn't arrive, so we can't start QR attendance at all.
+[00:00:10.954] Ms. Farah: The supplier promised Friday. I'm very disappointed.
+[00:00:14.046] Rehan: OK, it's blocked until they come.
+[00:00:16.754] Saba: Also, the Wi-Fi doesn't reach the top floor classrooms.
+[00:00:20.615] Saba: Instead of Wi-Fi only, let's allow offline attendance that syncs when the Wi-Fi is back.
+[00:00:26.785] Rehan: Yes, offline sync instead of Wi-Fi only. Saba owns it.
+[00:00:31.031] Saba: OK, I'll build it.
+[00:00:32.969] Noman: For the dashboard, can we cut it down? Teachers only look at the daily view.
+[00:00:39.138] Rehan: Yes, the dashboard shows only the daily view, nothing else.
+[00:00:43.385] Noman: That makes it much smaller.
+[00:00:45.708] Ms. Farah: Can the canteen use the tablets too?
+[00:00:48.800] Rehan: Let's discuss that after launch.
+[00:00:51.123] Rehan: OK, thanks everyone.

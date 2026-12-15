@@ -1,0 +1,29 @@
+decision_id,series,meeting_id,meeting_index,split,ami_sentence_id,evidence_segment_ids,evidence_count,first_evidence_start,decision_text,owner,deadline,reason,dependencies,linked_decision_id,update_type,status,annotator,notes
+ES2002a.D01,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.7,148;229,2,470.01,The remote will sell for 25 Euro.,PM,,set by the project brief,,,,Active,CLAUDE,owner inferred (PM owns finance)
+ES2002a.D02,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.8,172;179,2,532.46,The remote will be sold on an international scale.,Unassigned,,set by the project brief,,,,Active,CLAUDE,
+ES2002a.D03,ES2002,ES2002a,1,validation,ES2002a.rdhillon.s.9,151,1,487.21,The production costs cannot exceed 12.50 Euro.,PM,,production cost is fifty percent of the selling price,ES2002a.D01,,,Active,CLAUDE,owner inferred (PM owns finance)
+ES2002b.D01,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.10,17;20,2,104.74,The team will not work with teletext.,Unassigned,,teletext is outdated because the internet is popular,,,,Active,CLAUDE,requirement from management
+ES2002b.D02,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.11,21;24,2,121.94,The remote will only control televisions.,Unassigned,,a more complex product would take longer to reach the market,,,,Active,CLAUDE,requirement from management
+ES2002b.D03,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.12,25,1,145.41,The corporate color and design must be incorporated into the design of the remote.,Unassigned,,company requirement,,,,Active,CLAUDE,requirement from management
+ES2002b.D04,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.13,137;142;179;180;822;823,6,463.55,"The remote will have buttons for the following functions: on and off, channel up and down, volume up and down, and entering channel numbers.",UI,,keep the remote as simple as possible,ES2002b.D02,,,Active,CLAUDE,owner inferred (ES2002b.A02: UI works on the user interface)
+ES2002b.D05,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.14,332;333;963,3,919.89,The remote has to look good and be easy to use.,Unassigned,,,,,,Active,CLAUDE,
+ES2002b.D06,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.15,481;817;818,3,1258.5,The target demographic is people aged fifteen to thirty five.,ME,,,,,,Active,CLAUDE,owner inferred (marketing)
+ES2002b.D07,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.16,739;740,2,1703.96,The remote will use an infra-red sensor.,ID,,infra-red is tried and tested,,,,Active,CLAUDE,owner inferred (ES2002b.A01: ID works on components)
+ES2002b.D08,ES2002,ES2002b,2,validation,ES2002b.rdhillon.s.17,804;806,2,1817.31,The remote will use regular batteries.,ID,,the remote does not use enough power to need recharging,,,,Superseded,CLAUDE,owner inferred; superseded by ES2002c.D08 (kinetic battery)
+ES2002c.D01,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.8,537;541,2,1469.46,The remote will be curvy.,UI,,should sit comfortably in the hand,,,,Active,CLAUDE,owner inferred; refined to double-curved in ES2002d.D03 (change)
+ES2002c.D02,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.9,606;608,2,1648.02,The remote will be shaped like a snowman.,UI,,,ES2002c.D01,,,Active,CLAUDE,
+ES2002c.D03,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.10,693,1,1839.59,The remote will not have a talk-back function.,Unassigned,,,,,,Active,CLAUDE,
+ES2002c.D04,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.11,935;937,2,2283.53,The remote will have a jog dial.,UI,,jog dials are easier than many buttons,,,,Active,CLAUDE,owner inferred
+ES2002c.D05,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.12,962,1,2316.85,The materials used will be plastic and rubber.,ID,,textured plastic can feel soft in the hand,,,,Active,CLAUDE,"owner inferred; rubber dropped in ES2002d (change, ES2002d 252)"
+ES2002c.D06,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.13,964,1,2322.56,The case will have a soft fruit-like feel to it.,ID,,follows the fruit-and-vegetables fashion trend,ES2002c.D05,,,Active,CLAUDE,owner inferred
+ES2002c.D07,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.14,,0,,The remote will not have an LCD display.,UI,,,,,,Active,CLAUDE,restated in ES2002d.D05
+ES2002c.D08,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.15,,0,,The remote will have a kinetic battery.,ID,,,,ES2002b.D08,replacement,Cancelled,CLAUDE,no selected evidence utterance in ES2002c; dropped in ES2002d for cost (ES2002d.D01)
+ES2002c.D09,ES2002,ES2002c,3,validation,ES2002c.rdhillon.s.16,766,1,2000.9,The remote will have rubber buttons.,UI,,,,,,Superseded,CLAUDE,superseded by ES2002d.D04 (push buttons)
+ES2002d.D01,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.9,224;225;231;232,4,423.2,The remote will not contain a kinetic battery.,ID,,cost restraints,,ES2002c.D08,cancellation,Active,CLAUDE,decision to drop the kinetic battery
+ES2002d.D02,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.10,331,1,582.78,The remote will have a regular chip.,ID,,cost,,,,Active,CLAUDE,
+ES2002d.D03,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.11,246,1,456.85,The case will be double-curved.,UI,,,,ES2002c.D01,change,Active,CLAUDE,
+ES2002d.D04,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.12,273,1,498.69,The remote will have push buttons.,UI,,,,ES2002c.D09,replacement,Active,CLAUDE,
+ES2002d.D05,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.13,331,1,582.78,The remote will not feature an LCD display.,UI,,"the television responds, so the remote needs no screen",,ES2002c.D07,no_relation,Active,CLAUDE,restates ES2002c.D07
+ES2002d.D06,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.14,339,1,599.53,The display will be on the television instead of on the remote.,UI,,,ES2002d.D05,,,Active,CLAUDE,
+ES2002d.D07,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.15,399,1,694.55,The buttons will be normal colored.,ID,,cutting cost,,,,Active,CLAUDE,
+ES2002d.D08,ES2002,ES2002d,4,validation,ES2002d.rdhillon.s.16,500;501,2,882.37,The remote will have square buttons.,UI,,,,,,Active,CLAUDE,

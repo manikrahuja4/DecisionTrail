@@ -1,0 +1,72 @@
+{
+  "ami": {
+    "utterance_precision": 0.429,
+    "utterance_recall": 0.061,
+    "utterance_f1": 0.107,
+    "decision_recall": 0.077,
+    "decision_precision": 0.143,
+    "owner_accuracy": 0.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 26,
+    "predicted_decisions": 14,
+    "chunks": 187,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 10.035
+  },
+  "ami/validation": {
+    "utterance_precision": 0.429,
+    "utterance_recall": 0.061,
+    "utterance_f1": 0.107,
+    "decision_recall": 0.077,
+    "decision_precision": 0.143,
+    "owner_accuracy": 0.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 26,
+    "predicted_decisions": 14,
+    "chunks": 187,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 10.035
+  },
+  "mock": {
+    "utterance_precision": 0.548,
+    "utterance_recall": 0.472,
+    "utterance_f1": 0.507,
+    "decision_recall": 0.667,
+    "decision_precision": 0.667,
+    "owner_accuracy": 0.833,
+    "deadline_accuracy": 0.417,
+    "gold_decisions": 18,
+    "predicted_decisions": 15,
+    "chunks": 12,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 22.099
+  },
+  "mock/test": {
+    "utterance_precision": 0.55,
+    "utterance_recall": 0.458,
+    "utterance_f1": 0.5,
+    "decision_recall": 0.667,
+    "decision_precision": 0.7,
+    "owner_accuracy": 0.75,
+    "deadline_accuracy": 0.375,
+    "gold_decisions": 12,
+    "predicted_decisions": 10,
+    "chunks": 9,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 20.834
+  },
+  "mock/validation": {
+    "utterance_precision": 0.545,
+    "utterance_recall": 0.5,
+    "utterance_f1": 0.522,
+    "decision_recall": 0.667,
+    "decision_precision": 0.6,
+    "owner_accuracy": 1.0,
+    "deadline_accuracy": 0.5,
+    "gold_decisions": 6,
+    "predicted_decisions": 5,
+    "chunks": 3,
+    "failed_chunks": 0,
+    "seconds_per_chunk": 25.893
+  }
+}

@@ -1,0 +1,16 @@
+[00:00:04.000] Ayesha: Seventeenth of February. Usman?
+[00:00:05.938] Usman: Good news, the approval came in yesterday, so we can start on the API now.
+[00:00:12.108] Dr. Kamal: My call worked, then.
+[00:00:14.046] Ayesha: Thank you, Dr. Kamal. Usman, we're back on track then?
+[00:00:18.292] Usman: Yes, I'll have the first sync running this week.
+[00:00:22.154] Fatima: About dark mode. Honestly, nobody in the pilot will use it and it's doubling my CSS.
+[00:00:28.708] Ayesha: Hmm. Let's drop dark mode then.
+[00:00:31.415] Dr. Kamal: I agree, the dashboard matters far more.
+[00:00:34.508] Fatima: OK, I'll remove the half-finished bits.
+[00:00:37.215] Ayesha: And Usman, now that you have the API work, let Fatima take the CSV export.
+[00:00:43.385] Fatima: Sure, I'll finish it, the hard part is done.
+[00:00:47.246] Usman: I'll send you my branch.
+[00:00:49.569] Dr. Kamal: Will students see their own analytics?
+[00:00:52.277] Ayesha: Not in this version, only teachers.
+[00:00:54.985] Dr. Kamal: That's fine.
+[00:00:56.185] Ayesha: OK, thanks all.
