@@ -1,0 +1,172 @@
+{
+  "model": "decisiontrail-focused3-ep2",
+  "split": "test",
+  "meetings": 23,
+  "lines": 9840,
+  "unreadable": 0,
+  "seconds_per_line": 1.29,
+  "summary_decisions": 114,
+  "meetings_with_passages": 10,
+  "cuts": {
+    "0.1": {
+      "summary": {
+        "precision": 0.107,
+        "recall": 0.991,
+        "f1": 0.194,
+        "suggested": 1248,
+        "right": 134,
+        "gold": 114,
+        "found": 113
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.354,
+        "recall": 0.982,
+        "f1": 0.521,
+        "suggested": 457,
+        "right": 162,
+        "gold": 111,
+        "found": 109
+      }
+    },
+    "0.2": {
+      "summary": {
+        "precision": 0.107,
+        "recall": 0.947,
+        "f1": 0.193,
+        "suggested": 1174,
+        "right": 126,
+        "gold": 114,
+        "found": 108
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.404,
+        "recall": 0.955,
+        "f1": 0.567,
+        "suggested": 394,
+        "right": 159,
+        "gold": 111,
+        "found": 106
+      }
+    },
+    "0.3": {
+      "summary": {
+        "precision": 0.12,
+        "recall": 0.842,
+        "f1": 0.211,
+        "suggested": 930,
+        "right": 112,
+        "gold": 114,
+        "found": 96
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.476,
+        "recall": 0.874,
+        "f1": 0.616,
+        "suggested": 273,
+        "right": 130,
+        "gold": 111,
+        "found": 97
+      }
+    },
+    "0.5": {
+      "summary": {
+        "precision": 0.209,
+        "recall": 0.596,
+        "f1": 0.31,
+        "suggested": 368,
+        "right": 77,
+        "gold": 114,
+        "found": 68
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.626,
+        "recall": 0.622,
+        "f1": 0.624,
+        "suggested": 115,
+        "right": 72,
+        "gold": 111,
+        "found": 69
+      }
+    },
+    "0.7": {
+      "summary": {
+        "precision": 0.194,
+        "recall": 0.342,
+        "f1": 0.247,
+        "suggested": 191,
+        "right": 37,
+        "gold": 114,
+        "found": 39
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.657,
+        "recall": 0.432,
+        "f1": 0.521,
+        "suggested": 67,
+        "right": 44,
+        "gold": 111,
+        "found": 48
+      }
+    },
+    "0.8": {
+      "summary": {
+        "precision": 0.175,
+        "recall": 0.263,
+        "f1": 0.21,
+        "suggested": 154,
+        "right": 27,
+        "gold": 114,
+        "found": 30
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.593,
+        "recall": 0.333,
+        "f1": 0.427,
+        "suggested": 54,
+        "right": 32,
+        "gold": 111,
+        "found": 37
+      }
+    },
+    "0.9": {
+      "summary": {
+        "precision": 0.15,
+        "recall": 0.211,
+        "f1": 0.175,
+        "suggested": 147,
+        "right": 22,
+        "gold": 114,
+        "found": 24
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.569,
+        "recall": 0.297,
+        "f1": 0.39,
+        "suggested": 51,
+        "right": 29,
+        "gold": 111,
+        "found": 33
+      }
+    },
+    "0.95": {
+      "summary": {
+        "precision": 0.151,
+        "recall": 0.211,
+        "f1": 0.176,
+        "suggested": 146,
+        "right": 22,
+        "gold": 114,
+        "found": 24
+      },
+      "summary_or_passage (meetings with passages)": {
+        "precision": 0.569,
+        "recall": 0.297,
+        "f1": 0.39,
+        "suggested": 51,
+        "right": 29,
+        "gold": 111,
+        "found": 33
+      }
+    }
+  }
+}

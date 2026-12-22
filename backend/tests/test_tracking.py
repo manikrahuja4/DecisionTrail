@@ -203,6 +203,94 @@ def test_re_running_extraction_does_not_duplicate_decisions(team, monkeypatch):
     assert len(manager.get(f"/api/meetings/{meeting['id']}/decisions").json()) == 2
 
 
+def stub_task_step(monkeypatch, found, verdicts):
+    """Fake the task pass: `found` is what the model lists, `verdicts` maps a line to the second-pass answer."""
+    asked = []
+    monkeypatch.setattr(pipeline, "find_tasks", lambda segments, url, model, timeout: (found, 1))
+
+    def check(segments, line, url, model, timeout):
+        asked.append(line)
+        return verdicts.get(line, "product_discussion")
+    monkeypatch.setattr(pipeline, "check_task", check)
+    return asked
+
+
+def test_task_step_is_off_by_default(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    def never(*args, **kwargs):
+        raise AssertionError("the task step must not run without a task model")
+    monkeypatch.setattr(pipeline, "find_tasks", never)
+    meeting = processed_project(team, monkeypatch)
+    assert "task_step" not in manager.get(f"/api/meetings/{meeting['id']}").json()["linking_summary"]
+
+
+def test_task_step_saves_checked_tasks_without_repeating_decision_tasks(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    stub_extraction(monkeypatch, {"decided to migrate": extraction_output})
+    asked = stub_task_step(monkeypatch, [
+        {"evidence_segment_id": 1, "kind": "volunteered", "assignee": "Ahmed", "title": "Migrate the database"},
+        {"evidence_segment_id": 2, "kind": "assigned", "assignee": "Ahmed", "title": "Check the dashboard plan"},
+        {"evidence_segment_id": 3, "kind": "assigned", "assignee": "Sara", "title": "Launch the dashboard by Friday"},
+    ], {1: "work_after_meeting", 2: "product_discussion", 3: "work_after_meeting"})
+    meeting = import_meeting(manager, project_id, MEETING_ONE, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(manager.app.state.store, {**SETTINGS, "task_model": "stub-task-model"})
+    detail = manager.get(f"/api/meetings/{meeting['id']}").json()
+    step = detail["linking_summary"]["task_step"]
+    assert step == {"model": "stub-task-model", "found": 3, "kept": 1, "failed_windows": 1}
+    assert asked == [2, 3]      # line 1 already backs the decision's task, so it is not asked again
+    tasks = {task["title"]: task for task in manager.get(f"/api/meetings/{meeting['id']}/tasks").json()}
+    assert set(tasks) == {"Run the migration scripts", "Launch the dashboard by Friday"}
+    launch = tasks["Launch the dashboard by Friday"]
+    launched = [item for item in manager.get(f"/api/meetings/{meeting['id']}/decisions").json()
+                if item["text"] == "Launch the new dashboard"][0]
+    assert launch["decision_id"] == launched["id"]     # its line is the decision's evidence line
+    assert launch["source"] == "Meeting Extracted" and launch["status"] == "To Do"
+    assert launch["assignee"] == "Sara Manager" and launch["assignee_user_id"] == manager.user["id"]
+    # Running it again adds nothing: every saved line already backs a task.
+    assert manager.post(f"/api/meetings/{meeting['id']}/extract").status_code == 202
+    run_queued(manager.app.state.store, {**SETTINGS, "task_model": "stub-task-model"})
+    assert len(manager.get(f"/api/meetings/{meeting['id']}/tasks").json()) == 2
+
+
+def test_missing_task_model_keeps_the_decisions(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    stub_extraction(monkeypatch, {"decided to migrate": extraction_output})
+    def down(*args, **kwargs):
+        raise LocalModelUnavailable("model not found")
+    monkeypatch.setattr(pipeline, "find_tasks", down)
+    meeting = import_meeting(manager, project_id, MEETING_ONE, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(manager.app.state.store, {**SETTINGS, "task_model": "missing-model"})
+    detail = manager.get(f"/api/meetings/{meeting['id']}").json()
+    assert detail["pipeline"] == "processed" and detail["linking_summary"]["decisions"] == 2
+    assert detail["linking_summary"]["task_step"]["error"] == "model not found"
+
+
+def test_task_pass_keeps_only_work_items_on_lines_of_its_window(monkeypatch):
+    from backend.app import task_extraction
+    segments = [{"id": i, "text": f"line {i}", "speaker_name": "PM"} for i in range(25)]
+    replies = iter([
+        json.dumps({"tasks": [
+            {"evidence_segment_id": 3, "kind": "volunteered", "assignee": "PM", "title": "Send the minutes"},
+            {"evidence_segment_id": 4, "kind": "suggestion", "assignee": None, "title": "Use a bigger button"},
+            {"evidence_segment_id": 22, "kind": "assigned", "assignee": "ID", "title": "Cited outside its window"},
+            {"evidence_segment_id": 5, "kind": "assigned", "assignee": "ID", "title": "  "}]}),
+        "not json",
+    ])
+    prompts = []
+
+    def fake(url, model, prompt, schema, timeout, num_ctx):
+        prompts.append(prompt)
+        return next(replies)
+    monkeypatch.setattr(task_extraction, "ollama_generate", fake)
+    items, failed = task_extraction.find_tasks(segments, "http://127.0.0.1:11434", "m")
+    assert [item["title"] for item in items] == ["Send the minutes"] and failed == 1
+    assert prompts[0].startswith(task_extraction.PROMPT) and "[19] PM: line 19" in prompts[0] and "[20]" not in prompts[0]
+    monkeypatch.setattr(task_extraction, "ollama_generate", lambda *args: json.dumps({"what_is_happening": "x", "answer": "happening_now"}))
+    assert task_extraction.check_task(segments, 3, "http://127.0.0.1:11434", "m") == "happening_now"
+    monkeypatch.setattr(task_extraction, "ollama_generate", lambda *args: "{}")
+    assert task_extraction.check_task(segments, 3, "http://127.0.0.1:11434", "m") == "invalid"
+
+
 def test_extraction_needs_a_manager_and_stays_local(team, monkeypatch):
     manager, member, outsider, project_id = team
     meeting = import_meeting(manager, project_id, MEETING_ONE)
@@ -293,13 +381,23 @@ MEETING_TWO = """[00:00:01] Ahmed Member: The DBA might not be available next we
 
 def stub_verifier(monkeypatch, update_type="risk", confidence=0.9, new_deadline=None):
     def fake(statement, context, candidates, base_url, model, meeting_date=None, timeout=120):
-        if "DBA" in statement["text"] or "migration" in statement["text"].lower():
-            index = next(i for i, item in enumerate(candidates) if "Postgres" in item["text"])
+        index = next((i for i, item in enumerate(candidates) if "Postgres" in item["text"]), None)
+        if index is not None and ("DBA" in statement["text"] or "migration" in statement["text"].lower()):
             return {"candidate": index, "update_type": update_type, "confidence": confidence,
                     "new_deadline": new_deadline, "explanation": "stub"}
         return {"candidate": -1, "update_type": "no_relation", "confidence": 0.9, "new_deadline": None,
                 "explanation": "stub"}
+
+    def fake_decision(candidate, excerpt, base_url, model, meeting_date=None, timeout=120):
+        line = next((int(item[1:item.index("]")]) for item in excerpt
+                     if "DBA" in item or "migration" in item.lower()), None)
+        if "Postgres" in candidate["text"] and line:
+            return {"line": line, "update_type": update_type, "confidence": confidence,
+                    "new_deadline": new_deadline, "explanation": "stub"}
+        return {"line": None, "update_type": "no_relation", "confidence": 0.9, "new_deadline": None,
+                "explanation": "stub"}
     monkeypatch.setattr(pipeline, "verify_with_model", fake)
+    monkeypatch.setattr(pipeline, "verify_decision_with_model", fake_decision)
 
 
 def decision_named(client, project_id, prefix):
@@ -357,6 +455,7 @@ def test_keyword_baseline_is_used_when_the_model_is_down_and_always_reviewed(tea
     def down(*args, **kwargs):
         raise LocalModelUnavailable("down")
     monkeypatch.setattr(pipeline, "verify_with_model", down)
+    monkeypatch.setattr(pipeline, "verify_decision_with_model", down)
     second = import_meeting(manager, project_id, MEETING_TWO, "Week 2", "2026-12-20")
     run_queued(manager.app.state.store)
     assert decision_named(manager, project_id, "Migrate")["status"] == "Active"
@@ -501,11 +600,11 @@ def test_manual_edits_keep_history_and_final_states_reopen_only_with_reason(team
 
 # ----- UC-11 dashboard, search and filters ---------------------------------------------
 
-def test_dashboard_search_and_combined_filters(team, monkeypatch):
+def test_dashboard_search_and_combined_filters(team, monkeypatch, fixed_today):
     manager, member, outsider, project_id = team
     processed_project(team, monkeypatch)
     migrate = decision_named(manager, project_id, "Migrate")
-    past = (date.today() - timedelta(days=2)).isoformat()
+    past = (fixed_today - timedelta(days=2)).isoformat()
     manager.patch(f"/api/decisions/{migrate['id']}", json={"deadline": past})
     dashboard = manager.get(f"/api/projects/{project_id}/dashboard").json()
     assert dashboard["total"] == 2 and dashboard["overdue"] == 1 and dashboard["counts"]["Active"] == 2
@@ -603,6 +702,7 @@ def test_only_administrators_change_settings_with_validation(team, monkeypatch):
     assert saved.json()["settings"]["extraction_model"] == "decisiontrail-extract-iter1"
     assert saved.json()["settings"]["verifier_model"] == "decisiontrail-extract-iter1"
     assert saved.json()["settings"]["verify_extraction"] is False
+    assert saved.json()["settings"]["task_model"] == ""          # the task step is off until chosen
 
     def fail(url, model):
         raise LocalModelUnavailable("out of memory")
@@ -612,6 +712,20 @@ def test_only_administrators_change_settings_with_validation(team, monkeypatch):
     assert manager.get("/api/admin/settings").json()["settings"]["extraction_model"] == "decisiontrail-extract-iter1"
     audit = manager.get("/api/admin/audit").json()
     assert audit[0]["entity_type"] == "settings" and audit[0]["new"]["confidence_threshold"] == 0.8
+    assert manager.put("/api/admin/settings", json={"task_model": "not-installed"}).json()["detail"] == \
+        "Model not found on the server."
+    chosen = manager.put("/api/admin/settings", json={"task_model": "decisiontrail-extract-iter1"})
+    assert chosen.status_code == 200 and chosen.json()["settings"]["task_model"] == "decisiontrail-extract-iter1"
+    assert manager.put("/api/admin/settings", json={"task_model": ""}).json()["settings"]["task_model"] == ""
+    # The decision line model: off by default, blank allowed, installed models only, cut-off 0-1.
+    assert manager.get("/api/admin/settings").json()["settings"]["decision_line_model"] == ""
+    assert manager.get("/api/admin/settings").json()["settings"]["decision_line_threshold"] == 0.5
+    assert manager.put("/api/admin/settings", json={"decision_line_model": "not-installed"}).status_code == 422
+    lines = manager.put("/api/admin/settings", json={"decision_line_model": " decisiontrail-extract-iter1 ",
+                                                     "decision_line_threshold": 0.3}).json()["settings"]
+    assert lines["decision_line_model"] == "decisiontrail-extract-iter1" and lines["decision_line_threshold"] == 0.3
+    assert manager.put("/api/admin/settings", json={"decision_line_threshold": 1.5}).status_code == 422
+    assert manager.put("/api/admin/settings", json={"decision_line_model": ""}).json()["settings"]["decision_line_model"] == ""
     assert manager.put("/api/admin/settings", json={"verify_extraction": True}).json()["settings"]["verify_extraction"] is True
     users = manager.patch(f"/api/admin/users/{member.user['id']}", json={"is_admin": True}).json()
     assert [u["is_admin"] for u in users if u["id"] == member.user["id"]] == [True]
@@ -784,3 +898,234 @@ def test_flagged_lines_without_a_written_decision_become_possible_decisions(team
     assert decision["text"] == "Launch the new dashboard after the migration" and decision["source"] == "review"
     assert decision["owner"] == "Ahmed Member" and decision["deadline"] == "2027-01-15"
     assert decision["evidence_segment_id"] == 3 and decision["status"] == "Active"
+
+
+# ----- Decision step 1 with the focused model: every line judged, spans to the extraction model -----
+
+def stub_line_judge(monkeypatch, scores):
+    """Fake the decision line model: `scores` maps a line's first words to P(settled); asked prompts are kept."""
+    from backend.app import decision_lines
+    prompts = []
+
+    def judge(base_url, model, prompt, timeout=120):
+        prompts.append(prompt)
+        marked = prompt.split(">>> ", 1)[1].splitlines()[0]
+        return next((p for start, p in scores.items() if start in marked), 0.1)
+    monkeypatch.setattr(decision_lines, "settled_probability", judge)
+    return prompts
+
+
+def test_decision_line_model_marks_the_spans_the_extraction_model_reads(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    def no_detector(folder):
+        raise AssertionError("the ONNX detector is not used with a decision line model")
+    monkeypatch.setattr(pipeline, "load_detector", no_detector)
+    prompts = stub_line_judge(monkeypatch, {"We decided": 0.9, "I'll handle": 0.6})
+    calls = stub_extraction(monkeypatch, {"decided to migrate": extraction_output})
+    meeting = import_meeting(manager, project_id, MEETING_ONE, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(manager.app.state.store, {**SETTINGS, "detector_dir": "x", "decision_line_model": "stub-focused"})
+    # Every line is asked once, with the trained wording and the line marked.
+    assert len(prompts) == 4 and prompts[0].startswith("You check whether a meeting excerpt records a decision.")
+    assert ">>> [0] Sara Manager: We decided" in prompts[0]
+    assert len(calls) == 1      # one span (lines 0-1), read with its context lines
+    decisions = [item["text"] for item in manager.get(f"/api/meetings/{meeting['id']}/decisions").json()]
+    assert decisions == ["Migrate the reporting database to Postgres"]   # line 3 was not marked
+    summary = manager.get(f"/api/meetings/{meeting['id']}").json()["linking_summary"]
+    assert summary["decision_lines"] == {"model": "stub-focused", "cutoff": 0.5, "review_cutoff": 0.4,
+                                         "lines_asked": 4, "lines_yes": 2, "unreadable": 0, "spans": 1,
+                                         "review_spans": 0}
+
+
+def test_decision_line_cut_off_and_unwritten_spans_go_to_review(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    stub_line_judge(monkeypatch, {"We will launch": 0.7})
+    stub_extraction(monkeypatch, {})   # the extraction model writes nothing
+    store = manager.app.state.store
+    import_meeting(manager, project_id, MEETING_ONE, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(store, {**SETTINGS, "decision_line_model": "stub-focused", "decision_line_threshold": 0.8,
+                       "decision_line_review_threshold": 0.8})
+    assert manager.get(f"/api/projects/{project_id}/review").json() == []   # 0.7 is below the cut-off, no review tier
+    import_meeting(manager, project_id, MEETING_ONE, "Again", "2026-12-14", "Sara Manager, Ahmed Member")
+    run_queued(store, {**SETTINGS, "decision_line_model": "stub-focused"})
+    review = manager.get(f"/api/projects/{project_id}/review").json()
+    assert [item["review_type"] for item in review] == ["possible_decision"]
+    assert review[0]["confidence"] == 0.7 and "decision line model" in review[0]["reason"]
+
+
+def test_missing_decision_line_model_leaves_the_meeting_pending(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    from backend.app import decision_lines
+    def down(*args, **kwargs):
+        raise LocalModelUnavailable("model not found")
+    monkeypatch.setattr(decision_lines, "settled_probability", down)
+    stub_extraction(monkeypatch, {"decided to migrate": extraction_output})
+    meeting = import_meeting(manager, project_id, MEETING_ONE, "Kick-off", "2026-12-13")
+    run_queued(manager.app.state.store, {**SETTINGS, "decision_line_model": "missing"})
+    detail = manager.get(f"/api/meetings/{meeting['id']}").json()
+    assert detail["pipeline"] == "extraction_pending" and manager.get(f"/api/meetings/{meeting['id']}/decisions").json() == []
+
+
+def test_line_spans_join_close_lines_and_skip_short_ones(monkeypatch):
+    from backend.app import decision_lines
+    texts = ["We agreed on rubber buttons", "okay", "Yes we keep the yellow case", "mm", "the battery talk goes on",
+             "more design talk here", "still more design talk", "then the budget review starts", "we chose the kinetic battery"]
+    segments = [{"id": i, "text": t, "speaker_name": "PM"} for i, t in enumerate(texts)]
+    answers = {0: 0.8, 2: 0.6, 4: None, 8: 0.55}
+    asked = []
+
+    def judge(base_url, model, prompt, timeout=120):
+        line = int(prompt.split(">>> [", 1)[1].split("]", 1)[0])
+        asked.append(line)
+        return answers.get(line, 0.2)
+    monkeypatch.setattr(decision_lines, "settled_probability", judge)
+    spans, review, stats = decision_lines.find_spans(segments, "http://127.0.0.1:11434", "m")
+    assert asked == [0, 2, 4, 5, 6, 7, 8]              # "okay" and "mm" have too few content words
+    assert spans == [(0, 2, 0.8), (8, 8, 0.55)]         # 0 and 2 are within 3 lines; 8 is far away
+    assert review == [] and stats["unreadable"] == 1 and stats["lines_yes"] == 3
+    answers.update({5: 0.4, 6: 0.35, 4: 0.45})          # unsure lines: 4 is next to a sure span, 5-6 are not
+    asked.clear()
+    spans, review, stats = decision_lines.find_spans(segments, "http://127.0.0.1:11434", "m", review_cutoff=0.3)
+    assert spans == [(0, 2, 0.8), (8, 8, 0.55)] and review == []   # 5 and 6 lie within 3 lines of line 2 or 8
+    answers.update({8: 0.2})
+    spans, review, stats = decision_lines.find_spans(segments, "http://127.0.0.1:11434", "m", review_cutoff=0.3)
+    assert spans == [(0, 2, 0.8)] and review == [(6, 6, 0.35)] and stats["review_spans"] == 1
+
+
+def test_settled_probability_reads_the_answer_token(monkeypatch):
+    from backend.app import decision_lines
+    import math
+    payload = {"response": '{"settled": true}', "logprobs": [
+        {"token": "{", "top_logprobs": [{"token": "{", "logprob": 0.0}]},
+        {"token": " true", "top_logprobs": [{"token": " true", "logprob": math.log(0.6)},
+                                            {"token": "true", "logprob": math.log(0.1)},
+                                            {"token": " false", "logprob": math.log(0.2)}]}]}
+    sent = []
+    monkeypatch.setattr(decision_lines, "_open", lambda endpoint, path, body, timeout: sent.append(body) or payload)
+    p = decision_lines.settled_probability("http://127.0.0.1:11434", "m", "prompt")
+    assert abs(p - 0.75) < 1e-9          # 0.6 / (0.6 + 0.2): the likelier spelling of each answer
+    assert sent[0]["logprobs"] is True and sent[0]["options"]["temperature"] == 0 and "format" not in sent[0]
+    monkeypatch.setattr(decision_lines, "_open", lambda *args: {"response": "maybe", "logprobs": []})
+    assert decision_lines.settled_probability("http://127.0.0.1:11434", "m", "prompt") is None
+    with pytest.raises(ValueError):
+        decision_lines.settled_probability("http://example.com:11434", "m", "prompt")
+
+
+LONG_MEETING = """[00:00:01] Sara Manager: Let's go with Postgres for the reporting database.
+[00:00:05] Ahmed Member: Fine, I'll own the Postgres move then.
+[00:00:09] Sara Manager: Lunch was good today.
+[00:00:12] Ahmed Member: The canteen has a new menu this week.
+[00:00:15] Sara Manager: Weather is nice outside again.
+[00:00:18] Ahmed Member: Traffic was terrible this morning though.
+[00:00:21] Sara Manager: So again, Postgres for reporting is settled.
+[00:00:24] Ahmed Member: Maybe we keep the old dashboard colours, not sure yet.
+[00:00:27] Sara Manager: More small talk about the weekend plans.
+[00:00:30] Ahmed Member: Weekend cricket match was close.
+[00:00:33] Sara Manager: The cricket final is on Sunday evening.
+[00:00:36] Ahmed Member: I'll send the migration plan by Friday.
+"""
+
+
+def test_one_decision_per_passage_and_repeats_stay_out_of_review(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    stub_line_judge(monkeypatch, {"Let's go with": 0.9, "I'll own": 0.7, "So again": 0.6, "The cricket final": 0.4})
+    stub_extraction(monkeypatch, {"Let's go with": lambda segments: [
+        {"text": "Use Postgres for reporting", "evidence_segment_ids": [0], "owner": None, "deadline": None,
+         "reason": None, "tasks": [], "dependencies": []},
+        {"text": "Ahmed owns the Postgres move", "evidence_segment_ids": [1], "owner": "Ahmed", "deadline": None,
+         "reason": None, "tasks": [], "dependencies": []}]})
+    meeting = import_meeting(manager, project_id, LONG_MEETING, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(manager.app.state.store, {**SETTINGS, "decision_line_model": "stub-focused"})
+    decisions = [item["text"] for item in manager.get(f"/api/meetings/{meeting['id']}/decisions").json()]
+    assert decisions == ["Use Postgres for reporting"]      # the second one restates the same passage
+    review = manager.get(f"/api/projects/{project_id}/review").json()
+    # Line 6 repeats the saved decision, so only the unsure line 10 (far from sure lines) is queued.
+    assert [(item["segment_id"], item["confidence"]) for item in review] == [(10, 0.4)]
+    assert "unsure" in review[0]["reason"]
+    summary = manager.get(f"/api/meetings/{meeting['id']}").json()["linking_summary"]
+    assert summary["repeats_skipped"] == 1 and summary["decision_lines"]["review_spans"] == 1
+
+
+def test_task_step_uses_owner_rules_and_links_the_decision_on_its_line(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    stub_line_judge(monkeypatch, {"Let's go with": 0.9})
+    stub_extraction(monkeypatch, {"Let's go with": lambda segments: [
+        {"text": "Use Postgres for reporting", "evidence_segment_ids": [0], "owner": None, "deadline": None,
+         "reason": None, "tasks": [], "dependencies": []}]})
+    stub_task_step(monkeypatch, [
+        {"evidence_segment_id": 0, "kind": "assigned", "assignee": None, "title": "Set up Postgres"},
+        {"evidence_segment_id": 11, "kind": "volunteered", "assignee": None, "title": "Send the migration plan"},
+    ], {0: "work_after_meeting", 11: "work_after_meeting"})
+    meeting = import_meeting(manager, project_id, LONG_MEETING, "Kick-off", "2026-12-13", "Sara Manager, Ahmed Member")
+    run_queued(manager.app.state.store, {**SETTINGS, "decision_line_model": "stub-focused", "task_model": "stub"})
+    decision = manager.get(f"/api/meetings/{meeting['id']}/decisions").json()[0]
+    tasks = {task["title"]: task for task in manager.get(f"/api/meetings/{meeting['id']}/tasks").json()}
+    assert tasks["Set up Postgres"]["decision_id"] == decision["id"]            # same line as the decision
+    plan = tasks["Send the migration plan"]
+    assert plan["assignee"] == "Ahmed Member" and plan["assignee_user_id"] == member.user["id"]   # "I'll send"
+    assert plan["decision_id"] is None
+
+
+def test_decision_tracking_checks_each_decision_once_and_statement_method_stays_available(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    processed_project(team, monkeypatch)
+    calls = []
+
+    def fake_decision(candidate, excerpt, base_url, model, meeting_date=None, timeout=120):
+        calls.append(candidate["text"])
+        line = next((int(item[1:item.index("]")]) for item in excerpt if "DBA" in item), None)
+        if "Postgres" in candidate["text"] and line:
+            return {"line": line, "update_type": "risk", "confidence": 0.9, "new_deadline": None, "explanation": "x"}
+        return {"line": None, "update_type": "no_relation", "confidence": 0.9, "new_deadline": None, "explanation": "x"}
+
+    def tasks_only(statement, context, candidates, *args, **kwargs):
+        assert all(item["kind"] == "task" for item in candidates), "decisions are not checked statement by statement"
+        return {"candidate": -1, "update_type": "no_relation", "confidence": 0.9, "new_deadline": None,
+                "explanation": "x"}
+
+    def no_statements(*args, **kwargs):
+        raise AssertionError("the decision check is not used with the statement method")
+    assert manager.put("/api/admin/settings", json={"linking_method": "decision"}).status_code == 200
+    monkeypatch.setattr(pipeline, "verify_decision_with_model", fake_decision)
+    monkeypatch.setattr(pipeline, "verify_with_model", tasks_only)
+    second = import_meeting(manager, project_id, MEETING_TWO, "Week 2", "2026-12-20")
+    run_queued(manager.app.state.store)
+    assert decision_named(manager, project_id, "Migrate")["status"] == "At Risk"
+    assert len(calls) == len(set(calls))
+    linking = manager.get(f"/api/meetings/{second['id']}").json()["linking_summary"]["linking"]
+    assert linking["tracker"] == "decision" and linking["applied"] == 1 and linking["decision_checks"] >= 1
+
+    assert manager.put("/api/admin/settings", json={"linking_method": "statement"}).status_code == 200
+    assert manager.put("/api/admin/settings", json={"linking_method": "other"}).status_code == 422
+    stub_verifier(monkeypatch, "progress", 0.9)
+    monkeypatch.setattr(pipeline, "verify_decision_with_model", no_statements)
+    import_meeting(manager, project_id, MEETING_TWO, "Week 3", "2026-12-27")
+    run_queued(manager.app.state.store)
+    assert decision_named(manager, project_id, "Migrate")["status"] == "Active"
+
+
+def test_decision_excerpt_shows_the_lines_after_the_topic():
+    from backend.app.linking import decision_excerpt
+    lines = [{"text": t} for t in ["Hello everyone.", "Coffee is cold again.", "Bilal, JazzCash. Where are we?",
+                                   "They asked for the NTN certificate.", "So right now it is stuck.",
+                                   "Nothing more I can do.", "Okay.", "Next item, the logo.", "Blue it is."]]
+    shown, score = decision_excerpt({"text": "Use JazzCash for online payments"}, lines)
+    assert 2 in shown and 4 in shown and 5 in shown and score > 0
+    assert decision_excerpt({"text": "Paint the office green"}, lines) == ([], 0.0)
+
+
+def test_an_earlier_meeting_is_not_linked_to_tasks_from_later_meetings(team, monkeypatch):
+    manager, member, outsider, project_id = team
+    processed_project(team, monkeypatch)   # meeting on 13 December with one task
+    store = manager.app.state.store
+    earlier = import_meeting(manager, project_id, "[00:00:01] Ahmed Member: The migration scripts are on my list.\n",
+                             "Before", "2026-12-06")
+    seen = []
+
+    def fake(statement, context, candidates, base_url, model, meeting_date=None, timeout=120):
+        seen.extend(item["kind"] for item in candidates)
+        return {"candidate": -1, "update_type": "no_relation", "confidence": 0.9, "new_deadline": None,
+                "explanation": "stub"}
+    monkeypatch.setattr(pipeline, "verify_with_model", fake)
+    run_queued(store)
+    assert "task" not in seen
+    assert pipeline.link_candidates(store, store.get(earlier["id"])) == []

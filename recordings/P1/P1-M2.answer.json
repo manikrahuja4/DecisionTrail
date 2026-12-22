@@ -14,7 +14,7 @@
     {
       "id": "P1-D8",
       "text": "Restaurants manage their menus and prices, and see incoming orders, through a web dashboard rather than inside the app, owned by Bilal and ready by the 27th.",
-      "evidence_lines": ["L123", "L129", "L130", "L131", "L132", "L134", "L260"],
+      "evidence_lines": ["L098", "L104", "L105", "L106", "L107", "L109", "L224"],
       "owner": "Bilal",
       "deadline": "2026-02-27",
       "deadline_text": "the end of the month, Friday the twenty-seventh",
@@ -24,7 +24,7 @@
     {
       "id": "P1-D9",
       "text": "Use SwiftSMS PK for OTP-only phone login, with Bilal integrating it by the 20th.",
-      "evidence_lines": ["L092", "L093", "L094", "L095", "L096", "L097", "L098", "L260"],
+      "evidence_lines": ["L076", "L077", "L078", "L079", "L080", "L081", "L082", "L224"],
       "owner": "Bilal",
       "deadline": "2026-02-20",
       "deadline_text": "by the twentieth",
@@ -34,7 +34,7 @@
     {
       "id": "P1-D10",
       "text": "Charge a flat delivery fee of PKR 150 within 5 km for the pilot.",
-      "evidence_lines": ["L161", "L162", "L163", "L164", "L267"],
+      "evidence_lines": ["L134", "L135", "L136", "L137", "L231"],
       "owner": "none",
       "deadline": null,
       "deadline_text": null,
@@ -44,7 +44,7 @@
     {
       "id": "P1-D11",
       "text": "Run a closed beta with 20 testers on staging, led by Sana, starting on the 23rd once staging is ready.",
-      "evidence_lines": ["L200", "L202", "L205", "L206", "L207", "L264"],
+      "evidence_lines": ["L170", "L172", "L175", "L176", "L177", "L228"],
       "owner": "Sana",
       "deadline": "2026-02-23",
       "deadline_text": "Monday the twenty-third, two weeks from today",
@@ -54,7 +54,7 @@
     {
       "id": "P1-D12",
       "text": "Give the client an iOS TestFlight build to review, owned by Hamza, before the client demo on the 27th.",
-      "evidence_lines": ["L235", "L237", "L238", "L239", "L240", "L262"],
+      "evidence_lines": ["L204", "L206", "L207", "L208", "L209", "L226"],
       "owner": "Hamza",
       "deadline": "2026-02-27",
       "deadline_text": "before the client demo on the twenty-seventh",
@@ -64,7 +64,7 @@
     {
       "id": "P1-D13",
       "text": "Send order-status updates as push notifications through Firebase Cloud Messaging, owned by Hamza.",
-      "evidence_lines": ["L181", "L185", "L186", "L187", "L188", "L262"],
+      "evidence_lines": ["L151", "L155", "L156", "L157", "L158", "L226"],
       "owner": "Hamza",
       "deadline": null,
       "deadline_text": null,
@@ -76,7 +76,7 @@
     {
       "decision_id": "P1-D4",
       "new_status": "Completed",
-      "evidence_lines": ["L013", "L017"],
+      "evidence_lines": ["L004", "L008"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The client confirmed the five pilot restaurants on Saturday."
@@ -84,7 +84,7 @@
     {
       "decision_id": "P1-D6",
       "new_status": "Active",
-      "evidence_lines": ["L024", "L025"],
+      "evidence_lines": ["L015", "L016"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The first Friday demo took place and went well."
@@ -92,7 +92,7 @@
     {
       "decision_id": "P1-D3",
       "new_status": "Blocked",
-      "evidence_lines": ["L032", "L036", "L042"],
+      "evidence_lines": ["L023", "L027", "L033"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "JazzCash needs the client's NTN certificate and bank letter, which have not arrived, so the merchant account and the 20th target are stuck."
@@ -100,7 +100,7 @@
     {
       "decision_id": "P1-D2",
       "new_status": "Active",
-      "evidence_lines": ["L050", "L052", "L261"],
+      "evidence_lines": ["L039", "L041", "L225"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "Staging is about sixty percent done and still on track for Friday the 13th."
@@ -113,7 +113,7 @@
       "assignee": "Ayesha",
       "due": "2026-02-11",
       "decision_id": "P1-D3",
-      "evidence_lines": ["L045", "L046", "L258"]
+      "evidence_lines": ["L036", "L037", "L222"]
     },
     {
       "id": "P1-T7",
@@ -121,7 +121,7 @@
       "assignee": "Bilal",
       "due": "2026-02-27",
       "decision_id": "P1-D8",
-      "evidence_lines": ["L133", "L134", "L260"]
+      "evidence_lines": ["L108", "L109", "L224"]
     },
     {
       "id": "P1-T8",
@@ -129,7 +129,7 @@
       "assignee": "Sana",
       "due": "2026-02-20",
       "decision_id": "P1-D11",
-      "evidence_lines": ["L208", "L210", "L211", "L264"]
+      "evidence_lines": ["L178", "L180", "L181", "L228"]
     },
     {
       "id": "P1-T9",
@@ -137,114 +137,114 @@
       "assignee": "Bilal",
       "due": "2026-02-20",
       "decision_id": "P1-D9",
-      "evidence_lines": ["L096", "L097", "L098", "L260"]
+      "evidence_lines": ["L080", "L081", "L082", "L224"]
     }
   ],
   "task_updates": [
     {
       "task_id": "P1-T3",
       "new_status": "Completed",
-      "evidence_lines": ["L019"]
+      "evidence_lines": ["L010"]
     },
     {
       "task_id": "P1-T1",
       "new_status": "Completed",
-      "evidence_lines": ["L030"]
+      "evidence_lines": ["L021"]
     },
     {
       "task_id": "P1-T2",
       "new_status": "In Progress",
-      "evidence_lines": ["L050"]
+      "evidence_lines": ["L039"]
     },
     {
       "task_id": "P1-T5",
       "new_status": "Completed",
-      "evidence_lines": ["L061"]
+      "evidence_lines": ["L046"]
     },
     {
       "task_id": "P1-T4",
       "new_status": "Completed",
-      "evidence_lines": ["L069"]
+      "evidence_lines": ["L054"]
     }
   ],
   "non_decisions": [
     {
-      "lines": ["L039"],
+      "lines": ["L030"],
       "type": "opinion",
       "note": "Bilal complains about the JazzCash merchant portal; nothing is decided."
     },
     {
-      "lines": ["L043", "L044"],
+      "lines": ["L034", "L035"],
       "type": "hypothetical",
       "note": "Launching cash-only is discussed only as what would happen if JazzCash is not approved; no contingency is adopted."
     },
     {
-      "lines": ["L064"],
+      "lines": ["L049"],
       "type": "status_report",
       "note": "Reports that the Google Play developer account is registered; not a tracked decision or task."
     },
     {
-      "lines": ["L071"],
+      "lines": ["L056"],
       "type": "opinion",
       "note": "Sana's complaint that the client logo looks bad at small sizes; nobody acts on it."
     },
     {
-      "lines": ["L082", "L083"],
+      "lines": ["L066", "L067"],
       "type": "rejected",
       "note": "Twilio is ruled out on price; this eliminates an option rather than making the vendor decision."
     },
     {
-      "lines": ["L084", "L085", "L086", "L087"],
+      "lines": ["L068", "L069", "L070", "L071"],
       "type": "rejected",
       "note": "WhatsApp OTP is proposed and rejected because it needs another round of client documents."
     },
     {
-      "lines": ["L104", "L105", "L106", "L107", "L108"],
+      "lines": ["L085", "L086", "L087", "L088", "L089"],
       "type": "question",
       "note": "Who writes the Play Store privacy policy is asked but left unresolved."
     },
     {
-      "lines": ["L138", "L139", "L140"],
+      "lines": ["L113", "L114", "L115"],
       "type": "tentative",
       "note": "Importing menus from Excel is floated as 'just an idea' that depends on the files."
     },
     {
-      "lines": ["L143", "L144"],
+      "lines": ["L118", "L119"],
       "type": "hypothetical",
       "note": "The team would enter menus itself only if restaurants cannot use the dashboard; nothing is committed."
     },
     {
-      "lines": ["L149", "L150", "L151", "L152"],
+      "lines": ["L122", "L123", "L124", "L125"],
       "type": "rejected",
       "note": "A distance-based delivery fee is proposed and dropped as too complicated for a pilot."
     },
     {
-      "lines": ["L153", "L154", "L155", "L156", "L157"],
+      "lines": ["L126", "L127", "L128", "L129", "L130"],
       "type": "proposal",
       "note": "Free delivery over PKR 2,000 is suggested, but nobody agrees and Hamza withdraws it."
     },
     {
-      "lines": ["L167", "L168", "L169", "L170"],
+      "lines": ["L140", "L141", "L142", "L143"],
       "type": "question",
       "note": "Hamza asks about restaurant commission; Ayesha explains it is handled offline, so nothing is decided."
     },
     {
-      "lines": ["L177", "L178", "L179", "L180"],
+      "lines": ["L147", "L148", "L149", "L150"],
       "type": "rejected",
       "note": "SMS for each order-status step is proposed and rejected as too expensive and annoying."
     },
     {
-      "lines": ["L212", "L213", "L214"],
+      "lines": ["L182", "L183", "L184"],
       "type": "tentative",
       "note": "A free-delivery voucher for beta testers is a 'maybe' pending the client's view."
     },
     {
-      "lines": ["L244", "L246", "L247", "L248", "L249"],
+      "lines": ["L211", "L213", "L214", "L215", "L216"],
       "type": "postponed",
       "note": "The Play Store app name is discussed and explicitly deferred to next week."
     },
     {
-      "lines": ["L277", "L279"],
+      "lines": ["L238", "L240"],
       "type": "opinion",
       "note": "Sana complains about midnight WhatsApp voice-note feedback; no change is agreed."
     }

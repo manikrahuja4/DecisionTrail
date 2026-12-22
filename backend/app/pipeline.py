@@ -5,6 +5,8 @@ UC-05  extraction: each 20-utterance window goes to the local model with a fixed
        queue. Owners are resolved with the proposal's rules, names are matched to
        participants and members, and relative deadlines become calendar dates.
        Decisions are saved as Active (T1) with their source sentence.
+       With a decision line model set (System Settings), the focused model first judges
+       every line, and only the spans it marks go to the extraction model.
 UC-06  linking: statements are matched to earlier open decisions and tasks.
 UC-07  status inference: verified updates apply only transitions T1-T15.
 UC-09  propagation: Blocked/Cancelled/Superseded upstream decisions raise derived
@@ -19,12 +21,15 @@ from uuid import uuid4
 
 from . import status_engine
 from .dates import normalise_model_deadline, resolve_deadline
+from .decision_lines import DEFAULT_CUTOFF, DEFAULT_REVIEW_CUTOFF, find_spans
 from .detector import DecisionDetector, DetectorUnavailable
 from .extraction import InvalidModelOutput, LocalModelUnavailable, extract_decisions
 from .graph import downstream_of
-from .linking import embedder, retrieve, tokens, verify_with_keywords, verify_with_model
+from .linking import (decision_excerpt, embedder, retrieve, tokens, verify_decision_with_model, verify_with_keywords,
+                      verify_with_model)
 from .owners import VAGUE, owner_for
 from .store import DependencyError
+from .task_extraction import check_task, find_tasks
 
 logger = logging.getLogger(__name__)
 
@@ -56,6 +61,15 @@ def _without_speaker(utterance):
     return text[len(speaker) + 1:].strip() if speaker and text.startswith(f"{speaker}:") else text
 
 
+def span_windows(segments, spans):
+    """[(window with context lines, {"ids": span segment ids, "score": score})] for (first, last, score) spans."""
+    windows = []
+    for first, last, score in spans:
+        window = segments[max(0, first - SPAN_CONTEXT):last + 1 + SPAN_CONTEXT]
+        windows.append((window, {"ids": [item["id"] for item in segments[first:last + 1]], "score": score}))
+    return windows
+
+
 def extraction_windows(segments, settings):
     """[(window segments, span segment ids or None)]: detected spans with context, else fixed chunks."""
     # The worker passes its detector folder in the settings; without one (e.g. tests) every window is read.
@@ -65,11 +79,38 @@ def extraction_windows(segments, settings):
     threshold = settings.get("detector_threshold")
     spans = detector.spans([(item.get("speaker_name"), item["text"]) for item in segments],
                            float(threshold) if threshold not in (None, "") else None)
-    windows = []
-    for first, last, score in spans:
-        window = segments[max(0, first - SPAN_CONTEXT):last + 1 + SPAN_CONTEXT]
-        windows.append((window, {"ids": [item["id"] for item in segments[first:last + 1]], "score": score}))
-    return windows, detector
+    return span_windows(segments, spans), detector
+
+
+def decision_line_windows(store, meeting_id, segments, settings, ollama_url, timeout):
+    """Step 1 with the decision line model (System Settings): spans of lines it judges settled, as windows."""
+    cutoff = settings.get("decision_line_threshold")
+    cutoff = float(cutoff) if cutoff not in (None, "") else DEFAULT_CUTOFF
+    review_cutoff = settings.get("decision_line_review_threshold", DEFAULT_REVIEW_CUTOFF)
+    spans, review, stats = find_spans(segments, ollama_url, settings["decision_line_model"], cutoff, timeout,
+                                      still_wanted=lambda: store.get(meeting_id) is not None,
+                                      review_cutoff=review_cutoff)
+    if spans is None:
+        raise PipelineStopped()
+    unsure = [{"ids": [item["id"] for item in segments[first:last + 1]], "score": score} for first, last, score in review]
+    return span_windows(segments, spans), unsure, stats
+
+
+def _repeats_decision(span_ids, quote, decisions, segments):
+    """True when flagged lines restate a saved decision: next to its evidence line, or mostly the same words."""
+    position = {item["id"]: index for index, item in enumerate(segments)}
+    wanted = set(tokens(quote))
+    for decision in decisions:
+        at = position.get(decision["evidence_segment_id"])
+        if at is None:
+            continue
+        if any(abs(position.get(i, -99) - at) <= 1 for i in span_ids):
+            return True
+        nearby = " ".join(item["text"] for item in segments[max(0, at - 2):at + 3])
+        have = set(tokens(f"{decision['text']} {nearby}"))
+        if wanted and len(wanted & have) / len(wanted) >= 0.6:
+            return True
+    return False
 
 
 class PipelineStopped(Exception):
@@ -169,7 +210,7 @@ EXPLICIT = {
 
 def apply_update(store, project_id, decision, update_type, *, evidence, confidence, threshold, actor_id=None,
                  source="automatic", new_deadline=None, meeting_started_at=None, explanation=None,
-                 replacement_text=None):
+                 replacement_text=None, explicit_text=None):
     """Apply one verified update or route it to review. Returns ("applied"|"review"|"ignored", detail)."""
     current = decision["status"]
     suggestion = {"update_type": update_type, "new_deadline": new_deadline, "explanation": explanation,
@@ -185,7 +226,7 @@ def apply_update(store, project_id, decision, update_type, *, evidence, confiden
                                         suggested_status=_suggested(current, update_type))
         return "review", item
     new_status, transition_id = result
-    quote = (evidence or {}).get("quote") or ""
+    quote = explicit_text or (evidence or {}).get("quote") or ""
     if source == "automatic" and update_type in EXPLICIT and not EXPLICIT[update_type].search(quote):
         # REQ-31: completion (and cancellation) need an explicit statement, never an inference.
         item = store.create_review_item(
@@ -316,8 +357,18 @@ def run_extraction(store, meeting, settings, ollama_url, timeout=180):
 
     queued = {(item["meeting_id"], item["segment_id"]) for item in store.list_review_items(project_id, "all")
               if item["review_type"] == "possible_decision"}
-    windows, detector = extraction_windows(segments, settings)
-    summary["detector"] = {"threshold": detector.threshold, "spans": len(windows)} if detector else None
+    if settings.get("decision_line_model"):
+        # The focused model judges every line; the ONNX detector is not used then.
+        windows, unsure, summary["decision_lines"] = decision_line_windows(store, meeting_id, segments, settings,
+                                                                           ollama_url, timeout)
+        summary["detector"], finder = None, "decision line model"
+    else:
+        unsure = []
+        windows, detector = extraction_windows(segments, settings)
+        summary["detector"] = {"threshold": detector.threshold, "spans": len(windows)} if detector else None
+        finder = "decision detector"
+    possible = [(span, f"The {finder} was unsure about these lines (score {span['score']:.2f}). "
+                       "Accept to record a decision, or reject.") for span in unsure]
     for chunk, span in windows:
         if store.get(meeting_id) is None:
             raise PipelineStopped()
@@ -340,18 +391,13 @@ def run_extraction(store, meeting, settings, ollama_url, timeout=180):
             # With the detector, a decision must cite the flagged span, not only its context lines.
             if item["evidence_segment_ids"] and (span is None or set(item["evidence_segment_ids"]) & set(span["ids"])):
                 kept.append(item)
-        if (span is not None and not kept and not used_segments & set(span["ids"])
-                and (meeting_id, span["ids"][0]) not in queued):
-            # The detector flagged these lines but the language model wrote no decision: let a person decide.
-            quote = " ".join(_without_speaker(by_id[i]) for i in span["ids"] if i in by_id)[:500]
-            summary["review_items"] += 1
-            store.create_review_item(
-                project_id, "possible_decision",
-                f"The decision detector flagged these lines (score {span['score']:.2f}) but the language model "
-                "did not write a decision. Accept to record one.",
-                meeting_id=meeting_id, segment_id=span["ids"][0],
-                suggestion={"text": quote, "segment_ids": span["ids"], "score": round(span["score"], 3)},
-                confidence=round(span["score"], 3))
+        if span is not None:
+            # One decision per flagged passage: further ones restate it ("let's go with 1Link" ... "I'll own it").
+            kept = [item for item in kept if item["evidence_segment_ids"][0] not in used_segments][:1]
+            if not kept:
+                # Flagged, but the language model wrote no decision: a person decides (checked after the loop).
+                possible.append((span, f"The {finder} flagged these lines (score {span['score']:.2f}) but the "
+                                       "language model did not write a decision. Accept to record one."))
         for item in kept:
             first = item["evidence_segment_ids"][0]
             if first in used_segments:
@@ -412,7 +458,71 @@ def run_extraction(store, meeting, settings, ollama_url, timeout=180):
             project_decisions.append(decision)
             if decision["deadline"]:
                 check_overdue_decision(store, project_id, decision)
+    saved = store.list_decisions(meeting_id)
+    for span, reason in sorted(possible, key=lambda pair: pair[0]["ids"][0]):
+        quote = " ".join(_without_speaker(by_id[i]) for i in span["ids"] if i in by_id)[:500]
+        if (used_segments & set(span["ids"]) or (meeting_id, span["ids"][0]) in queued
+                or _repeats_decision(span["ids"], quote, saved, segments)):
+            summary["repeats_skipped"] = summary.get("repeats_skipped", 0) + 1
+            continue
+        summary["review_items"] += 1
+        store.create_review_item(
+            project_id, "possible_decision", reason, meeting_id=meeting_id, segment_id=span["ids"][0],
+            suggestion={"text": quote, "segment_ids": span["ids"], "score": round(span["score"], 3)},
+            confidence=round(span["score"], 3))
+    if settings.get("task_model"):
+        run_task_step(store, meeting, settings, ollama_url, segments, by_id, people, members, summary, timeout)
     return summary
+
+
+def run_task_step(store, meeting, settings, ollama_url, segments, by_id, people, members, summary, timeout=180):
+    """Separate task pass (System Settings "Task model"): find work given out, check each item, save it.
+
+    Runs after decision extraction, so a line that already has a task (from a decision, or an earlier run)
+    is skipped. Tasks found here belong to no decision. A missing task model does not fail the meeting:
+    the decisions are already saved, and the reason is kept in the processing summary.
+    """
+    model, meeting_id, project_id = settings["task_model"], meeting["id"], meeting["project_id"]
+    meeting_date = meeting.get("meeting_date") or meeting["created_at"][:10]
+    step = {"model": model, "found": 0, "kept": 0, "failed_windows": 0}
+    summary["task_step"] = step
+    taken = store.task_evidence_segments(meeting_id)
+    decision_on = {item["evidence_segment_id"]: item["id"] for item in store.list_decisions(meeting_id)}
+    order = [item["id"] for item in segments]
+    try:
+        found, step["failed_windows"] = find_tasks(segments, ollama_url, model, timeout)
+        step["found"] = len(found)
+        for item in found:
+            line = item["evidence_segment_id"]
+            if line in taken or check_task(segments, line, ollama_url, model, timeout) != "work_after_meeting":
+                continue
+            if store.get(meeting_id) is None:
+                raise PipelineStopped()
+            segment = by_id.get(line) or next(seg for seg in segments if seg["id"] == line)
+            assignee = (task_assignee(segments, order.index(line), people) or match_person(item.get("assignee"), people)
+                        or (item.get("assignee") or "").strip() or "Unassigned")
+            assigned = member_for(assignee, members)
+            text = segment.get("text") or ""
+            created = store.create_task(
+                str(uuid4()), meeting_id, meeting["owner_id"], decision_on.get(line), item["title"].strip()[:200], "",
+                assigned["name"] if assigned else assignee[:200], resolve_deadline(text, meeting_date)[0], "To Do",
+                assigned["user_id"] if assigned else None, project_id=project_id, source="Meeting Extracted",
+                evidence={"meeting_id": meeting_id, "segment_id": line, "quote": text, "start": segment.get("start"),
+                          "end": segment.get("end"), "speaker_id": segment.get("speaker_id")})
+            taken.add(line)
+            step["kept"] += 1
+            summary["tasks"] += 1
+            if assigned:
+                store.raise_alert(project_id, "Task assigned", f"New task from “{meeting['title']}”: {created['title']}",
+                                  [assigned["user_id"]], task_id=created["id"])
+    except LocalModelUnavailable as exc:
+        step["error"] = str(exc)
+
+
+def task_assignee(segments, index, people):
+    """The owner rules (owners.py) on a task line: "I'll ..." is the speaker, "Saad, can you ..." - "Sure" is Saad."""
+    turn = lambda item: {"speaker": item.get("speaker_name") or "", "text": _without_speaker(item)}  # noqa: E731
+    return owner_for([turn(segments[index])], [turn(item) for item in segments[index + 1:index + 4]], people)
 
 
 def best_decision_match(target, decisions, exclude=None, threshold=0.5):
@@ -460,6 +570,9 @@ def link_candidates(store, meeting):
     for task in store.list_project_tasks(project_id):
         if meeting["id"] in (task.get("meeting_ids") or []) or task["status"] in ("Completed", "Cancelled"):
             continue
+        source = meetings.get(task.get("meeting_id"))
+        if source is not None and _meeting_key(source) > key:
+            continue   # a task first raised in a later meeting cannot be updated by this one
         candidates.append({"kind": "task", "id": task["id"], "text": task["title"],
                            "description": task.get("description"), "assignee": task.get("assignee"),
                            "status": task["status"], "deadline": task.get("due_date"), "record": task})
@@ -474,6 +587,18 @@ def run_linking(store, meeting, settings, ollama_url, timeout=120):
     candidates = link_candidates(store, meeting)
     if not candidates:
         return summary
+    if settings.get("linking_method") == "decision":
+        # Decisions are tracked one check per decision; statements are still matched to tasks below.
+        decisions = [item for item in candidates if item["kind"] == "decision"]
+        candidates = [item for item in candidates if item["kind"] == "task"]
+        try:
+            track_decisions(store, meeting, decisions, settings, ollama_url, summary, timeout)
+        except LocalModelUnavailable:
+            # Without the verifier the statement path's keyword rules suggest links for review instead.
+            summary["tracker"] = "statement (verifier unavailable)"
+            candidates = decisions + candidates
+        if not candidates:
+            return summary
     utterances = [item for item in store.list_utterances(meeting_id)
                   if len(tokens(item["clean_text"] or item["text"])) >= 3]
     statements = [{"segment_id": item["segment_id"], "text": item["clean_text"] or item["text"],
@@ -559,6 +684,63 @@ def run_linking(store, meeting, settings, ollama_url, timeout=120):
                                   replacement_text=raw["text"] if verdict["update_type"] == "replacement" else None)
         summary["applied" if outcome == "applied" else "review_items"] += outcome in ("applied", "review")
     return summary
+
+
+def track_decisions(store, meeting, decisions, settings, ollama_url, summary, timeout=120):
+    """One verifier check per open earlier decision, on the passages of this meeting most like it.
+
+    At most one update per decision per meeting; updates are applied in the order of their lines (BR-5).
+    """
+    meeting_id, project_id = meeting["id"], meeting["project_id"]
+    summary.update({"tracker": "decision", "decisions_tracked": len(decisions), "decision_checks": 0,
+                    "decision_updates": 0})
+    utterances = store.list_utterances(meeting_id)
+    lines = [{"text": item["clean_text"] or item["text"]} for item in utterances]
+    verifier_model = (settings.get("tracking_model") or settings.get("verifier_model")
+                      or settings.get("extraction_model"))
+    if not decisions or not utterances or not verifier_model:
+        return
+    threshold = float(settings["confidence_threshold"])
+    meeting_date = meeting.get("meeting_date") or meeting["created_at"][:10]
+    started_at = meeting.get("meeting_date") or meeting["created_at"]
+    verdicts = []
+    for candidate in decisions:
+        if store.get(meeting_id) is None:
+            raise PipelineStopped()
+        shown, _ = decision_excerpt(candidate, lines)
+        if not shown:
+            continue
+        excerpt = [f"[{j + 1}] {utterances[j]['speaker_name'] or 'Unknown'}: {lines[j]['text']}" for j in shown]
+        summary["decision_checks"] += 1
+        try:
+            verdict = verify_decision_with_model(candidate, excerpt, ollama_url, verifier_model, meeting_date, timeout)
+        except InvalidModelOutput:
+            summary["invalid_replies"] = summary.get("invalid_replies", 0) + 1
+            continue
+        summary["verifier"] = verifier_model
+        if verdict["update_type"] == "no_relation":
+            continue
+        j = verdict["line"] - 1 if verdict["line"] and verdict["line"] - 1 in shown else shown[len(shown) // 2]
+        verdicts.append((j, candidate, verdict))
+    for j, candidate, verdict in sorted(verdicts, key=lambda item: item[0]):
+        decision = store.get_decision(candidate["id"])
+        raw = utterances[j]
+        if decision is None or store.has_evidence_for(meeting_id, raw["segment_id"], decision_id=decision["id"]):
+            continue
+        evidence = {"meeting_id": meeting_id, "segment_id": raw["segment_id"], "quote": raw["text"],
+                    "start": raw["start"], "end": raw["end"], "speaker_id": raw["speaker_id"] or raw["speaker_name"]}
+        nearby = " ".join(line["text"] for line in lines[max(0, j - 1):j + 2])
+        new_deadline = None
+        if verdict["update_type"] in ("postponement", "change"):
+            new_deadline = (normalise_model_deadline(verdict.get("new_deadline"), meeting_date)
+                            or resolve_deadline(raw["text"], meeting_date)[0])
+        outcome, _ = apply_update(store, project_id, decision, verdict["update_type"], evidence=evidence,
+                                  confidence=verdict["confidence"], threshold=threshold, source="automatic",
+                                  new_deadline=new_deadline, meeting_started_at=started_at,
+                                  explanation=verdict.get("explanation"), explicit_text=nearby,
+                                  replacement_text=raw["text"] if verdict["update_type"] == "replacement" else None)
+        summary["decision_updates"] += 1
+        summary["applied" if outcome == "applied" else "review_items"] += outcome in ("applied", "review")
 
 
 def process_meeting(store, meeting, settings, ollama_url, timeout=180):

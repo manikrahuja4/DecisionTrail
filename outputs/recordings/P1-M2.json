@@ -1,0 +1,298 @@
+{
+ "meeting": "08e7f998-165b-4f8b-8ffc-c16c65155157",
+ "answer_file": "recordings\\P1\\P1-M2.answer.json",
+ "summary": {
+  "decisions": 10,
+  "tasks": 12,
+  "dependencies": 0,
+  "review_items": 11,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 230,
+   "lines_yes": 54,
+   "unreadable": 0,
+   "spans": 15,
+   "review_spans": 4
+  },
+  "detector": null,
+  "repeats_skipped": 1,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 16,
+   "kept": 12,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 204,
+   "candidates": 81,
+   "applied": 10,
+   "review_items": 8,
+   "task_links": 9,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L220",
+ "decisions": {
+  "saved": 10,
+  "right": 5,
+  "repeats": 0,
+  "precision": 0.5,
+  "answer_items": 6,
+  "found": 5,
+  "recall": 0.833,
+  "person_right": "2 of 5",
+  "missed": [
+   "P1-D8: Restaurants manage their menus and prices, and see incoming orders, through a web dashboard rather than inside the app, owned by Bilal and ready by the 27th."
+  ],
+  "items": [
+   {
+    "line": 1,
+    "text": "The client confirmed the five pilot restaurants on Saturday.",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 80,
+    "text": "Bilal will take the integration",
+    "person": "Bilal Qureshi",
+    "answer": "P1-D9",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 94,
+    "text": "restaurants manage menus and prices through a web dashboard, not in the app",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 129,
+    "text": "We'll go with a flat fee for riders within a radius of five kilometers.",
+    "person": "Bilal Qureshi",
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   },
+   {
+    "line": 135,
+    "text": "A flat delivery fee of one hundred and fifty rupees within five kilometres.",
+    "person": "Unassigned",
+    "answer": "P1-D10",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 150,
+    "text": "We'll use push notifications for order status updates.",
+    "person": "Unassigned",
+    "answer": "P1-D13",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 164,
+    "text": "Sana leads the closed beta with twenty testers on staging, starting on the twenty-third.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 177,
+    "text": "Sana Javed will recruit twenty people and write the test plan by the twentieth.",
+    "person": "Bilal Qureshi",
+    "answer": "P1-D11",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 206,
+    "text": "Hamza Sheikh will own the iOS TestFlight build for the client to review.",
+    "person": "Hamza Sheikh",
+    "answer": "P1-D12",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 217,
+    "text": "Let's do the recap now, while you're here.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 12,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.25,
+  "answer_items": 4,
+  "found": 3,
+  "recall": 0.75,
+  "person_right": "1 of 3",
+  "missed": [
+   "P1-T7: Build the restaurant web dashboard: menu editing, image upload and order list"
+  ],
+  "items": [
+   {
+    "line": 14,
+    "text": "Work on the prototype and user interface design",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 23,
+    "text": "Work on the login system",
+    "person": "Bilal Qureshi",
+    "answer": "P1-T9",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 23,
+    "text": "Work on the dashboard designs",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 27,
+    "text": "Find out whether the client has the necessary documents",
+    "person": "Bilal Qureshi",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   },
+   {
+    "line": 34,
+    "text": "Brief the team on what to test",
+    "person": "Unassigned",
+    "answer": "P1-T6",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 123,
+    "text": "Work on push notifications through Firebase and an iOS TestFlight build for the demo on the twenty-seventh",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 180,
+    "text": "The team will work together to find a way to get the beta testers' devices",
+    "person": "Unassigned",
+    "answer": "P1-T8",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 190,
+    "text": "They need to find out how to get an Apple developer account and D-U-N-S number",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 205,
+    "text": "Build a TestFlight build for the client to review",
+    "person": "Hamza Sheikh",
+    "result": "wrong"
+   },
+   {
+    "line": 221,
+    "text": "Get the NTN certificate and bank letter by Wednesday",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 223,
+    "text": "Work on the SwiftSMS integration and restaurant web dashboard by the twenty-seventh",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 230,
+    "text": "The delivery fee should be a flat one-fifty within five kilometres for the pilot",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 8,
+  "right": 1,
+  "repeats": 0,
+  "precision": 0.125,
+  "answer_items": 6,
+  "found": 1,
+  "recall": 0.167,
+  "person_right": "0 of 1",
+  "missed": [
+   "P1-D8: Restaurants manage their menus and prices, and see incoming orders, through a web dashboard rather than inside the app, owned by Bilal and ready by the 27th.",
+   "P1-D10: Charge a flat delivery fee of PKR 150 within 5 km for the pilot.",
+   "P1-D11: Run a closed beta with 20 testers on staging, led by Sana, starting on the 23rd once staging is ready.",
+   "P1-D12: Give the client an iOS TestFlight build to review, owned by Hamza, before the client demo on the 27th.",
+   "P1-D13: Send order-status updates as push notifications through Firebase Cloud Messaging, owned by Hamza."
+  ],
+  "items": [
+   {
+    "line": 10,
+    "text": "So he's comfortable with the choice.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 75,
+    "text": "Okay. So is the proposal SwiftSMS?",
+    "person": null,
+    "answer": "P1-D9",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 85,
+    "text": "We do, if we collect phone numbers. Google will reject the listing without one.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 112,
+    "text": "We could maybe import them from their Excel sheets. Ayesha said they keep their menus in Excel for printing.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "tentative"
+   },
+   {
+    "line": 121,
+    "text": "I think it should be distance-based. Like fifty rupees per kilometre. That's fairer for people who live close by.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 140,
+    "text": "No, the commission is in the client's contract with the restaurants. It's settled offline every month. Not our problem.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 212,
+    "text": "There's already a food blog called Karachi Bites on Instagram. We'd get mixed up in search results. \"Karachi Bites Delivery\"? \"KB Eats\"?",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 249,
+    "text": "Okay, anything else? Bilal, anything blocking you besides JazzCash?",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "5 of 6"
+}

@@ -14,7 +14,7 @@
     {
       "id": "P1-D20",
       "text": "Keep SwiftSMS as the main OTP vendor and add TextLink as an automatic fallback whenever a code isn't delivered within 30 seconds, built by Bilal by Tuesday 3 March.",
-      "evidence_lines": ["L133", "L134", "L143", "L144", "L145", "L146", "L148", "L249"],
+      "evidence_lines": ["L123", "L124", "L133", "L134", "L135", "L136", "L138", "L228"],
       "owner": "Bilal",
       "deadline": "2026-03-03",
       "deadline_text": "by Tuesday the third",
@@ -24,7 +24,7 @@
     {
       "id": "P1-D21",
       "text": "If JazzCash isn't live by Wednesday 4 March, launch the pilot on the 9th with cash on delivery only and switch JazzCash on later, with Ayesha making the call on the 4th.",
-      "evidence_lines": ["L095", "L096", "L097", "L098", "L099", "L247"],
+      "evidence_lines": ["L093", "L094", "L095", "L096", "L097", "L226"],
       "owner": "Ayesha",
       "deadline": "2026-03-04",
       "deadline_text": "by Wednesday the fourth",
@@ -34,7 +34,7 @@
     {
       "id": "P1-D22",
       "text": "Hire a freelance QA tester for two weeks, paid PKR 80,000 from contingency, to cover Sana's leave and launch week, with Sana hiring by Friday.",
-      "evidence_lines": ["L162", "L165", "L168", "L169", "L170", "L171", "L172", "L251"],
+      "evidence_lines": ["L149", "L152", "L157", "L158", "L159", "L160", "L161", "L230"],
       "owner": "Sana",
       "deadline": "2026-02-27",
       "deadline_text": "by Friday",
@@ -44,7 +44,7 @@
     {
       "id": "P1-D23",
       "text": "Put daily database backups and uptime monitoring in place before launch, owned by Bilal, by Wednesday 4 March.",
-      "evidence_lines": ["L193", "L194", "L195", "L196", "L197", "L249"],
+      "evidence_lines": ["L184", "L185", "L186", "L187", "L188", "L228"],
       "owner": "Bilal",
       "deadline": "2026-03-04",
       "deadline_text": "before launch, Wednesday the fourth",
@@ -54,7 +54,7 @@
     {
       "id": "P1-D24",
       "text": "Hold a phase two planning session with the client after Eid, with no date set yet.",
-      "evidence_lines": ["L214", "L216", "L217", "L218", "L253"],
+      "evidence_lines": ["L202", "L204", "L205", "L206", "L232"],
       "owner": "none",
       "deadline": null,
       "deadline_text": null,
@@ -66,7 +66,7 @@
     {
       "decision_id": "P1-D18",
       "new_status": "Completed",
-      "evidence_lines": ["L016", "L018", "L243"],
+      "evidence_lines": ["L009", "L011", "L222"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The change request was sent on Wednesday and the client approved the full PKR 300,000 on Thursday."
@@ -74,7 +74,7 @@
     {
       "decision_id": "P1-D8",
       "new_status": "Completed",
-      "evidence_lines": ["L028", "L031", "L243"],
+      "evidence_lines": ["L021", "L024", "L222"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The restaurant dashboard was finished on Friday the 20th, a week early."
@@ -82,7 +82,7 @@
     {
       "decision_id": "P1-D19",
       "new_status": "Active",
-      "evidence_lines": ["L032", "L034", "L179", "L251"],
+      "evidence_lines": ["L025", "L027", "L168", "L230"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "With the dashboard done, training starts on Thursday and is still due to finish by the 6th."
@@ -90,7 +90,7 @@
     {
       "decision_id": "P1-D14",
       "new_status": "Completed",
-      "evidence_lines": ["L039", "L043", "L243"],
+      "evidence_lines": ["L034", "L038", "L222"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "Mapbox has been live on staging since the 21st and the Google Maps key has been switched off."
@@ -98,7 +98,7 @@
     {
       "decision_id": "P1-D15",
       "new_status": "Active",
-      "evidence_lines": ["L045", "L258", "L259"],
+      "evidence_lines": ["L040", "L237", "L238"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "Iftar pre-ordering is working on staging and on track for 2 March."
@@ -106,7 +106,7 @@
     {
       "decision_id": "P1-D7",
       "new_status": "Completed",
-      "evidence_lines": ["L049", "L050", "L051", "L243"],
+      "evidence_lines": ["L044", "L045", "L046", "L222"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The Urdu strings arrived on Sunday the 22nd and are now in the app."
@@ -114,7 +114,7 @@
     {
       "decision_id": "P1-D11",
       "new_status": "Active",
-      "evidence_lines": ["L052", "L054", "L058", "L244", "L245"],
+      "evidence_lines": ["L047", "L049", "L057", "L223", "L224"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The beta started this morning, with seventeen of the twenty testers installed."
@@ -122,7 +122,7 @@
     {
       "decision_id": "P1-D3",
       "new_status": "Delayed",
-      "evidence_lines": ["L064", "L066", "L067", "L068", "L245"],
+      "evidence_lines": ["L062", "L064", "L065", "L066", "L224"],
       "new_deadline": "2026-03-02",
       "superseded_by": null,
       "explanation": "The sandbox is fully working, but live approval is still with JazzCash compliance; the deadline stays 2 March."
@@ -130,7 +130,7 @@
     {
       "decision_id": "P1-D17",
       "new_status": "At Risk",
-      "evidence_lines": ["L074", "L077", "L079", "L080", "L245", "L246"],
+      "evidence_lines": ["L072", "L075", "L077", "L078", "L224", "L225"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "The 9 March launch depends on JazzCash, whose compliance team now needs another signed form from the client."
@@ -138,7 +138,7 @@
     {
       "decision_id": "P1-D9",
       "new_status": "At Risk",
-      "evidence_lines": ["L121", "L123", "L124", "L125", "L256", "L257"],
+      "evidence_lines": ["L111", "L113", "L114", "L115", "L235", "L236"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "SwiftSMS is still slow on Zong and Ufone and beta testers are failing to log in; it stays at risk until the backup vendor is live."
@@ -146,7 +146,7 @@
     {
       "decision_id": "P1-D6",
       "new_status": "Active",
-      "evidence_lines": ["L209"],
+      "evidence_lines": ["L197"],
       "new_deadline": null,
       "superseded_by": null,
       "explanation": "Friday's client call took place, and Qureshi sahab raised the remaining seven restaurants."
@@ -159,7 +159,7 @@
       "assignee": "Bilal",
       "due": "2026-03-03",
       "decision_id": "P1-D20",
-      "evidence_lines": ["L147", "L148", "L249"]
+      "evidence_lines": ["L137", "L138", "L228"]
     },
     {
       "id": "P1-T14",
@@ -167,7 +167,7 @@
       "assignee": "Sana",
       "due": "2026-02-27",
       "decision_id": "P1-D22",
-      "evidence_lines": ["L173", "L174", "L175", "L251"]
+      "evidence_lines": ["L162", "L163", "L164", "L230"]
     },
     {
       "id": "P1-T15",
@@ -175,7 +175,7 @@
       "assignee": "Bilal",
       "due": "2026-03-04",
       "decision_id": "P1-D23",
-      "evidence_lines": ["L196", "L198", "L249", "L250"]
+      "evidence_lines": ["L187", "L189", "L228", "L229"]
     },
     {
       "id": "P1-T16",
@@ -183,104 +183,104 @@
       "assignee": "Hamza",
       "due": "2026-03-04",
       "decision_id": "P1-D21",
-      "evidence_lines": ["L105", "L106", "L247", "L248"]
+      "evidence_lines": ["L103", "L104", "L226", "L227"]
     }
   ],
   "task_updates": [
     {
       "task_id": "P1-T11",
       "new_status": "Completed",
-      "evidence_lines": ["L018"]
+      "evidence_lines": ["L011"]
     },
     {
       "task_id": "P1-T7",
       "new_status": "Completed",
-      "evidence_lines": ["L028"]
+      "evidence_lines": ["L021"]
     },
     {
       "task_id": "P1-T10",
       "new_status": "Completed",
-      "evidence_lines": ["L039"]
+      "evidence_lines": ["L034"]
     },
     {
       "task_id": "P1-T8",
       "new_status": "Completed",
-      "evidence_lines": ["L052"]
+      "evidence_lines": ["L047"]
     },
     {
       "task_id": "P1-T12",
       "new_status": "In Progress",
-      "evidence_lines": ["L059", "L177"]
+      "evidence_lines": ["L058", "L166"]
     }
   ],
   "non_decisions": [
     {
-      "lines": ["L020", "L022"],
+      "lines": ["L013", "L015"],
       "type": "opinion",
       "note": "Sana complains that the client keeps changing the iftar cut-off time; nothing is decided."
     },
     {
-      "lines": ["L024", "L025", "L026"],
+      "lines": ["L017", "L018", "L019"],
       "type": "question",
       "note": "Bilal asks when the change-request money arrives; Ayesha explains the existing payment terms."
     },
     {
-      "lines": ["L060"],
+      "lines": ["L059"],
       "type": "status_report",
       "note": "Ayesha reports that the privacy policy is done and linked; not a tracked decision or task."
     },
     {
-      "lines": ["L081", "L082", "L083"],
+      "lines": ["L079", "L080", "L081"],
       "type": "proposal",
       "note": "Ayesha suggests moving the launch to the 16th, but Hamza and Sana push back and it isn't adopted."
     },
     {
-      "lines": ["L086", "L087", "L088"],
+      "lines": ["L084", "L085", "L086"],
       "type": "opinion",
       "note": "Views that Karachi customers mostly pay cash; these support the later decision but are not themselves a commitment."
     },
     {
-      "lines": ["L100", "L101", "L102"],
+      "lines": ["L098", "L099", "L100"],
       "type": "postponed",
       "note": "How iftar pre-orders are paid without JazzCash is deferred until the 4 March check."
     },
     {
-      "lines": ["L107", "L108", "L109"],
+      "lines": ["L105", "L106", "L107"],
       "type": "hypothetical",
       "note": "Moving the launch only if the beta finds a showstopper; no plan is made."
     },
     {
-      "lines": ["L126", "L127", "L128", "L129"],
+      "lines": ["L116", "L117", "L118", "L119"],
       "type": "rejected",
       "note": "Replacing OTP with email login is proposed and rejected."
     },
     {
-      "lines": ["L130", "L131", "L132"],
+      "lines": ["L120", "L121", "L122"],
       "type": "tentative",
       "note": "A voice-call OTP option is floated and left for after the pilot."
     },
     {
-      "lines": ["L140", "L141", "L142"],
+      "lines": ["L130", "L131", "L132"],
       "type": "question",
       "note": "Sana asks how duplicate codes from two vendors behave; Bilal clarifies, and no new commitment is made."
     },
     {
-      "lines": ["L158", "L159", "L160", "L161"],
+      "lines": ["L145", "L146", "L147", "L148"],
       "type": "rejected",
       "note": "Having Hamza's cousin test for free is rejected (no contract or NDA)."
     },
     {
-      "lines": ["L202", "L203", "L204"],
+      "lines": ["L193", "L194", "L195"],
       "type": "postponed",
       "note": "Whether the client's IT contact gets uptime alerts is left until after launch."
     },
     {
-      "lines": ["L223", "L224", "L225"],
+      "lines": ["L209", "L210", "L211"],
       "type": "tentative",
       "note": "An iftar launch event at Saltanat Grill is 'just a thought', pending the beta."
     },
     {
-      "lines": ["L227", "L228", "L229", "L230"],
+      "lines": ["L212", "L213", "L214", "L215"],
       "type": "postponed",
       "note": "What happens to beta testers' accounts after launch is deferred until after the beta."
     }

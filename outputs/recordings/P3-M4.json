@@ -1,0 +1,276 @@
+{
+ "meeting": "abede8c0-cf34-4e54-b3f0-6e60d16a1f4b",
+ "answer_file": "recordings\\P3\\P3-M4.answer.json",
+ "summary": {
+  "decisions": 6,
+  "tasks": 12,
+  "dependencies": 0,
+  "review_items": 13,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 203,
+   "lines_yes": 49,
+   "unreadable": 0,
+   "spans": 10,
+   "review_spans": 6
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 14,
+   "kept": 11,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 184,
+   "candidates": 73,
+   "applied": 9,
+   "review_items": 12,
+   "task_links": 12,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L202",
+ "decisions": {
+  "saved": 6,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.5,
+  "answer_items": 5,
+  "found": 3,
+  "recall": 0.6,
+  "person_right": "2 of 3",
+  "missed": [
+   "P3-D21: Train the guards at the Block C gate on 18 May, two days before go-live, in Urdu and with a laminated instruction card.",
+   "P3-D22: The designer finishes only the resident app screens, and the admin portal is built from a ready-made component library."
+  ],
+  "items": [
+   {
+    "line": 25,
+    "text": "Iqbal Hussain: At launch we only onboard the verified units, and the thirty-eight are invited once the office verifies them.",
+    "person": "Saad Ahmed",
+    "answer": "P3-D20",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 65,
+    "text": "we'll test the assisted mode on the 19th",
+    "person": "Bilal Khan",
+    "result": "wrong"
+   },
+   {
+    "line": 97,
+    "text": "The committee's dashboard is deferred to September, and it isn't part of the pilot.",
+    "person": "Iqbal Hussain",
+    "answer": "P3-D19",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 109,
+    "text": "Multi-day passes for the animal vendors and butchers in the Eid week, scanned offline at the gate.",
+    "person": "Ali Raza",
+    "answer": "P3-D18",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 136,
+    "text": "The guards have to learn the guard screens.",
+    "person": "Iqbal Hussain",
+    "result": "wrong"
+   },
+   {
+    "line": 161,
+    "text": "the admin portal will be built from a ready-made component library",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 12,
+  "right": 2,
+  "repeats": 0,
+  "precision": 0.167,
+  "answer_items": 3,
+  "found": 2,
+  "recall": 0.667,
+  "person_right": "0 of 2",
+  "missed": [
+   "P3-T13: Build the multi-day vendor pass type"
+  ],
+  "items": [
+   {
+    "line": 35,
+    "text": "Prepare invitation messages for the verified units",
+    "person": "Unassigned",
+    "answer": "P3-T15",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 68,
+    "text": "Send a version of the form to be tested on the 18th",
+    "person": "Saad Ahmed",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 87,
+    "text": "The project manager will create a dashboard for the marketing team",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 134,
+    "text": "Finish the guard interface by Thursday",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 140,
+    "text": "The new guard has to know what to do when they take over at midnight",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 153,
+    "text": "He will design the instruction card for the guards",
+    "person": "Iqbal Hussain",
+    "answer": "P3-T14",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 162,
+    "text": "Build the admin portal",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   },
+   {
+    "line": 170,
+    "text": "Work out who will do which task",
+    "person": "Saad Ahmed",
+    "result": "wrong"
+   },
+   {
+    "line": 202,
+    "text": "Prepare the invitations by the 19th",
+    "person": "Bilal Khan",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 203,
+    "text": "The challan and upload will be done on the 8th. The assisted mode moves to the 19th. And the portal uses a ready-made component library",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 204,
+    "text": "The multi-day passes are built by the 12th and ready at the gate by the 15th. And the instruction card is also by the 15th",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 205,
+    "text": "I will train the guards on the 18th. And I will tell the committee that the dashboard comes in September",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 10,
+  "right": 1,
+  "repeats": 1,
+  "precision": 0.1,
+  "answer_items": 5,
+  "found": 1,
+  "recall": 0.2,
+  "person_right": "0 of 1",
+  "missed": [
+   "P3-D18: Add multi-day gate passes, valid for at most ten days, for qurbani animal vendors and butchers during the Eid week, scanned offline at the gate.",
+   "P3-D19: The Block C committee's request for its own dashboard is deferred to the September phase and left out of the pilot.",
+   "P3-D20: At launch, only Block C units with verified records are onboarded, and the remaining 38 units are invited once the office verifies them.",
+   "P3-D22: The designer finishes only the resident app screens, and the admin portal is built from a ready-made component library."
+  ],
+  "items": [
+   {
+    "line": 7,
+    "text": "I worked on it over the weekend. Out of a hundred and forty, a hundred and two are resolved. We know the owner, and we know the tenant if there is one.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 15,
+    "text": "It's done. All three sheets are merged, one record per unit, with the owners and tenants linked. Only those thirty-eight are marked as unverified.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 76,
+    "text": "That's a lot for three weeks. My part is okay. But I agree, there's no buffer left.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 83,
+    "text": "Then let's make the 20th work.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 102,
+    "text": "Alright. So, Eid. Mr. Tariq has asked about this in every email. What happens at the gates in the last week before Eid?",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 146,
+    "text": "It is, but that's Bilal's job, and the training is mine. I'll be at the gate. What are you going to cover in the training? Scanning a pass, what to do with a red cross, how to enter a short number, and who to call if the tablet doesn't work.",
+    "person": null,
+    "answer": "P3-D21",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 156,
+    "text": "Then I can get it printed on the weekend. Thank you.",
+    "person": null,
+    "answer": "P3-D21",
+    "result": "repeat"
+   },
+   {
+    "line": 199,
+    "text": "We have clean data from January onwards. Before that, it's full of gaps.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 203,
+    "text": "The challan and the upload by the 8th. The assisted mode moves to the 19th. And the portal uses a ready-made component library.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 208,
+    "text": "Thank you. I'll leave everything in order. If the bank statement format changes while you're away, I'll ask Ali to check it.",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "4 of 5"
+}

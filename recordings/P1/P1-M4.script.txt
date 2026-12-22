@@ -1,277 +1,251 @@
-L001 | Ayesha | Okay, let's start. Assalam o alaikum, everyone. How's the first week of fasting treating you?
-L002 | Sana | I'm fine until about one p.m. Then I start dreaming about pakoras.
-L003 | Bilal | I'm fine until about ten a.m. I miss chai more than food.
-L004 | Ayesha | No chai in the meeting room for a month. This is our reality now.
-L005 | Sana | Where's Hamza?
-L006 | Bilal | He messaged at nine. He said, and I quote, "overslept after sehri, coming."
-L007 | Ayesha | Classic Ramadan. Okay, let's give him two minutes.
-L008 | Sana | My family had a whole debate last night about whether you can eat parathas and nihari at sehri and still function.
-L009 | Bilal | You can't. I tried. I was asleep at my desk by eleven.
-L010 | Ayesha | My father has eaten the same thing every sehri for forty years. Khajla and pheni.
-L011 | Sana | Respect. That's commitment.
-L012 | Hamza | Sorry, sorry. I woke up for sehri, ate, went back to sleep, and when my alarm went off at eight-forty I thought it was a dream.
-L013 | Bilal | We know. Everyone knows.
-L014 | Hamza | Did I miss anything?
-L015 | Ayesha | Just sehri menus. Okay, let's get going, we only have until three. Quick updates first, then the big stuff: JazzCash, the launch, OTP and Sana's leave.
-L016 | Ayesha | I'll start with good news. Qureshi sahab approved the change request on Thursday. The full three hundred thousand, no bargaining.
-L017 | Hamza | No bargaining? Who are you, and what did you do to him?
-L018 | Ayesha | I sent him the draft you all checked on Wednesday, and he called on Thursday morning and said yes. I think he really wants iftar ordering.
-L019 | Bilal | Told you he'd pay.
-L020 | Sana | He approved the money and then changed the iftar cut-off time three times on Friday's call. Two hours before iftar, then ninety minutes, then forty-five.
-L021 | Hamza | Forty-five minutes? The kitchen needs more than that for a karahi.
-L022 | Sana | That's what I said. Honestly, he changes his mind faster than I can update the designs.
-L023 | Ayesha | Welcome to client work.
-L024 | Bilal | When does the money actually arrive, though? Before launch?
-L025 | Ayesha | Half when the change request is signed, half after the pilot goes live. Same as the main contract.
-L026 | Bilal | Okay. Just checking we're not building it on faith.
-L027 | Ayesha | Bilal, the dashboard.
-L028 | Bilal | Done. Finished on Friday, the twentieth, a week early. Menu editing, image upload with compression, and the orders tab.
-L029 | Sana | A week early. Bilal, are you feeling okay?
-L030 | Bilal | JazzCash being stuck gave me time. I told you, silver lining.
-L031 | Ayesha | That's great. So the dashboard is complete.
-L032 | Sana | And that means I can start the training earlier. I don't have to wait for the week of the second.
-L033 | Ayesha | When would you start?
-L034 | Sana | Thursday afternoon, at Saltanat and Café Zamzama. The rest next week. Still all done by the sixth.
-L035 | Hamza | Before iftar prep, two to four?
-L036 | Sana | Two to four. With samosas. Well, no. It's Ramadan. Without samosas.
-L037 | Bilal | The managers will be heartbroken.
-L038 | Ayesha | Hamza, Mapbox and iftar.
-L039 | Hamza | Mapbox is done. It's been live on staging since Saturday, the twenty-first. Address search, pin drop, the landmark field, all working.
-L040 | Sana | I tested it in DHA Phase 8 yesterday. It found my aunt's street. Not the house, but the street.
-L041 | Hamza | The street is a win. The pin does the rest.
-L042 | Ayesha | Good. And the Google Maps key?
-L043 | Hamza | Killed with fire, as instructed.
-L044 | Ayesha | And iftar ordering?
-L045 | Hamza | On track for the second. The time picker works, the slots work, and Bilal's queue releases orders to the kitchen, mostly on time.
-L046 | Bilal | "Mostly on time" means two orders went out an hour early on Saturday. I fixed it. I think.
-L047 | Sana | I'll test it every day this week at iftar. That's the real test.
-L048 | Ayesha | Okay. Sana, Urdu and the beta.
-L049 | Sana | The Urdu strings came back yesterday, Sunday. All of them. The translator finished early, she said the wedding got boring.
-L050 | Hamza | And I plugged them in last night. The app's fully bilingual on staging.
-L051 | Ayesha | So Urdu is done.
-L052 | Sana | Done. And the beta started this morning. I recruited all twenty, and the test plan went out on Friday.
-L053 | Bilal | How many have actually installed it?
-L054 | Sana | Seventeen so far. Three are still "I'll do it tonight" people.
-L055 | Hamza | Is your mother one of the seventeen, Bilal?
-L056 | Bilal | She was the first. She's already sent Sana a voice note complaining that the Urdu font is too small.
-L057 | Sana | She's right, actually. I'm bumping it up a size.
-L058 | Ayesha | So the beta's running, seventeen of twenty.
-L059 | Sana | And the training guide: the English half is done, and I'm doing the Urdu half this week now that the strings are in.
-L060 | Ayesha | Good. One more small thing from me. The privacy policy is done. The client's lawyer sent it on Saturday, and Hamza put the link in the Play Store listing.
-L061 | Hamza | It's eleven pages. I read one and a half.
-L062 | Bilal | That's one and a half more than anyone else will read.
-L063 | Ayesha | Okay. Now JazzCash. Bilal, honestly, where are we?
-L064 | Bilal | So, the sandbox is fully working now. Payments go through, refunds work, the card page works. On the technical side, I'm ready.
-L065 | Sana | But?
-L066 | Bilal | But the live approval still isn't there. The file is with their compliance team. They still say "by the second," but they've said a lot of things.
-L067 | Ayesha | So we're still at the second of March.
-L068 | Bilal | Still the second. It hasn't moved, but it hasn't come any closer either.
-L069 | Hamza | If they slip even two days, the launch is in trouble.
-L070 | Ayesha | I know. That's the main thing I want to talk about today.
-L071 | Bilal | Hold on, my phone. It's JazzCash, the relationship manager. Speak of the devil.
-L072 | Bilal | Hello, Bilal speaking. Yes, Farhan sahab, wa alaikum assalam... Yes... I see. And compliance hasn't... okay. So no date yet. Okay, please call me the moment you hear. Thank you.
-L073 | Sana | That sounded bad.
-L074 | Bilal | It's not great. Compliance asked for one more thing, a signed form from the client about the refund policy. I've already forwarded it to him. Farhan says if it's signed today the second is still possible, and otherwise he can't promise anything.
-L075 | Ayesha | So it's in Qureshi sahab's hands again.
-L076 | Hamza | Everything is always in his hands.
-L077 | Ayesha | Which means the launch on the ninth is at risk. I don't want to pretend it isn't.
-L078 | Sana | Yeah. The ninth depends on JazzCash, and JazzCash depends on a form.
-L079 | Bilal | I'd call it at risk too. Not dead. At risk.
-L080 | Ayesha | Okay. So the launch is officially at risk. Let's talk options.
-L081 | Ayesha | My first instinct is to move the launch a week. Make it the sixteenth, so JazzCash has some slack.
-L082 | Hamza | No, I really disagree. The sixteenth is four days before Eid. Nobody orders iftar from a new app four days before Eid. We'd lose the whole point.
-L083 | Sana | And the posters. He printed the ninth on the posters. He sent us a photo on Friday.
-L084 | Bilal | Of course he did.
-L085 | Ayesha | Okay, fair. But I don't want to launch a payment app with no payments.
-L086 | Hamza | It's not a payment app, it's a food app. Most people here pay cash on delivery anyway. Honestly, online payment is a bonus in Karachi, not the main thing.
-L087 | Bilal | He's got a point. Their phone orders are ninety percent cash right now.
-L088 | Sana | And Karachi people don't trust a new app with their card on day one anyway.
-L089 | Ayesha | Okay. So what are you proposing, Hamza? Launch with cash only?
-L090 | Hamza | Only if we have to. Keep JazzCash in the build, but behind a switch. If it's approved, we switch it on. If not, we launch with cash and switch it on later.
-L091 | Bilal | Technically easy. A feature flag on the server. No new app release needed.
-L092 | Sana | Then customers never see a broken payment button.
-L093 | Ayesha | Okay. I can live with that, but we need a cut-off. We can't wait until the morning of the ninth.
-L094 | Bilal | Give JazzCash two extra days after their date. Wednesday the fourth.
-L095 | Ayesha | So: if JazzCash isn't live by Wednesday the fourth, we launch the pilot on the ninth with cash on delivery only, and switch JazzCash on later.
-L096 | Hamza | Yes. Agreed.
-L097 | Sana | Agreed.
-L098 | Bilal | Agreed. Sensible.
-L099 | Ayesha | And I own that call. On the fourth, I check with Bilal and tell the client which way we're going.
-L100 | Sana | Then what happens to iftar pre-orders? Do we let people pre-order and pay cash?
-L101 | Bilal | That's the same question we left open last week.
-L102 | Ayesha | Let's sort that out once we know about JazzCash on the fourth. No point deciding it twice.
-L103 | Hamza | So who builds the switch? The flag, and hiding the option in the app?
-L104 | Bilal | The server side is ten minutes, it's just a setting. The real work is making the app hide the option cleanly.
-L105 | Hamza | Okay, then I'll do it. The JazzCash option gets hidden at checkout when the flag is off. I'll have it ready by the fourth as well.
-L106 | Ayesha | Good. The flag by the fourth, Hamza.
-L107 | Hamza | And if the beta finds something really broken this week, we'd have to move the launch anyway, posters or no posters.
-L108 | Sana | If it's a showstopper, yes. But let's not plan for disaster.
-L109 | Ayesha | We'll know by the end of the week.
-L110 | Bilal | Okay, can we pause for one minute? My brain needs a break before OTP.
-L111 | Sana | No chai to break with, though.
-L112 | Bilal | Exactly. I'll just stare at the wall.
-L113 | Hamza | What's everyone doing for iftar this week? My mother's hosting twenty people on Saturday.
-L114 | Sana | Twenty! Who's frying the pakoras?
-L115 | Hamza | Me. I've been the designated pakora person since I was twelve.
-L116 | Ayesha | That's a real skill. More useful than Flutter, honestly.
-L117 | Bilal | We should launch a pakora app.
-L118 | Sana | Phase three.
-L119 | Hamza | Phase three, pakoras on demand. Qureshi sahab would love it.
-L120 | Ayesha | Don't. He'll hear you. Okay, OTP.
-L121 | Bilal | So, OTP. SwiftSMS is still slow on Zong and Ufone. Their support finally replied on Thursday. They said it's "a carrier routing issue" and they're "looking into it."
-L122 | Sana | "Looking into it." Classic.
-L123 | Bilal | In the beta this morning, two testers on Zong already couldn't log in on the first try. One of them was my mother.
-L124 | Hamza | Then it's still at risk. Nothing's changed.
-L125 | Ayesha | Agreed, it's still at risk. Last week we said we'd give them until today. So, what do we do?
-L126 | Bilal | Honestly, what if we just drop OTP and use email login? Email's free.
-L127 | Sana | Half of Qureshi sahab's customers don't use email. My khala's email password is written on her fridge.
-L128 | Hamza | And the restaurants call customers on their phone numbers. We need the number verified.
-L129 | Bilal | Okay, okay. It was a bad idea. Forget email.
-L130 | Hamza | We could perhaps add a voice-call OTP. Like "tap here to get a call instead." Some apps do that.
-L131 | Bilal | Maybe one day. Voice calls cost more, and I don't have a vendor for it.
-L132 | Ayesha | Let's keep that for after the pilot.
-L133 | Bilal | My real proposal is a second SMS vendor as a backup. We keep SwiftSMS as the main one, because it's cheap and fine on Jazz and Telenor.
-L134 | Bilal | But if the code isn't delivered within thirty seconds, the system automatically resends it through the second vendor.
-L135 | Sana | Which second vendor? TextLink wanted a six-month contract.
-L136 | Bilal | I called them again on Friday. For low volume, as a backup, they'll do pay-as-you-go now. One rupee fifty a message, no contract.
-L137 | Hamza | So we only pay TextLink when SwiftSMS fails. That's smart.
-L138 | Sana | How do we know it wasn't delivered? Does SwiftSMS tell us?
-L139 | Bilal | They send a delivery report. If there's no "delivered" report after thirty seconds, we fall back.
-L140 | Sana | And if the customer gets two codes, one late from SwiftSMS and one from TextLink? Which one works?
-L141 | Bilal | It's the same code. We'd send the same code through both, valid for two minutes.
-L142 | Sana | Okay. That's fine, then.
-L143 | Ayesha | So the proposal is that SwiftSMS stays as the main vendor, and TextLink is an automatic fallback if the code isn't delivered in thirty seconds.
-L144 | Hamza | Yes, let's do that.
-L145 | Sana | Agreed.
-L146 | Ayesha | Bilal, it's yours. When can it be done? It has to be before launch.
-L147 | Bilal | I'll build it this week. Give me till Tuesday the third, so there's time to test it before launch.
-L148 | Ayesha | Tuesday the third for the backup vendor.
-L149 | Sana | I'll test it with my Zong number. It's finally useful.
-L150 | Hamza | Sana's Zong number is now critical infrastructure.
-L151 | Sana | I should charge for it.
-L152 | Ayesha | Okay. Next is people. Sana, you're off from the second to the fourth, right?
-L153 | Sana | Yes, my cousin's wedding. The second is the mehndi, the third the baraat, the fourth the walima. I can't miss any of it, my mother would disown me.
-L154 | Bilal | Three days of wedding during Ramadan. Respect.
-L155 | Sana | Iftar at the venue, then the wedding. It's going to be chaos.
-L156 | Ayesha | So the problem is that's the week of the beta, the training, the JazzCash call and the backup vendor testing. And you're our only QA.
-L157 | Sana | I know. I've been worrying about it all weekend.
-L158 | Hamza | Couldn't my cousin cover? He's doing a computer science degree. He'd test for free.
-L159 | Ayesha | No. An unpaid family member testing a client's app, with no contract and no NDA? That's asking for trouble.
-L160 | Bilal | And he'd be texting you bugs on WhatsApp at two a.m.
-L161 | Hamza | Fair. He would.
-L162 | Sana | What I'd actually suggest is a freelance QA tester for two weeks. They cover my leave and then help in launch week, when the bugs pour in.
-L163 | Bilal | What does that cost?
-L164 | Sana | I asked around. A decent freelancer is about forty thousand a week, so eighty thousand for two weeks.
-L165 | Ayesha | We have a contingency line in the budget. Eighty thousand fits. That's what contingency is for.
-L166 | Hamza | Can a stranger learn the app fast enough? It's only two weeks.
-L167 | Sana | If I hire them this week, they shadow me for two days before I leave. And the test plan is already written.
-L168 | Hamza | Okay, that works.
-L169 | Ayesha | Okay. So we hire a freelance QA tester for two weeks, eighty thousand from contingency. Sana, you do the hiring, since you'll be training them.
-L170 | Sana | Yes, I'll own it. I need them in by Friday so they can shadow me before the second.
-L171 | Bilal | Makes sense.
-L172 | Ayesha | Hired by Friday, then.
-L173 | Sana | I'll post the job on the freelancer groups today and do interviews on Wednesday and Thursday.
-L174 | Ayesha | So the posting, the interviews and an offer, all by Friday.
-L175 | Sana | Exactly.
-L176 | Hamza | And the training guide? If you're away from the second, when does the Urdu half get done?
-L177 | Sana | Before I go, this week. The fourth was the deadline anyway, so I'm fine.
-L178 | Bilal | And the training sessions? You said the rest would be next week, but next week you're at the wedding.
-L179 | Sana | Two on Thursday, one on Friday, and the last two on the fifth and sixth, after I'm back. Still done by the sixth.
-L180 | Ayesha | Okay, good.
-L181 | Ayesha | Next, launch readiness. Bilal, what worries you most on the backend?
-L182 | Bilal | Honestly? Backups. Right now, if the database dies, we restore from... nothing. Staging has no backups because it's staging. Production can't be like that.
-L183 | Hamza | Isn't AWS supposed to handle that?
-L184 | Bilal | AWS gives you the tools, but you still have to switch them on. RDS can take daily automated snapshots, and I want to keep them for a week.
-L185 | Sana | And how will we know if the app goes down during iftar? We'll be eating.
-L186 | Bilal | That's the second part: uptime monitoring. If the API stops responding, it sends an alert to all our phones.
-L187 | Hamza | During iftar? We'll be eating pakoras and our phones will scream.
-L188 | Bilal | Better our phones scream than Qureshi sahab.
-L189 | Ayesha | Fair. How much does it cost?
-L190 | Bilal | The snapshots are a few hundred rupees a month at our size. The monitoring tool has a free tier that's enough for us.
-L191 | Ayesha | So it doesn't break the sixty-thousand cap.
-L192 | Bilal | Not even close.
-L193 | Sana | Then I don't see why not. Yes, let's do it.
-L194 | Hamza | Agreed. Daily backups and monitoring.
-L195 | Ayesha | Okay. Daily database backups and uptime monitoring, in place before launch. Bilal, you own it. When?
-L196 | Bilal | Before launch, with a few days to spare. Wednesday the fourth.
-L197 | Ayesha | The fourth. Same day as the JazzCash call.
-L198 | Bilal | I'll set up the snapshots and the alerts myself, and do one test restore so we know it actually works.
-L199 | Hamza | A test restore. Look at you, being responsible.
-L200 | Bilal | I've been burned before. Never again.
-L201 | Ayesha | Who gets the alerts? Just us?
-L202 | Bilal | Us, and maybe Qureshi sahab's IT guy?
-L203 | Sana | Does he even have an IT guy?
-L204 | Ayesha | He has a nephew who fixes the printers. Let's not decide that now. We'll come back to it after launch.
-L205 | Bilal | The famous nephew.
-L206 | Hamza | Every company in Karachi has a nephew.
-L207 | Ayesha | Okay, it's one-fifteen. We've got some time left, but not much energy.
-L208 | Sana | My energy left at noon.
-L209 | Ayesha | Ha. Two more things. First, something Qureshi sahab said on Friday. He wants to talk about the other seven restaurants.
-L210 | Bilal | Already? We haven't launched the first five.
-L211 | Ayesha | He's excited. He wants them in after Eid, and he brought up the loyalty points again.
-L212 | Hamza | And the wallet. And the referral codes. The whole of page nine.
-L213 | Sana | So, phase two.
-L214 | Ayesha | Right. And I don't want to have that conversation on a Friday demo call in the middle of launch week. It needs a proper sit-down.
-L215 | Bilal | After Eid. Not before. We'll be dead before Eid.
-L216 | Sana | Yeah, a proper phase two planning session with him, after Eid.
-L217 | Hamza | Agreed. After Eid, when everyone's slept again.
-L218 | Ayesha | Okay. So we'll hold a phase two planning session with the client after Eid. Eid's around the twentieth, so sometime after that. No date yet.
-L219 | Bilal | Someone should send him an invite once Eid's confirmed.
-L220 | Ayesha | Yeah. Someone should.
-L221 | Hamza | Once we know whether the moon agrees.
-L222 | Sana | The moon decides everything in this project.
-L223 | Ayesha | Second thing. Should we do something for the launch itself? Maybe a small event at Saltanat Grill on the ninth, at iftar, with the restaurant managers.
-L224 | Bilal | An iftar launch party. Hmm. Who pays?
-L225 | Ayesha | Maybe the client. Maybe nobody. It's just a thought. Let's see how the beta goes first.
-L226 | Hamza | If there are pakoras, I'm in.
-L227 | Sana | Can I ask: what happens to the beta testers' accounts after launch? Do they keep them, or do we wipe staging?
-L228 | Bilal | Staging and production are separate. Their accounts don't move over automatically.
-L229 | Sana | So they'd have to sign up again?
-L230 | Ayesha | Let's decide that after the beta. It depends on how many of them actually stick around.
-L231 | Hamza | My bet is three of them stick around, and one of them is Bilal's mother.
-L232 | Bilal | She'll be the app's biggest customer. She orders nihari every Sunday.
-L233 | Sana | Then she should get a loyalty card.
-L234 | Ayesha | Phase two!
-L235 | Hamza | Everything is phase two.
-L236 | Ayesha | Okay, before we recap. Bilal, anything else from JazzCash's side we should know?
-L237 | Bilal | Just that Farhan sahab says once approval comes, switching to live takes one day. So if it comes on the second, we're live on the third.
-L238 | Ayesha | Good. That's before our cut-off on the fourth.
-L239 | Sana | Assuming Qureshi sahab signs the refund form today.
-L240 | Ayesha | Assuming. Everything this month is "assuming."
-L241 | Ayesha | Okay, recap. Let me go fast, I can feel everyone's blood sugar dropping.
-L242 | Hamza | Mine dropped an hour ago.
-L243 | Ayesha | Done since last week: the change request is approved, the dashboard is finished, Mapbox is live and the Urdu strings are in.
-L244 | Sana | And the beta started today.
-L245 | Ayesha | And the beta started today, seventeen of twenty. JazzCash is still the second of March, and the launch on the ninth is at risk because of it.
-L246 | Bilal | At risk, not dead.
-L247 | Ayesha | At risk, not dead. If JazzCash isn't live by Wednesday the fourth, we launch with cash on delivery only. That's my call on the fourth, and Hamza has the switch ready by the fourth.
-L248 | Hamza | Yes.
-L249 | Ayesha | Bilal: the TextLink backup for OTP by Tuesday the third, and backups and monitoring by the fourth.
-L250 | Bilal | Yes. Plus a test restore.
-L251 | Ayesha | Sana: the freelance QA tester hired by Friday, the training guide finished before your leave, and all five restaurants trained by the sixth.
-L252 | Sana | Yes.
-L253 | Ayesha | And phase two planning with the client after Eid. No date yet.
-L254 | Hamza | And someone sends the invite.
-L255 | Ayesha | And someone sends the invite. Did I miss anything?
-L256 | Bilal | OTP is still at risk until the backup is live.
-L257 | Ayesha | Right. OTP is still at risk until the backup is in. Thanks.
-L258 | Sana | And iftar ordering is on track for the second.
-L259 | Ayesha | Yes, iftar ordering is on track. Okay, that's everything.
-L260 | Sana | Can I leave a few minutes early? I have to pick up the wedding clothes from the tailor on Tariq Road before he closes for iftar.
-L261 | Ayesha | Go. Good luck with the tailor.
-L262 | Bilal | Tariq Road in Ramadan, two hours before iftar. May God protect you.
-L263 | Sana | Pray for me. Bye, everyone.
-L264 | Hamza | Bye. Send pictures of the mehndi.
-L265 | Sana | Only if you send the pakora video.
-L266 | Hamza | Deal.
-L267 | Hamza | Honestly, this was a better meeting than I expected. I thought JazzCash would ruin everything.
-L268 | Bilal | It still might.
-L269 | Ayesha | Bilal, please. Positive thoughts.
-L270 | Bilal | Positively, it might still ruin everything.
-L271 | Hamza | That's not how positive thoughts work.
-L272 | Ayesha | Okay. Next Monday is our last meeting before launch. Let's make sure we have good news by then.
-L273 | Bilal | Next Monday is the second. JazzCash day.
-L274 | Hamza | And Sana's mehndi.
-L275 | Ayesha | We'll manage without her for one meeting. Okay, thank you both. Iftar Mubarak in advance.
-L276 | Bilal | Iftar Mubarak. Go home and sleep, Hamza.
-L277 | Hamza | That's the plan. Sehri's at five again tomorrow.
+L001 | Ayesha | Okay, let's start. Assalam o alaikum, everyone.
+L002 | Sana | Wa alaikum assalam.
+L003 | Sana | Where's Hamza?
+L004 | Bilal | He messaged at nine. He'll be a few minutes late.
+L005 | Ayesha | Okay, let's give him two minutes.
+L006 | Hamza | Sorry I'm late. I overslept after sehri.
+L007 | Hamza | Did I miss anything?
+L008 | Ayesha | No, we were waiting for you. Okay, let's get going, we only have until three. Quick updates first, then the big items: JazzCash, the launch, OTP and Sana's leave.
+L009 | Ayesha | I'll start with good news. Qureshi sahab approved the change request on Thursday. The full three hundred thousand, no bargaining.
+L010 | Hamza | No bargaining? That's a surprise.
+L011 | Ayesha | I sent him the draft you all checked on Wednesday, and he called on Thursday morning and said yes. I think he really wants iftar ordering.
+L012 | Bilal | That's good news.
+L013 | Sana | He approved the money and then changed the iftar cut-off time three times on Friday's call. Two hours before iftar, then ninety minutes, then forty-five.
+L014 | Hamza | Forty-five minutes? The kitchen needs more than that for a karahi.
+L015 | Sana | That's what I said. Honestly, he changes his mind faster than I can update the designs.
+L016 | Ayesha | That happens with clients.
+L017 | Bilal | When does the money actually arrive, though? Before launch?
+L018 | Ayesha | Half when the change request is signed, half after the pilot goes live. Same as the main contract.
+L019 | Bilal | Okay. I just wanted to be sure about that.
+L020 | Ayesha | Bilal, the dashboard.
+L021 | Bilal | Done. Finished on Friday, the twentieth, a week early. Menu editing, image upload with compression, and the orders tab.
+L022 | Sana | A week early? That's impressive.
+L023 | Bilal | JazzCash being blocked gave me the time.
+L024 | Ayesha | That's great. So the dashboard is complete.
+L025 | Sana | And that means I can start the training earlier. I don't have to wait for the week of the second.
+L026 | Ayesha | When would you start?
+L027 | Sana | Thursday afternoon, at Saltanat and Café Zamzama. The rest next week. Still all done by the sixth.
+L028 | Hamza | Before iftar prep, two to four?
+L029 | Sana | Yes, two to four. They're busy with iftar after that.
+L030 | Hamza | What will you cover in the sessions?
+L031 | Sana | Accepting an order, marking it as ready, changing a price, and marking an item as sold out. Those are the four things they'll do every day.
+L032 | Bilal | Sold out is the important one, because it changes the app immediately.
+L033 | Ayesha | Hamza, Mapbox and iftar.
+L034 | Hamza | Mapbox is done. It's been live on staging since Saturday, the twenty-first. Address search, pin drop, the landmark field, all working.
+L035 | Sana | I tested it in DHA Phase 8 yesterday. It found my aunt's street. Not the house, but the street.
+L036 | Hamza | That's good enough. The pin does the rest.
+L037 | Ayesha | Good. And the Google Maps key?
+L038 | Hamza | It's switched off, as we agreed.
+L039 | Ayesha | And iftar ordering?
+L040 | Hamza | On track for the second. The time picker works, the slots work, and Bilal's queue releases orders to the kitchen, mostly on time.
+L041 | Bilal | "Mostly on time" means two orders went out an hour early on Saturday. I fixed it. I think.
+L042 | Sana | I'll test it every day this week at iftar. That's the real test.
+L043 | Ayesha | Okay. Sana, Urdu and the beta.
+L044 | Sana | The Urdu strings came back yesterday, Sunday. All of them. The translator finished early.
+L045 | Hamza | And I plugged them in last night. The app's fully bilingual on staging.
+L046 | Ayesha | So Urdu is done.
+L047 | Sana | Done. And the beta started this morning. I recruited all twenty, and the test plan went out on Friday.
+L048 | Bilal | How many have actually installed it?
+L049 | Sana | Seventeen so far. Three are still "I'll do it tonight" people.
+L050 | Ayesha | What have they reported so far?
+L051 | Sana | Mostly small things. Two people couldn't find the landmark field, and one got the wrong total after removing an item from the cart.
+L052 | Hamza | A wrong total isn't small. How did it happen?
+L053 | Sana | It's in the tracker with screenshots. It only happens if you remove the item and then go back to the menu.
+L054 | Hamza | Is your mother one of the seventeen, Bilal?
+L055 | Bilal | Yes. She's already sent Sana feedback that the Urdu font is too small.
+L056 | Sana | She's right, actually. I'm bumping it up a size.
+L057 | Ayesha | So the beta's running, seventeen of twenty.
+L058 | Sana | And the training guide: the English half is done, and I'm doing the Urdu half this week now that the strings are in.
+L059 | Ayesha | Good. One more small thing from me. The privacy policy is done. The client's lawyer sent it on Saturday, and Hamza put the link in the Play Store listing.
+L060 | Hamza | It's eleven pages, so it looks complete.
+L061 | Ayesha | Okay. Now JazzCash. Bilal, honestly, where are we?
+L062 | Bilal | So, the sandbox is fully working now. Payments go through, refunds work, the card page works. On the technical side, I'm ready.
+L063 | Sana | But?
+L064 | Bilal | But the live approval still isn't there. The file is with their compliance team. They still say "by the second," but they've said a lot of things.
+L065 | Ayesha | So we're still at the second of March.
+L066 | Bilal | Still the second. It hasn't moved, but it hasn't come any closer either.
+L067 | Hamza | If they slip even two days, the launch is in trouble.
+L068 | Ayesha | I know. That's the main thing I want to talk about today.
+L069 | Bilal | Sorry, my phone. It's JazzCash, the relationship manager.
+L070 | Bilal | Hello, Bilal speaking. Yes, Farhan sahab, wa alaikum assalam... Yes... I see. And compliance hasn't... okay. So no date yet. Okay, please call me the moment you hear. Thank you.
+L071 | Sana | That sounded bad.
+L072 | Bilal | It's not great. Compliance asked for one more thing, a signed form from the client about the refund policy. I've already forwarded it to him. Farhan says if it's signed today the second is still possible, and otherwise he can't promise anything.
+L073 | Ayesha | So it's in Qureshi sahab's hands again.
+L074 | Hamza | We depend on him for almost everything.
+L075 | Ayesha | Which means the launch on the ninth is at risk. I don't want to pretend it isn't.
+L076 | Sana | Yeah. The ninth depends on JazzCash, and JazzCash depends on a form.
+L077 | Bilal | I'd call it at risk too.
+L078 | Ayesha | Okay. So the launch is officially at risk. Let's talk options.
+L079 | Ayesha | My first instinct is to move the launch a week. Make it the sixteenth, so JazzCash has some slack.
+L080 | Hamza | No, I really disagree. The sixteenth is four days before Eid. Nobody orders iftar from a new app four days before Eid. We'd lose the whole point.
+L081 | Sana | And the posters. He printed the ninth on the posters. He sent us a photo on Friday.
+L082 | Bilal | That makes it harder to move.
+L083 | Ayesha | Okay, fair. But I don't want to launch a payment app with no payments.
+L084 | Hamza | It's not a payment app, it's a food app. Most people here pay cash on delivery anyway. Honestly, online payment is a bonus in Karachi, not the main thing.
+L085 | Bilal | He's got a point. Their phone orders are ninety percent cash right now.
+L086 | Sana | And Karachi people don't trust a new app with their card on day one anyway.
+L087 | Ayesha | Okay. So what are you proposing, Hamza? Launch with cash only?
+L088 | Hamza | Only if we have to. Keep JazzCash in the build, but behind a switch. If it's approved, we switch it on. If not, we launch with cash and switch it on later.
+L089 | Bilal | Technically easy. A feature flag on the server. No new app release needed.
+L090 | Sana | Then customers never see a broken payment button.
+L091 | Ayesha | Okay. I can live with that, but we need a cut-off. We can't wait until the morning of the ninth.
+L092 | Bilal | Give JazzCash two extra days after their date. Wednesday the fourth.
+L093 | Ayesha | So: if JazzCash isn't live by Wednesday the fourth, we launch the pilot on the ninth with cash on delivery only, and switch JazzCash on later.
+L094 | Hamza | Yes. Agreed.
+L095 | Sana | Agreed.
+L096 | Bilal | Agreed. Sensible.
+L097 | Ayesha | And I own that call. On the fourth, I check with Bilal and tell the client which way we're going.
+L098 | Sana | Then what happens to iftar pre-orders? Do we let people pre-order and pay cash?
+L099 | Bilal | That's the same question we left open last week.
+L100 | Ayesha | Let's sort that out once we know about JazzCash on the fourth. No point deciding it twice.
+L101 | Hamza | So who builds the switch? The flag, and hiding the option in the app?
+L102 | Bilal | The server side is ten minutes, it's just a setting. The real work is making the app hide the option cleanly.
+L103 | Hamza | Okay, then I'll do it. The JazzCash option gets hidden at checkout when the flag is off. I'll have it ready by the fourth as well.
+L104 | Ayesha | Good. The flag by the fourth, Hamza.
+L105 | Hamza | And if the beta finds something really broken this week, we'd have to move the launch anyway, posters or no posters.
+L106 | Sana | If it's a showstopper, yes. But let's not plan for disaster.
+L107 | Ayesha | We'll know by the end of the week.
+L108 | Bilal | Can we take a one-minute break before OTP?
+L109 | Sana | Sure.
+L110 | Ayesha | Okay, we're back. OTP.
+L111 | Bilal | So, OTP. SwiftSMS is still slow on Zong and Ufone. Their support finally replied on Thursday. They said it's "a carrier routing issue" and they're "looking into it."
+L112 | Sana | That doesn't tell us much.
+L113 | Bilal | In the beta this morning, two testers on Zong already couldn't log in on the first try. One of them was my mother.
+L114 | Hamza | Then it's still at risk. Nothing's changed.
+L115 | Ayesha | Agreed, it's still at risk. Last week we said we'd give them until today. So, what do we do?
+L116 | Bilal | Honestly, what if we just drop OTP and use email login? Email's free.
+L117 | Sana | Half of Qureshi sahab's customers don't use email. Many of them wouldn't remember the password.
+L118 | Hamza | And the restaurants call customers on their phone numbers. We need the number verified.
+L119 | Bilal | Okay, okay. It was a bad idea. Forget email.
+L120 | Hamza | We could perhaps add a voice-call OTP. Like "tap here to get a call instead." Some apps do that.
+L121 | Bilal | Maybe one day. Voice calls cost more, and I don't have a vendor for it.
+L122 | Ayesha | Let's keep that for after the pilot.
+L123 | Bilal | My real proposal is a second SMS vendor as a backup. We keep SwiftSMS as the main one, because it's cheap and fine on Jazz and Telenor.
+L124 | Bilal | But if the code isn't delivered within thirty seconds, the system automatically resends it through the second vendor.
+L125 | Sana | Which second vendor? TextLink wanted a six-month contract.
+L126 | Bilal | I called them again on Friday. For low volume, as a backup, they'll do pay-as-you-go now. One rupee fifty a message, no contract.
+L127 | Hamza | So we only pay TextLink when SwiftSMS fails. That's smart.
+L128 | Sana | How do we know it wasn't delivered? Does SwiftSMS tell us?
+L129 | Bilal | They send a delivery report. If there's no "delivered" report after thirty seconds, we fall back.
+L130 | Sana | And if the customer gets two codes, one late from SwiftSMS and one from TextLink? Which one works?
+L131 | Bilal | It's the same code. We'd send the same code through both, valid for two minutes.
+L132 | Sana | Okay. That's fine, then.
+L133 | Ayesha | So the proposal is that SwiftSMS stays as the main vendor, and TextLink is an automatic fallback if the code isn't delivered in thirty seconds.
+L134 | Hamza | Yes, let's do that.
+L135 | Sana | Agreed.
+L136 | Ayesha | Bilal, it's yours. When can it be done? It has to be before launch.
+L137 | Bilal | I'll build it this week. Give me till Tuesday the third, so there's time to test it before launch.
+L138 | Ayesha | Tuesday the third for the backup vendor.
+L139 | Sana | I'll test it with my Zong number.
+L140 | Ayesha | Okay. Next is people. Sana, you're off from the second to the fourth, right?
+L141 | Sana | Yes, for my cousin's wedding. It's the second, third and fourth of March, and I can't move it.
+L142 | Bilal | That's right in our busiest week.
+L143 | Ayesha | Yes, it's the same week as the beta, the training, the JazzCash call and the backup vendor testing. And you're our only QA.
+L144 | Sana | I know. I've been worrying about it all weekend.
+L145 | Hamza | Couldn't my cousin cover? He's doing a computer science degree. He'd test for free.
+L146 | Ayesha | No. An unpaid family member testing a client's app, with no contract and no NDA? That's asking for trouble.
+L147 | Bilal | And the bugs would come to you on WhatsApp instead of the tracker.
+L148 | Hamza | Fair. You're right.
+L149 | Sana | What I'd actually suggest is a freelance QA tester for two weeks. They cover my leave and then help in launch week, when the bugs pour in.
+L150 | Bilal | What does that cost?
+L151 | Sana | I asked around. A decent freelancer is about forty thousand a week, so eighty thousand for two weeks.
+L152 | Ayesha | We have a contingency line in the budget. Eighty thousand fits. That's what contingency is for.
+L153 | Hamza | Can a stranger learn the app fast enough? It's only two weeks.
+L154 | Sana | If I hire them this week, they shadow me for two days before I leave. And the test plan is already written.
+L155 | Bilal | What would they test first?
+L156 | Sana | Checkout and login, because those block everything else. Then the iftar slots, and then the Urdu screens.
+L157 | Hamza | Okay, that works.
+L158 | Ayesha | Okay. So we hire a freelance QA tester for two weeks, eighty thousand from contingency. Sana, you do the hiring, since you'll be training them.
+L159 | Sana | Yes, I'll own it. I need them in by Friday so they can shadow me before the second.
+L160 | Bilal | Makes sense.
+L161 | Ayesha | Hired by Friday, then.
+L162 | Sana | I'll post the job on the freelancer groups today and do interviews on Wednesday and Thursday.
+L163 | Ayesha | So the posting, the interviews and an offer, all by Friday.
+L164 | Sana | Exactly.
+L165 | Hamza | And the training guide? If you're away from the second, when does the Urdu half get done?
+L166 | Sana | Before I go, this week. The fourth was the deadline anyway, so I'm fine.
+L167 | Bilal | And the training sessions? You said the rest would be next week, but next week you're at the wedding.
+L168 | Sana | Two on Thursday, one on Friday, and the last two on the fifth and sixth, after I'm back. Still done by the sixth.
+L169 | Ayesha | Okay, good.
+L170 | Ayesha | Next, launch readiness. Bilal, what worries you most on the backend?
+L171 | Bilal | Honestly? Backups. Right now, if the database dies, we restore from... nothing. Staging has no backups because it's staging. Production can't be like that.
+L172 | Hamza | Isn't AWS supposed to handle that?
+L173 | Bilal | AWS gives you the tools, but you still have to switch them on. RDS can take daily automated snapshots, and I want to keep them for a week.
+L174 | Sana | And how will we know if the app goes down during iftar? Nobody will be watching it.
+L175 | Bilal | That's the second part: uptime monitoring. If the API stops responding, it sends an alert to all our phones.
+L176 | Hamza | Even during iftar?
+L177 | Bilal | Yes. It's better that we notice it before Qureshi sahab does.
+L178 | Sana | What does it check, exactly?
+L179 | Bilal | It calls the API every minute. If three calls in a row fail, it sends the alert. That way, one slow response doesn't disturb everybody.
+L180 | Ayesha | That makes sense. How much does it cost?
+L181 | Bilal | The snapshots are a few hundred rupees a month at our size. The monitoring tool has a free tier that's enough for us.
+L182 | Ayesha | So it doesn't break the sixty-thousand cap.
+L183 | Bilal | Not even close.
+L184 | Sana | Then I don't see why not. Yes, let's do it.
+L185 | Hamza | Agreed. Daily backups and monitoring.
+L186 | Ayesha | Okay. Daily database backups and uptime monitoring, in place before launch. Bilal, you own it. When?
+L187 | Bilal | Before launch, with a few days to spare. Wednesday the fourth.
+L188 | Ayesha | The fourth. Same day as the JazzCash call.
+L189 | Bilal | I'll set up the snapshots and the alerts myself, and do one test restore so we know it actually works.
+L190 | Hamza | Good, a test restore is important.
+L191 | Bilal | Yes. I've lost data before because nobody had tested one.
+L192 | Ayesha | Who gets the alerts? Just us?
+L193 | Bilal | Us, and maybe Qureshi sahab's IT guy?
+L194 | Sana | Does he even have an IT guy?
+L195 | Ayesha | I don't think so. Let's not decide that now. We'll come back to it after launch.
+L196 | Ayesha | Okay, it's one-fifteen, and we have a few things left.
+L197 | Ayesha | Two more things. First, something Qureshi sahab said on Friday. He wants to talk about the other seven restaurants.
+L198 | Bilal | Already? We haven't launched the first five.
+L199 | Ayesha | He's excited. He wants them in after Eid, and he brought up the loyalty points again.
+L200 | Hamza | And the wallet. And the referral codes. The whole of page nine.
+L201 | Sana | So, phase two.
+L202 | Ayesha | Right. And I don't want to have that conversation on a Friday demo call in the middle of launch week. It needs a proper sit-down.
+L203 | Bilal | After Eid. Not before. We won't have the capacity before that.
+L204 | Sana | Yeah, a proper phase two planning session with him, after Eid.
+L205 | Hamza | Agreed. After Eid, when the launch is behind us.
+L206 | Ayesha | Okay. So we'll hold a phase two planning session with the client after Eid. Eid's around the twentieth, so sometime after that. No date yet.
+L207 | Bilal | Someone should send him an invite once Eid's confirmed.
+L208 | Ayesha | Yeah. Someone should.
+L209 | Ayesha | Second thing. Should we do something for the launch itself? Maybe a small event at Saltanat Grill on the ninth, at iftar, with the restaurant managers.
+L210 | Bilal | A launch event at iftar. Hmm. Who pays?
+L211 | Ayesha | Maybe the client. Maybe nobody. It's just a thought. Let's see how the beta goes first.
+L212 | Sana | Can I ask: what happens to the beta testers' accounts after launch? Do they keep them, or do we wipe staging?
+L213 | Bilal | Staging and production are separate. Their accounts don't move over automatically.
+L214 | Sana | So they'd have to sign up again?
+L215 | Ayesha | Let's decide that after the beta. It depends on how many of them actually stick around.
+L216 | Hamza | I'd guess only a few of them will.
+L217 | Ayesha | Okay, before we recap. Bilal, anything else from JazzCash's side we should know?
+L218 | Bilal | Just that Farhan sahab says once approval comes, switching to live takes one day. So if it comes on the second, we're live on the third.
+L219 | Ayesha | Good. That's before our cut-off on the fourth.
+L220 | Sana | Assuming Qureshi sahab signs the refund form today.
+L221 | Ayesha | Yes, a lot depends on that form. Okay, let me do the recap.
+L222 | Ayesha | Done since last week: the change request is approved, the dashboard is finished, Mapbox is live and the Urdu strings are in.
+L223 | Sana | And the beta started today.
+L224 | Ayesha | And the beta started today, seventeen of twenty. JazzCash is still the second of March, and the launch on the ninth is at risk because of it.
+L225 | Bilal | At risk, yes.
+L226 | Ayesha | If JazzCash isn't live by Wednesday the fourth, we launch with cash on delivery only. That's my call on the fourth, and Hamza has the switch ready by the fourth.
+L227 | Hamza | Yes.
+L228 | Ayesha | Bilal: the TextLink backup for OTP by Tuesday the third, and backups and monitoring by the fourth.
+L229 | Bilal | Yes. Plus a test restore.
+L230 | Ayesha | Sana: the freelance QA tester hired by Friday, the training guide finished before your leave, and all five restaurants trained by the sixth.
+L231 | Sana | Yes.
+L232 | Ayesha | And phase two planning with the client after Eid. No date yet.
+L233 | Hamza | And someone sends the invite.
+L234 | Ayesha | And someone sends the invite. Did I miss anything?
+L235 | Bilal | OTP is still at risk until the backup is live.
+L236 | Ayesha | Right. OTP is still at risk until the backup is in. Thanks.
+L237 | Sana | And iftar ordering is on track for the second.
+L238 | Ayesha | Yes, iftar ordering is on track. Okay, that's everything.
+L239 | Sana | Can I leave a few minutes early? I have a personal errand to finish before iftar.
+L240 | Ayesha | Sure, no problem.
+L241 | Sana | Thanks. Bye, everyone.
+L242 | Hamza | Bye.
+L243 | Hamza | This went better than I expected. I thought JazzCash would stop everything.
+L244 | Bilal | It still could, if the form isn't signed.
+L245 | Ayesha | Let's see what he says today.
+L246 | Ayesha | Okay. Next Monday is our last meeting before launch. Let's make sure we have good news by then.
+L247 | Bilal | Next Monday is the second. JazzCash day.
+L248 | Hamza | And Sana is on leave.
+L249 | Ayesha | We'll manage without her for one meeting. Okay, thank you both.
+L250 | Bilal | Thanks. Bye.
+L251 | Hamza | Bye.

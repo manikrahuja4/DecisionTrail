@@ -13,7 +13,7 @@
     {
       "id": "P2-D1",
       "text": "Johar Town is the pilot campus, and the pilot goes live on Monday 11 May 2026.",
-      "evidence_lines": ["L040", "L041", "L042", "L048", "L050", "L051", "L228"],
+      "evidence_lines": ["L032", "L033", "L034", "L040", "L042", "L043", "L212"],
       "owner": "Tanisha",
       "deadline": "2026-05-11",
       "deadline_text": "Monday the eleventh of May",
@@ -23,7 +23,7 @@
     {
       "id": "P2-D2",
       "text": "The pilot covers fee vouchers and payment, attendance alerts and the homework diary, and term results are left for the August release.",
-      "evidence_lines": ["L054", "L059", "L060", "L061", "L229", "L230"],
+      "evidence_lines": ["L046", "L051", "L052", "L053", "L213", "L214"],
       "owner": "none",
       "deadline": null,
       "deadline_text": null,
@@ -33,7 +33,7 @@
     {
       "id": "P2-D3",
       "text": "Online fee payment will go through 1Link 1Bill using a consumer number on the voucher, and it must work on staging by 24 April.",
-      "evidence_lines": ["L081", "L091", "L093", "L094", "L231"],
+      "evidence_lines": ["L073", "L083", "L085", "L086", "L215"],
       "owner": "Amisha",
       "deadline": "2026-04-24",
       "deadline_text": "by the twenty-fourth",
@@ -43,7 +43,7 @@
     {
       "id": "P2-D4",
       "text": "In the pilot, attendance alerts are push notifications only, with no SMS.",
-      "evidence_lines": ["L135", "L136", "L137", "L233"],
+      "evidence_lines": ["L119", "L120", "L121", "L217"],
       "owner": "Anisha",
       "deadline": null,
       "deadline_text": null,
@@ -53,7 +53,7 @@
     {
       "id": "P2-D5",
       "text": "Student data will be imported only from one fixed Excel template used by every campus, and Johar Town's data comes first, imported by 17 April.",
-      "evidence_lines": ["L157", "L161", "L162", "L164", "L165", "L235", "L236"],
+      "evidence_lines": ["L141", "L145", "L146", "L148", "L149", "L219", "L220"],
       "owner": "Amisha",
       "deadline": "2026-04-17",
       "deadline_text": "by Friday the seventeenth",
@@ -63,7 +63,7 @@
     {
       "id": "P2-D6",
       "text": "Under the privacy rule for children's records, no student photos are stored, teachers see only their own sections and parents see only their own children.",
-      "evidence_lines": ["L176", "L177", "L178", "L179", "L180", "L181", "L182", "L239", "L240"],
+      "evidence_lines": ["L160", "L161", "L162", "L163", "L164", "L165", "L166", "L223", "L224"],
       "owner": "none",
       "deadline": null,
       "deadline_text": null,
@@ -73,7 +73,7 @@
     {
       "id": "P2-D7",
       "text": "The designer, Hamza, must deliver final screens for both the parent app and the admin portal by Friday 10 April, and Tanisha will chase him.",
-      "evidence_lines": ["L197", "L200", "L202", "L241"],
+      "evidence_lines": ["L181", "L184", "L186", "L225"],
       "owner": "Tanisha",
       "deadline": "2026-04-10",
       "deadline_text": "by this Friday",
@@ -89,7 +89,7 @@
       "assignee": "Amisha",
       "due": "2026-04-08",
       "decision_id": "P2-D5",
-      "evidence_lines": ["L168", "L169", "L235"]
+      "evidence_lines": ["L152", "L153", "L219"]
     },
     {
       "id": "P2-T2",
@@ -97,7 +97,7 @@
       "assignee": "Tanisha",
       "due": "2026-04-10",
       "decision_id": "P2-D7",
-      "evidence_lines": ["L202", "L241"]
+      "evidence_lines": ["L186", "L225"]
     },
     {
       "id": "P2-T3",
@@ -105,7 +105,7 @@
       "assignee": "Tanisha",
       "due": "2026-04-09",
       "decision_id": "P2-D3",
-      "evidence_lines": ["L098", "L099", "L231"]
+      "evidence_lines": ["L090", "L091", "L215"]
     },
     {
       "id": "P2-T4",
@@ -113,7 +113,7 @@
       "assignee": "Anisha",
       "due": "2026-04-13",
       "decision_id": "P2-D4",
-      "evidence_lines": ["L139", "L140", "L141", "L233", "L234"]
+      "evidence_lines": ["L123", "L124", "L125", "L217", "L218"]
     },
     {
       "id": "P2-T5",
@@ -121,26 +121,26 @@
       "assignee": "Amisha",
       "due": "2026-04-10",
       "decision_id": null,
-      "evidence_lines": ["L188", "L189", "L190", "L237", "L238"]
+      "evidence_lines": ["L172", "L173", "L174", "L221", "L222"]
     }
   ],
   "task_updates": [],
   "non_decisions": [
-    {"lines": ["L016"], "type": "status_report", "note": "Reports that the contract is signed and the first installment is paid. Nothing is decided."},
-    {"lines": ["L037", "L038"], "type": "hypothetical", "note": "Adding Model Town in June depends on how the pilot goes, and Tanisha doubts it would be used."},
-    {"lines": ["L062", "L063", "L064"], "type": "question", "note": "How many parents own smartphones is asked but never answered."},
-    {"lines": ["L076", "L077", "L078", "L079", "L080"], "type": "rejected", "note": "A card payment gateway is considered and rejected because of fees and low card use."},
-    {"lines": ["L088", "L089"], "type": "hypothetical", "note": "Falling back to printed challans is only a contingency if the bank is slow, and Anisha dismisses it."},
-    {"lines": ["L101", "L102", "L103"], "type": "tentative", "note": "Sending vouchers as PDFs on WhatsApp is floated and then parked, not agreed."},
-    {"lines": ["L129", "L130", "L131", "L132"], "type": "rejected", "note": "WhatsApp attendance messages are rejected because of API approval, cost and spam-blocking risk."},
-    {"lines": ["L142", "L144", "L145"], "type": "opinion", "note": "Amisha's view that the portal is more work than the app. Tanisha declines to change anything."},
-    {"lines": ["L150", "L152", "L154"], "type": "opinion", "note": "A complaint about messy school data. It describes the problem without deciding anything."},
-    {"lines": ["L183", "L184", "L185", "L186"], "type": "tentative", "note": "Hosting in a local Pakistani data centre is raised as a maybe for August and explicitly not decided."},
-    {"lines": ["L194", "L195", "L196"], "type": "status_report", "note": "Reports which draft screens the designer has sent and gives feedback on them."},
-    {"lines": ["L203", "L204", "L205", "L206"], "type": "postponed", "note": "The app name and icon are left to next week, pending the final screens and Mrs. Malik's view."},
-    {"lines": ["L207", "L208", "L209", "L210"], "type": "postponed", "note": "Whether to build iOS for the pilot is pushed to next week."},
-    {"lines": ["L211", "L212", "L213", "L214"], "type": "question", "note": "Who creates teacher accounts, and whether teachers have email addresses, is left as an open question."},
-    {"lines": ["L217", "L218", "L219"], "type": "hypothetical", "note": "The risk of exams moving earlier is discussed, with no action unless the datesheet changes."},
-    {"lines": ["L220", "L221", "L222", "L223", "L224"], "type": "proposal", "note": "A daily WhatsApp voice standup is proposed, both developers push back, and Tanisha only says she'll think about it."}
+    {"lines": ["L008"], "type": "status_report", "note": "Reports that the contract is signed and the first installment is paid. Nothing is decided."},
+    {"lines": ["L029", "L030"], "type": "hypothetical", "note": "Adding Model Town in June depends on how the pilot goes, and Tanisha doubts it would be used."},
+    {"lines": ["L054", "L055", "L056"], "type": "question", "note": "How many parents own smartphones is asked but never answered."},
+    {"lines": ["L068", "L069", "L070", "L071", "L072"], "type": "rejected", "note": "A card payment gateway is considered and rejected because of fees and low card use."},
+    {"lines": ["L080", "L081"], "type": "hypothetical", "note": "Falling back to printed challans is only a contingency if the bank is slow, and Anisha dismisses it."},
+    {"lines": ["L093", "L094", "L095"], "type": "tentative", "note": "Sending vouchers as PDFs on WhatsApp is floated and then parked, not agreed."},
+    {"lines": ["L113", "L114", "L115", "L116"], "type": "rejected", "note": "WhatsApp attendance messages are rejected because of API approval, cost and spam-blocking risk."},
+    {"lines": ["L126", "L128", "L129"], "type": "opinion", "note": "Amisha's view that the portal is more work than the app. Tanisha declines to change anything."},
+    {"lines": ["L134", "L136", "L138"], "type": "opinion", "note": "A complaint about messy school data. It describes the problem without deciding anything."},
+    {"lines": ["L167", "L168", "L169", "L170"], "type": "tentative", "note": "Hosting in a local Pakistani data centre is raised as a maybe for August and explicitly not decided."},
+    {"lines": ["L178", "L179", "L180"], "type": "status_report", "note": "Reports which draft screens the designer has sent and gives feedback on them."},
+    {"lines": ["L187", "L188", "L189", "L190"], "type": "postponed", "note": "The app name and icon are left to next week, pending the final screens and Mrs. Malik's view."},
+    {"lines": ["L191", "L192", "L193", "L194"], "type": "postponed", "note": "Whether to build iOS for the pilot is pushed to next week."},
+    {"lines": ["L195", "L196", "L197", "L198"], "type": "question", "note": "Who creates teacher accounts, and whether teachers have email addresses, is left as an open question."},
+    {"lines": ["L201", "L202", "L203"], "type": "hypothetical", "note": "The risk of exams moving earlier is discussed, with no action unless the datesheet changes."},
+    {"lines": ["L204", "L205", "L206", "L207", "L208"], "type": "proposal", "note": "A daily WhatsApp voice standup is proposed, both developers push back, and Tanisha only says she'll think about it."}
   ]
 }

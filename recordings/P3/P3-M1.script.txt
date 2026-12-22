@@ -1,262 +1,245 @@
-L001 | Keisha | Okay, I think we can start. Can everyone hear me?
-L002 | Jessa | Yes, loud and clear.
-L003 | Rizza | Yeah, I can hear you. Erica's not in yet though.
-L004 | Keisha | She messaged me, she's stuck at the Faizabad interchange. She said five minutes.
-L005 | Jessa | Five minutes at Faizabad means twenty.
-L006 | Rizza | Ha, yeah. Did you guys get the rain last night? Our whole street was flooded by nine.
-L007 | Jessa | Same in G-11. My mom put buckets under the lounge window, the roof leaks every April.
-L008 | Keisha | At least it's not hot yet. Enjoy it, in two months we'll be begging for rain.
-L009 | Rizza | True. Okay, should we wait for Erica or just start?
-L010 | Keisha | Let's start, she can catch up. Most of today is scope and dates anyway, and she already knows the app side.
-L011 | Keisha | So, quick background for the record. Society Hub, for Green Valley Residencia, five blocks, around eighteen hundred units.
-L012 | Keisha | Fixed price, four and a half million. Mr. Tariq is our contact, he's the Society Administrator.
-L013 | Jessa | Is he the one who sent the voice notes?
-L014 | Keisha | Yes, seven voice notes on Saturday. Very detailed. Mostly about Eid.
-L015 | Rizza | Eid is the big thing for him, right?
-L016 | Keisha | Yeah. He wants the pilot block running before Eid ul Adha, because that's when the gates are absolute chaos. Animal vendors, butchers, guests, everyone.
-L017 | Keisha | And then all five blocks by September, when the new annual maintenance billing starts.
-L018 | Jessa | Which block is the pilot? Did he confirm?
-L019 | Keisha | Block C. It's the smallest one that has both houses and apartments, so it's a good mix.
-L020 | Rizza | Okay. So what date are we actually saying for the pilot? "Before Eid" isn't a date.
-L021 | Keisha | That's the first thing I want to settle today. Eid is around the 27th of May.
-L022 | Jessa | If we go live right before Eid and something breaks, the guards will just throw the tablet away and go back to the register.
-L023 | Rizza | Honestly, I would go back to the register too.
-L024 | Keisha | Ha. So I was thinking we go live a week before. The 20th of May. That gives us a week to fix things before the rush.
-L025 | Rizza | The 20th is a Wednesday, right?
-L026 | Keisha | Um, let me check. Yes, Wednesday.
-L027 | Jessa | Wednesday's fine. Better than a Monday, nobody wants to launch on a Monday.
-L028 | Rizza | Could we push it to the 24th instead? That's a few extra days for testing.
-L029 | Jessa | Then we're three days from Eid. If anything goes wrong, nobody from the society office will even be around to help us.
-L030 | Rizza | Yeah, okay, fair. Office people disappear before Eid.
-L031 | Jessa | So the 20th, then. A week of buffer before Eid, I'm happy with that.
-L032 | Keisha | Great. Block C goes live on the 20th of May. I'll own that date and tell Mr. Tariq.
-L033 | Erica | Hi, hi, sorry! I'm here. The traffic was insane.
-L034 | Jessa | Welcome. Faizabad?
-L035 | Erica | Faizabad. Forty minutes for two kilometres. What did I miss?
-L036 | Keisha | Not much. We fixed the pilot date. Block C goes live on the 20th of May.
-L037 | Erica | Okay. That's, what, six weeks?
-L038 | Rizza | Six and a bit. Don't count it, it's depressing.
-L039 | Keisha | Moving on. Payments. Honestly, this is the one I'm most worried about.
-L040 | Rizza | Me too. Right now the society does everything with paper bills. Residents pay at the bank, and the accounts staff tick it off in a register.
-L041 | Erica | A literal register?
-L042 | Rizza | A literal register. Green cover. I saw it when we visited.
-L043 | Keisha | So what are our options?
-L044 | Rizza | Three, roughly. A card payment gateway, a bank challan people print and pay at a branch, or 1Link bill payment.
-L045 | Erica | What about JazzCash or Easypaisa? Everyone has those.
-L046 | Rizza | We could, but that's a wallet integration plus a separate merchant account for the society. And Mr. Tariq said they want the money in the society's bank account, not in a wallet.
-L047 | Jessa | I'd honestly start with the card gateway. People are used to paying online for everything now.
-L048 | Rizza | The fees are the problem. Around two, two and a half percent per transaction. On a fifteen thousand rupee maintenance bill, the society won't swallow that.
-L049 | Keisha | And they definitely won't pass it on to residents. The committee would kill us.
-L050 | Jessa | Okay, fair. Forget cards.
-L051 | Rizza | So my suggestion is 1Link. Every unit gets a consumer number, and residents pay it from any bank app, like an electricity bill.
-L052 | Erica | Like K-Electric, no, sorry, like IESCO bills. You just type in the reference number.
-L053 | Rizza | Exactly. And the payment comes back to us as a notification, so the bill marks itself paid. No register.
-L054 | Keisha | And what does that need from the society's side?
-L055 | Rizza | The society's bank has to sponsor the onboarding. Forms, a letter on the society letterhead, the account details.
-L056 | Jessa | Which bank is the society with? Do we even know?
-L057 | Rizza | It's printed on the sample bill they gave us. A branch in Blue Area, one of the big banks.
-L058 | Erica | How long does that onboarding usually take?
-L059 | Rizza | Depends on the bank. I've heard two weeks, I've heard two months.
-L060 | Keisha | Two months we don't have.
-L061 | Rizza | No. But if I start the paperwork this week, I think we can realistically have it working in test by the end of the month.
-L062 | Jessa | End of April? That's optimistic.
-L063 | Rizza | It is. But it's still the cleanest option. No fees for the society, and the payment confirms itself.
-L064 | Keisha | Okay, I'm convinced. Let's go with 1Link, and Rizza, you own it. Target is working in test by the end of the month.
-L065 | Rizza | Yes. I'll own it.
-L066 | Keisha | And the forms through the bank, when can those go in?
-L067 | Rizza | I need the letterhead letter from the office first. Say by next Friday, the 17th. Forms submitted.
-L068 | Keisha | Okay, forms in by the 17th.
-L069 | Erica | Can I ask something about the bill itself? Will residents see their full history or just this month?
-L070 | Rizza | Good question. I was thinking the last twelve months, but that depends on what data we get from them.
-L071 | Keisha | Let's not decide that today. It depends on the data, so let's come back to it next week once Jessa's seen the files.
-L072 | Jessa | Speaking of the files. Oh my God, the files.
-L073 | Keisha | That bad?
-L074 | Jessa | They sent me three Excel sheets for Block C. One from the accounts office, one from the security office, and one that I think someone's nephew made in 2019.
-L075 | Erica | Ha!
-L076 | Jessa | I'm serious. The nephew one has a column called "Remarks", and it just says things like "sold, ask Butt sahib".
-L077 | Rizza | That's very useful data.
-L078 | Jessa | And the accounts sheet has the owner's name, but half these houses are rented. The tenant pays the bill, but the tenant isn't in the sheet at all.
-L079 | Keisha | So who do we send the bill to?
-L080 | Jessa | That's exactly the problem. Some houses were sold and the old owner's name is still there. A few people appear three times, with three spellings of their name.
-L081 | Erica | Can't we just let residents fix their own details when they sign up?
-L082 | Jessa | We could, but then who checks them? Anyone could say they own house 214.
-L083 | Rizza | Yeah, that's a security problem. The bill and the gate passes both hang off that record.
-L084 | Erica | Fair. Okay, scrap that.
-L085 | Jessa | So here's what I'd propose. One master list, one record per unit. Then the owner and the tenant are separate people linked to that unit.
-L086 | Jessa | If a tenant moves out, we just unlink them. The unit and the owner stay the same.
-L087 | Rizza | That works for the database too. I can model it exactly like that.
-L088 | Keisha | And sold houses? Where does the new owner come from?
-L089 | Jessa | For now I'll flag them. Anything that looks sold or unclear, I mark it, and we deal with it afterwards.
-L090 | Erica | How long will the clean-up take? Just for Block C.
-L091 | Jessa | Block C alone is about three hundred and fifty units. If I start today, um, I'd say the Friday after this one. The 17th.
-L092 | Keisha | Okay, so that's agreed then. One master list, one record per unit, owners and tenants linked separately. Jessa owns it, Block C done by the 17th.
-L093 | Jessa | Yes. And step one is just merging the three sheets into the template.
-L094 | Rizza | Can you send me the template once it's ready? I'll match the tables to it.
-L095 | Jessa | Sure. I'll merge all three into it, also by the 17th.
-L096 | Keisha | Okay. The other apps. Erica, the guard tablet.
-L097 | Erica | Yes. The guard app is supposed to be dead simple. Open the camera, scan the QR, green tick or red cross.
-L098 | Rizza | Who are the guards, actually? Did anyone talk to them?
-L099 | Erica | I did, a bit, when we visited. There were three at the Block C main gate. Lovely guys, but two of them told me straight away they can't read English.
-L100 | Jessa | Can they read Urdu?
-L101 | Erica | One reads Urdu fine. The other one, I'm not sure, he kind of laughed when I asked.
-L102 | Keisha | So the screens can't really depend on reading at all.
-L103 | Erica | That's what I'm thinking. Big icons, colours, Urdu as the main label and English small underneath.
-L104 | Rizza | Why not a fully Urdu app? Drop English completely.
-L105 | Erica | Because the office staff and the supervisors also use the tablet sometimes, and some of them prefer English. And for us, testing a fully Urdu app is a nightmare.
-L106 | Jessa | Yeah, I'll be honest, my Urdu reading is slow. I'd be testing it with Google Lens.
-L107 | Rizza | Fair enough.
-L108 | Keisha | So icons first, Urdu first, English as the secondary label. Erica, that's yours?
-L109 | Erica | Yes, mine. I'd like the guard screens finished by the 8th of May, so the guards have time to try it before the 20th.
-L110 | Jessa | That works for testing too. I can test them the week after.
-L111 | Keisha | Okay, done. The guard app is icon and Urdu first, Erica owns it, finished by the 8th of May.
-L112 | Erica | I'll do a rough prototype first. Just the icon set and the Urdu labels, so we can show the guards.
-L113 | Keisha | When could you have that?
-L114 | Erica | Um, end of this week? No, sorry, I've got the Flutter upgrade stuff this week. Next Friday, the 17th.
-L115 | Keisha | Fine. The prototype by the 17th.
-L116 | Jessa | We could perhaps also add a voice prompt. Like, the tablet says "valid" or "invalid" out loud in Urdu.
-L117 | Rizza | At a gate with car horns and generators? Nobody will hear it.
-L118 | Erica | It's a nice idea though. Maybe later.
-L119 | Keisha | Let's keep it on the ideas list and see.
-L120 | Rizza | Can I quickly say where I am on the backend? Just so it's on record.
-L121 | Keisha | Go ahead.
-L122 | Rizza | So the project skeleton is up. Login, user accounts and the units table are done, and the admin portal login page works.
-L123 | Rizza | Nothing fancy, but staff can log in and see an empty list of units.
-L124 | Erica | An empty list. Very exciting.
-L125 | Rizza | It'll be exciting once Jessa gives me data.
-L126 | Jessa | No pressure.
-L127 | Erica | Actually, about the admin portal. Rizza, have you thought about doing it in Flutter web? Then we could share the models and some screens with the apps.
-L128 | Rizza | I thought about it for about five minutes. The portal is all tables, filters and exports. Flutter web is painful for that, and I'm already halfway in React.
-L129 | Erica | Yeah, okay. I just thought it might save us time.
-L130 | Rizza | It would save you time. It would cost me a week.
-L131 | Erica | Ha, okay, fine, point taken.
-L132 | Jessa | And where is all this hosted? Did we decide that?
-L133 | Rizza | Right now it's on my usual cloud plan, the one I use for everything. Just a dev server.
-L134 | Jessa | Is that where it's going to live for real?
-L135 | Rizza | Maybe. I don't know yet whether the society has any rules about where residents' data sits. Let's look at it properly once we know more.
-L136 | Keisha | Agreed, not today.
-L137 | Erica | Sorry, my phone, it's my mom. One second.
-L138 | Erica | Ammi, I'm in a meeting, I'll call you back. Yes. Yes, okay. Bye.
-L139 | Erica | Sorry. She wanted to know if I'm going to the cattle market with my dad on Sunday.
-L140 | Jessa | Already? Eid's seven weeks away!
-L141 | Erica | My dad says prices go up every week, so you have to go early. Last year he waited and paid a fortune for a very skinny goat.
-L142 | Rizza | Every year my uncle says he'll buy early and save money. Every year he buys the night before.
-L143 | Keisha | Okay, okay, this is exactly why the gates go crazy before Eid. Everyone's bringing animals in.
-L144 | Erica | See, it's research. I'm doing user research at the cattle market.
-L145 | Jessa | Expense it.
-L146 | Keisha | Ha. Okay, back to it. Visitor passes and privacy, because Mr. Tariq raised this one in his voice notes.
-L147 | Keisha | Right now the guards write every visitor's full CNIC number in the register. Sometimes they photograph the card on their own phone.
-L148 | Jessa | On their personal phones? That's awful.
-L149 | Keisha | Yes. And he wants the app to do the same thing, just digitally. Full CNIC, a photo of the visitor, everything.
-L150 | Rizza | Hmm. I'm not comfortable keeping full CNIC numbers for thousands of visitors. If we ever get breached, that's a disaster.
-L151 | Jessa | And the visitors haven't agreed to any of it. Someone's maid or a delivery rider gets their face stored forever.
-L152 | Erica | But the guards do need something to identify people. Otherwise anyone could walk in with a screenshot of a QR code.
-L153 | Jessa | True.
-L154 | Rizza | Okay, so how about this. We store only the last four digits of the CNIC. The guard checks the card matches and types in the last four.
-L155 | Rizza | And if we take a photo, it's deleted automatically after thirty days.
-L156 | Keisha | Why thirty?
-L157 | Rizza | It's long enough that if something gets stolen, the office can still check who came in that month. After that there's no reason to keep it.
-L158 | Erica | What if the police come after two months and ask for the full CNIC?
-L159 | Rizza | Then we'd have to say we don't have it. But honestly, if the police come, they can get it from NADRA.
-L160 | Keisha | Will Mr. Tariq accept that, though?
-L161 | Jessa | I think he will if we explain it protects the residents too. Nobody wants their guests' CNICs leaking.
-L162 | Keisha | Okay. I'm fine with that. Last four digits only, and photos deleted after thirty days.
-L163 | Jessa | Yeah, agreed.
-L164 | Erica | Makes sense.
-L165 | Keisha | Rizza, that's in the backend, so that's yours.
-L166 | Rizza | Mine, yes. I'll build it that way from the start, so we never store the full number anywhere.
-L167 | Jessa | Can I bring up something that's been worrying me? Elderly residents.
-L168 | Keisha | Go on.
-L169 | Jessa | My khala lives in a society like this. She's seventy-four, she has a basic phone, and she'll never install an app. Block C must have dozens of people like her.
-L170 | Erica | My nana won't even listen to WhatsApp voice notes. He calls back to ask what the voice note said.
-L171 | Rizza | So what do they do? Just keep paying at the bank?
-L172 | Jessa | That's my question. For bills, maybe yes. But for gate passes and complaints, they'd be completely left out.
-L173 | Erica | Could their kids do it for them? Like, a son who lives abroad manages the account.
-L174 | Rizza | Possibly. Or the society office does it for them somehow.
-L175 | Keisha | I don't want to guess on this one. It changes the portal. Let's think about it this week and decide next Monday.
-L176 | Jessa | Okay, fair. Next Monday.
-L177 | Erica | Related thing. Notices. Right now the office sends notices on WhatsApp groups, one per block.
-L178 | Erica | We could maybe just keep the WhatsApp groups and have the app post there automatically.
-L179 | Rizza | WhatsApp doesn't really let you post into groups automatically. Not without some dodgy workaround.
-L180 | Keisha | And the whole point is that the app becomes the official channel.
-L181 | Erica | Yeah. It was just a thought.
-L182 | Keisha | Okay. Design. Where are we with the designer?
-L183 | Erica | She sent wireframes for the resident app last week. Login, home, and the bill screen.
-L184 | Rizza | Only three screens?
-L185 | Erica | Only three. Nothing yet for gate passes, complaints or notices. And nothing at all for the guard app or the portal.
-L186 | Jessa | And the wireframes are grey boxes. I can't test anything from grey boxes.
-L187 | Erica | To be fair, the login screen looks really nice. She's good, she's just slow.
-L188 | Rizza | She's very slow. On the last project she disappeared for two weeks in the middle.
-L189 | Erica | Her mother was sick, Rizza.
-L190 | Rizza | Okay, okay, that's fair. But still, we can't build on three screens.
-L191 | Keisha | I'll chase her. I'll call her rather than email, she answers calls.
-L192 | Erica | Can you ask for the gate pass screens first? That's what I need soonest.
-L193 | Keisha | Yes. I'll push her for the full resident app screens, gate passes first. And I'll keep chasing until I get a date, say by next Wednesday, the 15th.
-L194 | Erica | Thank you.
-L195 | Jessa | What if she just doesn't deliver in time? Then what?
-L196 | Erica | Then I'd build from the wireframes with a default theme. It won't be pretty, but it'll work.
-L197 | Keisha | Let's not go there yet. If she hasn't sent anything by next week, we'll talk about it then.
-L198 | Rizza | Can we talk about Mr. Tariq for a second? How often does he expect updates from us?
-L199 | Keisha | Constantly, if those voice notes are anything to go by.
-L200 | Jessa | Seven voice notes on a Saturday.
-L201 | Keisha | Exactly. So I want to give him something regular, so he stops sending voice notes every day.
-L202 | Keisha | My idea is a short status email every Monday, right after this meeting. What we did, what's next, any risks.
-L203 | Rizza | Yes, please. One email a week is much better than getting pinged at eleven at night.
-L204 | Erica | Should we do a call with him instead? He seems like a phone person.
-L205 | Keisha | A call with him takes an hour, trust me. Email first. If he wants a call, he'll ask.
-L206 | Jessa | Email is better for us anyway. Then there's a written record of what we told him.
-L207 | Rizza | Agreed. Monday emails it is.
-L208 | Keisha | Okay, so I'll send it every Monday after our meeting. That's on me.
-L209 | Keisha | And this week I need to send him a proper email anyway, to confirm the scope and the 20th of May for Block C.
-L210 | Jessa | Before he sends another voice note asking about it.
-L211 | Keisha | Exactly. I'll get that out by Wednesday.
-L212 | Erica | Should we tell him about the guards and the Urdu thing in that email too?
-L213 | Keisha | Yes, I'll mention it. He'll actually like that. He complained the guards can't use the register properly either.
-L214 | Rizza | The famous green register.
-L215 | Keisha | Ha. Okay.
-L216 | Rizza | Actually, while we're talking about him. If he's this excited, could we offer him all five blocks in August instead of September?
-L217 | Jessa | Why would we do that to ourselves?
-L218 | Rizza | Hear me out. If Block C goes really smoothly and he agrees, we'd have all of August for the other four, and September billing would be calm.
-L219 | Keisha | If Block C goes smoothly. Big if. Let's get through the pilot first, then talk about it.
-L220 | Erica | Yeah, I'm not promising anything about August right now.
-L221 | Jessa | Can I go back to testing for a minute? I need the tablets.
-L222 | Erica | Which tablets?
-L223 | Jessa | The guard tablets. The society is buying them, right? I need at least one to test on, the real model.
-L224 | Keisha | Mr. Tariq said they're buying cheap Android tablets, but they haven't bought them yet.
-L225 | Jessa | Cheap as in how cheap? Because if it's two gigs of RAM, the camera scanning is going to crawl.
-L226 | Erica | Yeah, the QR scanner needs a decent camera. Autofocus at least.
-L227 | Rizza | Maybe we should recommend a model to them? So they don't buy the cheapest thing on Hall Road.
-L228 | Keisha | Maybe. But they might already have a quote. Let's see what he says when he replies to my email.
-L229 | Jessa | Okay. Just please, not two gigs.
-L230 | Erica | Can I say something about signal too, while we're on gates? When I visited, my phone had one bar at the main gate.
-L231 | Rizza | One bar of 4G?
-L232 | Erica | One bar of anything. The guard said the back gate is worse, there's literally nothing.
-L233 | Jessa | That's going to be fun when the app needs to check a pass online.
-L234 | Rizza | Does the society have Wi-Fi in the gate cabins?
-L235 | Erica | There's a router in the main gate cabin, but the guard said it goes off whenever there's load shedding.
-L236 | Keisha | Okay, that's a real problem, but I don't want to solve it in five minutes. Erica, think about it, and we'll look at it properly next week.
-L237 | Erica | Yeah, I'll think about it. There are a few ways to handle it.
-L238 | Jessa | Sorry guys, I have to say this before I forget. I need to leave about ten minutes early today. I've got a dentist appointment at four.
-L239 | Keisha | That's fine. We're nearly done anyway. Let's do the recap before you go.
-L240 | Jessa | Thanks. Sorry. My tooth has been killing me since Friday.
-L241 | Erica | A dentist on a Monday afternoon, that's brave.
-L242 | Jessa | It was the only slot. Okay, recap, quickly.
-L243 | Keisha | Okay. Block C goes live on the 20th of May. That date is mine.
-L244 | Rizza | Payments through 1Link are mine. Working in test by the end of the month, and the bank forms go in by the 17th.
-L245 | Jessa | Mine is the master list for Block C. One record per unit, owners and tenants linked. Done by the 17th, and the three sheets merged into the template by then too.
-L246 | Erica | The guard app, icons and Urdu first, finished by the 8th of May. And the icon and Urdu prototype by the 17th.
-L247 | Rizza | And visitor privacy is mine too. Last four digits of the CNIC, photos deleted after thirty days.
-L248 | Keisha | And I send Mr. Tariq the status email every Monday, plus the scope email by Wednesday. And I chase the designer, by next Wednesday.
-L249 | Jessa | And next week we come back to the elderly residents, the gate signal and the bill history.
-L250 | Keisha | Yes, those three. Okay, Jessa, go. Good luck with the tooth.
-L251 | Jessa | Thanks. Bye, everyone!
-L252 | Erica | Bye! Don't let him pull it out.
-L253 | Rizza | Bye, Jessa.
-L254 | Keisha | Okay, so it's just us three. Anything else before we close?
-L255 | Erica | One small thing. Do we have a name for the guard app? The guards keep calling it "the machine".
-L256 | Rizza | "The machine" is great. Let's keep it.
-L257 | Keisha | Ha, I'm not putting "the machine" in a status email. Let's not worry about names right now.
-L258 | Rizza | Nothing else from me. I just want to start on the units table properly once the template comes.
-L259 | Erica | I'm good. I'm going to go fight the Flutter upgrade now.
-L260 | Keisha | Okay. Thanks, everyone. Same time next Monday.
-L261 | Rizza | Bye!
-L262 | Erica | Bye, see you.
+L001 | Iqbal | Okay, I think we can start. Can everyone hear me?
+L002 | Bilal | Yes, loud and clear.
+L003 | Saad | Yeah, I can hear you. Ali's not in yet though.
+L004 | Iqbal | He messaged me, he's stuck in traffic. He said five minutes.
+L005 | Saad | Okay, should we wait for Ali or just start?
+L006 | Iqbal | Let's start, he can catch up. Most of today is scope and dates anyway, and he already knows the app side.
+L007 | Iqbal | So, quick background for the record. Society Hub, for Green Valley Residencia, five blocks, around eighteen hundred units.
+L008 | Iqbal | Fixed price, four and a half million. Mr. Tariq is our contact, he's the Society Administrator.
+L009 | Bilal | Is he the one who sent the voice notes?
+L010 | Iqbal | Yes, seven voice notes on Saturday. Very detailed. Mostly about Eid.
+L011 | Saad | Eid is the big thing for him, right?
+L012 | Iqbal | Yeah. He wants the pilot block running before Eid ul Adha, because that's when the gates are absolute chaos. Animal vendors, butchers, guests, everyone.
+L013 | Iqbal | And then all five blocks by September, when the new annual maintenance billing starts.
+L014 | Bilal | Which block is the pilot? Did he confirm?
+L015 | Iqbal | Block C. It's the smallest one that has both houses and apartments, so it's a good mix.
+L016 | Saad | Okay. So what date are we actually saying for the pilot? "Before Eid" isn't a date.
+L017 | Iqbal | That's the first thing I want to settle today. Eid is around the 27th of May.
+L018 | Bilal | If we go live right before Eid and something breaks, the guards will just go back to the register.
+L019 | Saad | That's my worry too.
+L020 | Iqbal | So I was thinking we go live a week before. The 20th of May. That gives us a week to fix things before the rush.
+L021 | Saad | The 20th is a Wednesday, right?
+L022 | Iqbal | Um, let me check. Yes, Wednesday.
+L023 | Bilal | Wednesday's fine. Better than a Monday, nobody wants to launch on a Monday.
+L024 | Saad | Could we push it to the 24th instead? That's a few extra days for testing.
+L025 | Bilal | Then we're three days from Eid. If anything goes wrong, nobody from the society office will even be around to help us.
+L026 | Saad | Yeah, okay, fair. Office people disappear before Eid.
+L027 | Bilal | So the 20th, then. A week of buffer before Eid, I'm happy with that.
+L028 | Iqbal | Great. Block C goes live on the 20th of May. I'll own that date and tell Mr. Tariq.
+L029 | Ali | Hi, sorry I'm late. The traffic was bad today.
+L030 | Bilal | No problem.
+L031 | Ali | What did I miss?
+L032 | Iqbal | Not much. We fixed the pilot date. Block C goes live on the 20th of May.
+L033 | Ali | Okay. That's, what, six weeks?
+L034 | Saad | Six and a bit. It's tight.
+L035 | Iqbal | Moving on. Payments. Honestly, this is the one I'm most worried about.
+L036 | Saad | Me too. Right now the society does everything with paper bills. Residents pay at the bank, and the accounts staff tick it off in a register.
+L037 | Ali | A literal register?
+L038 | Saad | A literal register. Green cover. I saw it when we visited.
+L039 | Iqbal | So what are our options?
+L040 | Saad | Three, roughly. A card payment gateway, a bank challan people print and pay at a branch, or 1Link bill payment.
+L041 | Ali | What about JazzCash or Easypaisa? Everyone has those.
+L042 | Saad | We could, but that's a wallet integration plus a separate merchant account for the society. And Mr. Tariq said they want the money in the society's bank account, not in a wallet.
+L043 | Bilal | I'd honestly start with the card gateway. People are used to paying online for everything now.
+L044 | Saad | The fees are the problem. Around two, two and a half percent per transaction. On a fifteen thousand rupee maintenance bill, the society won't swallow that.
+L045 | Iqbal | And they definitely won't pass it on to residents. The committee would never accept that.
+L046 | Bilal | Okay, fair. Forget cards.
+L047 | Saad | So my suggestion is 1Link. Every unit gets a consumer number, and residents pay it from any bank app, like an electricity bill.
+L048 | Ali | Like K-Electric, no, sorry, like IESCO bills. You just type in the reference number.
+L049 | Saad | Exactly. And the payment comes back to us as a notification, so the bill marks itself paid. No register.
+L050 | Iqbal | And what does that need from the society's side?
+L051 | Saad | The society's bank has to sponsor the onboarding. Forms, a letter on the society letterhead, the account details.
+L052 | Bilal | Which bank is the society with? Do we even know?
+L053 | Saad | It's printed on the sample bill they gave us. A branch in Blue Area, one of the big banks.
+L054 | Ali | How long does that onboarding usually take?
+L055 | Saad | Depends on the bank. I've heard two weeks, I've heard two months.
+L056 | Iqbal | Two months we don't have.
+L057 | Saad | No. But if I start the paperwork this week, I think we can realistically have it working in test by the end of the month.
+L058 | Bilal | End of April? That's optimistic.
+L059 | Saad | It is. But it's still the cleanest option. No fees for the society, and the payment confirms itself.
+L060 | Iqbal | Okay, I'm convinced. Let's go with 1Link, and Saad, you own it. Target is working in test by the end of the month.
+L061 | Saad | Yes. I'll own it.
+L062 | Iqbal | And the forms through the bank, when can those go in?
+L063 | Saad | I need the letterhead letter from the office first. Say by next Friday, the 17th. Forms submitted.
+L064 | Iqbal | Okay, forms in by the 17th.
+L065 | Ali | Can I ask something about the bill itself? Will residents see their full history or just this month?
+L066 | Saad | Good question. I was thinking the last twelve months, but that depends on what data we get from them.
+L067 | Iqbal | Let's not decide that today. It depends on the data, so let's come back to it next week once Bilal's seen the files.
+L068 | Bilal | Speaking of the files, there's a problem.
+L069 | Iqbal | What is it?
+L070 | Bilal | They sent me three Excel sheets for Block C. One from the accounts office, one from the security office, and one that somebody made in 2019.
+L071 | Bilal | The 2019 one has a column called "Remarks", and it just says things like "sold, ask Butt sahib".
+L072 | Saad | So that can't be used as it is.
+L073 | Bilal | And the accounts sheet has the owner's name, but half these houses are rented. The tenant pays the bill, but the tenant isn't in the sheet at all.
+L074 | Iqbal | So who do we send the bill to?
+L075 | Bilal | That's exactly the problem. Some houses were sold and the old owner's name is still there. A few people appear three times, with three spellings of their name.
+L076 | Ali | Can't we just let residents fix their own details when they sign up?
+L077 | Bilal | We could, but then who checks them? Anyone could say they own house 214.
+L078 | Saad | Yeah, that's a security problem. The bill and the gate passes both hang off that record.
+L079 | Ali | Fair. Okay, scrap that.
+L080 | Bilal | So here's what I'd propose. One master list, one record per unit. Then the owner and the tenant are separate people linked to that unit.
+L081 | Bilal | If a tenant moves out, we just unlink them. The unit and the owner stay the same.
+L082 | Saad | That works for the database too. I can model it exactly like that.
+L083 | Iqbal | And sold houses? Where does the new owner come from?
+L084 | Bilal | For now I'll flag them. Anything that looks sold or unclear, I mark it, and we deal with it afterwards.
+L085 | Ali | How long will the clean-up take? Just for Block C.
+L086 | Bilal | Block C alone is about three hundred and fifty units. If I start today, um, I'd say the Friday after this one. The 17th.
+L087 | Iqbal | Okay, so that's agreed then. One master list, one record per unit, owners and tenants linked separately. Bilal owns it, Block C done by the 17th.
+L088 | Bilal | Yes. And step one is just merging the three sheets into the template.
+L089 | Saad | Can you send me the template once it's ready? I'll match the tables to it.
+L090 | Bilal | Sure. I'll merge all three into it, also by the 17th.
+L091 | Iqbal | Okay. The other apps. Ali, the guard tablet.
+L092 | Ali | Yes. The guard app is supposed to be dead simple. Open the camera, scan the QR, green tick or red cross.
+L093 | Saad | Who are the guards, actually? Did anyone talk to them?
+L094 | Ali | I did, a bit, when we visited. There were three at the Block C main gate. Lovely guys, but two of them told me straight away they can't read English.
+L095 | Bilal | Can they read Urdu?
+L096 | Ali | One reads Urdu fine. The other one, I'm not sure, he kind of laughed when I asked.
+L097 | Iqbal | So the screens can't really depend on reading at all.
+L098 | Ali | That's what I'm thinking. Big icons, colours, Urdu as the main label and English small underneath.
+L099 | Saad | Why not a fully Urdu app? Drop English completely.
+L100 | Ali | Because the office staff and the supervisors also use the tablet sometimes, and some of them prefer English. And for us, testing a fully Urdu app is very difficult.
+L101 | Bilal | Yeah, my Urdu reading is slow, so testing it would take me much longer.
+L102 | Saad | Fair enough.
+L103 | Iqbal | So icons first, Urdu first, English as the secondary label. Ali, that's yours?
+L104 | Ali | Yes, mine. I'd like the guard screens finished by the 8th of May, so the guards have time to try it before the 20th.
+L105 | Bilal | That works for testing too. I can test them the week after.
+L106 | Iqbal | Okay, done. The guard app is icon and Urdu first, Ali owns it, finished by the 8th of May.
+L107 | Ali | I'll do a rough prototype first. Just the icon set and the Urdu labels, so we can show the guards.
+L108 | Iqbal | When could you have that?
+L109 | Ali | Um, end of this week? No, sorry, I've got the Flutter upgrade stuff this week. Next Friday, the 17th.
+L110 | Iqbal | Fine. The prototype by the 17th.
+L111 | Bilal | We could perhaps also add a voice prompt. Like, the tablet says "valid" or "invalid" out loud in Urdu.
+L112 | Saad | At a gate with car horns and generators? Nobody will hear it.
+L113 | Ali | It's a nice idea though. Maybe later.
+L114 | Iqbal | Let's keep it on the ideas list and see.
+L115 | Saad | Can I quickly say where I am on the backend? Just so it's on record.
+L116 | Iqbal | Go ahead.
+L117 | Saad | So the project skeleton is up. Login, user accounts and the units table are done, and the admin portal login page works.
+L118 | Saad | Nothing fancy, but staff can log in and see an empty list of units.
+L119 | Saad | It'll be more useful once Bilal gives me data.
+L120 | Bilal | Understood.
+L121 | Ali | Actually, about the admin portal. Saad, have you thought about doing it in Flutter web? Then we could share the models and some screens with the apps.
+L122 | Saad | I thought about it for about five minutes. The portal is all tables, filters and exports. Flutter web is painful for that, and I'm already halfway in React.
+L123 | Ali | Yeah, okay. I just thought it might save us time.
+L124 | Saad | It might save you time, but it would cost me a week.
+L125 | Ali | Okay, fair point.
+L126 | Bilal | And where is all this hosted? Did we decide that?
+L127 | Saad | Right now it's on my usual cloud plan, the one I use for everything. Just a dev server.
+L128 | Bilal | Is that where it's going to live for real?
+L129 | Saad | Maybe. I don't know yet whether the society has any rules about where residents' data sits. Let's look at it properly once we know more.
+L130 | Iqbal | Agreed, not today.
+L131 | Ali | Sorry, I have a call. One second.
+L132 | Ali | Hello, I'm in a meeting, I'll call you back. Okay, thank you.
+L133 | Ali | Sorry about that.
+L134 | Iqbal | Okay, back to it. Visitor passes and privacy, because Mr. Tariq raised this one in his voice notes.
+L135 | Iqbal | Right now the guards write every visitor's full CNIC number in the register. Sometimes they photograph the card on their own phone.
+L136 | Bilal | On their personal phones? That's awful.
+L137 | Iqbal | Yes. And he wants the app to do the same thing, just digitally. Full CNIC, a photo of the visitor, everything.
+L138 | Saad | Hmm. I'm not comfortable keeping full CNIC numbers for thousands of visitors. If we ever get breached, that's a disaster.
+L139 | Bilal | And the visitors haven't agreed to any of it. Someone's maid or a delivery rider gets their face stored forever.
+L140 | Ali | But the guards do need something to identify people. Otherwise anyone could walk in with a screenshot of a QR code.
+L141 | Bilal | True.
+L142 | Saad | Okay, so how about this. We store only the last four digits of the CNIC. The guard checks the card matches and types in the last four.
+L143 | Saad | And if we take a photo, it's deleted automatically after thirty days.
+L144 | Iqbal | Why thirty?
+L145 | Saad | It's long enough that if something gets stolen, the office can still check who came in that month. After that there's no reason to keep it.
+L146 | Ali | What if the police come after two months and ask for the full CNIC?
+L147 | Saad | Then we'd have to say we don't have it. But honestly, if the police come, they can get it from NADRA.
+L148 | Iqbal | Will Mr. Tariq accept that, though?
+L149 | Bilal | I think he will if we explain it protects the residents too. Nobody wants their guests' CNICs leaking.
+L150 | Iqbal | Okay. I'm fine with that. Last four digits only, and photos deleted after thirty days.
+L151 | Bilal | Yeah, agreed.
+L152 | Ali | Makes sense.
+L153 | Iqbal | Saad, that's in the backend, so that's yours.
+L154 | Saad | Mine, yes. I'll build it that way from the start, so we never store the full number anywhere.
+L155 | Bilal | Can I bring up something that's been worrying me? Elderly residents.
+L156 | Iqbal | Go on.
+L157 | Bilal | My khala lives in a society like this. She's seventy-four, she has a basic phone, and she'll never install an app. Block C must have dozens of people like her.
+L158 | Ali | My grandfather is the same. He only makes phone calls.
+L159 | Saad | So what do they do? Just keep paying at the bank?
+L160 | Bilal | That's my question. For bills, maybe yes. But for gate passes and complaints, they'd be completely left out.
+L161 | Ali | Could their kids do it for them? Like, a son who lives abroad manages the account.
+L162 | Saad | Possibly. Or the society office does it for them somehow.
+L163 | Iqbal | I don't want to guess on this one. It changes the portal. Let's think about it this week and decide next Monday.
+L164 | Bilal | Okay, fair. Next Monday.
+L165 | Ali | Related thing. Notices. Right now the office sends notices on WhatsApp groups, one per block.
+L166 | Ali | We could maybe just keep the WhatsApp groups and have the app post there automatically.
+L167 | Saad | WhatsApp doesn't really let you post into groups automatically. Not without some dodgy workaround.
+L168 | Iqbal | And the whole point is that the app becomes the official channel.
+L169 | Ali | Yeah. It was just a thought.
+L170 | Iqbal | Okay. Design. Where are we with the designer?
+L171 | Ali | She sent wireframes for the resident app last week. Login, home, and the bill screen.
+L172 | Saad | Only three screens?
+L173 | Ali | Only three. Nothing yet for gate passes, complaints or notices. And nothing at all for the guard app or the portal.
+L174 | Bilal | And the wireframes are grey boxes. I can't test anything from grey boxes.
+L175 | Ali | To be fair, the login screen looks really nice. She's good, she's just slow.
+L176 | Saad | She's very slow. On the last project she disappeared for two weeks in the middle.
+L177 | Ali | There was an illness in her family, Saad.
+L178 | Saad | Okay, that's fair. But still, we can't build on three screens.
+L179 | Iqbal | I'll chase her. I'll call her rather than email, she answers calls.
+L180 | Ali | Can you ask for the gate pass screens first? That's what I need soonest.
+L181 | Iqbal | Yes. I'll push her for the full resident app screens, gate passes first. And I'll keep chasing until I get a date, say by next Wednesday, the 15th.
+L182 | Ali | Thank you.
+L183 | Bilal | What if she just doesn't deliver in time? Then what?
+L184 | Ali | Then I'd build from the wireframes with a default theme. It won't be pretty, but it'll work.
+L185 | Iqbal | Let's not go there yet. If she hasn't sent anything by next week, we'll talk about it then.
+L186 | Saad | Can we talk about Mr. Tariq for a second? How often does he expect updates from us?
+L187 | Iqbal | Constantly, if those voice notes are anything to go by.
+L188 | Iqbal | So I want to give him something regular, so he doesn't need to send voice notes every day.
+L189 | Iqbal | My idea is a short status email every Monday, right after this meeting. What we did, what's next, any risks.
+L190 | Saad | Yes, please. One email a week is much better than getting messages at eleven at night.
+L191 | Ali | Should we do a call with him instead? He seems like a phone person.
+L192 | Iqbal | A call with him takes an hour, trust me. Email first. If he wants a call, he'll ask.
+L193 | Bilal | Email is better for us anyway. Then there's a written record of what we told him.
+L194 | Saad | Agreed. Monday emails it is.
+L195 | Iqbal | Okay, so I'll send it every Monday after our meeting. That's on me.
+L196 | Iqbal | And this week I need to send him a proper email anyway, to confirm the scope and the 20th of May for Block C.
+L197 | Bilal | Before he sends another voice note asking about it.
+L198 | Iqbal | Exactly. I'll get that out by Wednesday.
+L199 | Ali | Should we tell him about the guards and the Urdu thing in that email too?
+L200 | Iqbal | Yes, I'll mention it. He'll actually like that. He complained the guards can't use the register properly either.
+L201 | Saad | Actually, while we're talking about him. If he's this excited, could we offer him all five blocks in August instead of September?
+L202 | Bilal | Why would we take that on?
+L203 | Saad | Hear me out. If Block C goes really smoothly and he agrees, we'd have all of August for the other four, and September billing would be calm.
+L204 | Iqbal | If Block C goes smoothly. Big if. Let's get through the pilot first, then talk about it.
+L205 | Ali | Yeah, I'm not promising anything about August right now.
+L206 | Bilal | Can I go back to testing for a minute? I need the tablets.
+L207 | Ali | Which tablets?
+L208 | Bilal | The guard tablets. The society is buying them, right? I need at least one to test on, the real model.
+L209 | Iqbal | Mr. Tariq said they're buying cheap Android tablets, but they haven't bought them yet.
+L210 | Bilal | Cheap as in how cheap? Because if it's two gigs of RAM, the camera scanning is going to crawl.
+L211 | Ali | Yeah, the QR scanner needs a decent camera. Autofocus at least.
+L212 | Saad | Maybe we should recommend a model to them? So they don't buy the cheapest thing available.
+L213 | Iqbal | Maybe. But they might already have a quote. Let's see what he says when he replies to my email.
+L214 | Bilal | Okay. Just please, not two gigs.
+L215 | Ali | Can I say something about signal too, while we're on gates? When I visited, my phone had one bar at the main gate.
+L216 | Saad | One bar of 4G?
+L217 | Ali | One bar of anything. The guard said the back gate is worse, there's literally nothing.
+L218 | Bilal | That's a problem if the app has to check a pass online.
+L219 | Saad | Does the society have Wi-Fi in the gate cabins?
+L220 | Ali | There's a router in the main gate cabin, but the guard said it goes off whenever there's load shedding.
+L221 | Iqbal | Okay, that's a real problem, but I don't want to solve it in five minutes. Ali, think about it, and we'll look at it properly next week.
+L222 | Ali | Yeah, I'll think about it. There are a few ways to handle it.
+L223 | Bilal | Sorry, I have to mention this before I forget. I need to leave about ten minutes early today, I have an appointment at four.
+L224 | Iqbal | That's fine. We're nearly done anyway. Let's do the recap before you go.
+L225 | Bilal | Thanks. Okay, let's do the recap quickly.
+L226 | Iqbal | Block C goes live on the 20th of May. That date is mine.
+L227 | Saad | Payments through 1Link are mine. Working in test by the end of the month, and the bank forms go in by the 17th.
+L228 | Bilal | Mine is the master list for Block C. One record per unit, owners and tenants linked. Done by the 17th, and the three sheets merged into the template by then too.
+L229 | Ali | The guard app, icons and Urdu first, finished by the 8th of May. And the icon and Urdu prototype by the 17th.
+L230 | Saad | And visitor privacy is mine too. Last four digits of the CNIC, photos deleted after thirty days.
+L231 | Iqbal | And I send Mr. Tariq the status email every Monday, plus the scope email by Wednesday. And I chase the designer, by next Wednesday.
+L232 | Bilal | And next week we come back to the elderly residents, the gate signal and the bill history.
+L233 | Iqbal | Yes, those three. Okay, Bilal, you can go.
+L234 | Bilal | Thanks. Bye, everyone.
+L235 | Ali | Bye.
+L236 | Saad | Bye, Bilal.
+L237 | Iqbal | Okay, so it's just us three. Anything else before we close?
+L238 | Ali | One small thing. Do we have a name for the guard app? The guards keep calling it "the machine".
+L239 | Saad | We could just keep that name.
+L240 | Iqbal | I can't put "the machine" in a status email. Let's not worry about names right now.
+L241 | Saad | Nothing else from me. I just want to start on the units table properly once the template comes.
+L242 | Ali | I'm good. I'll get back to the Flutter upgrade now.
+L243 | Iqbal | Okay. Thanks, everyone. Same time next Monday.
+L244 | Saad | Thanks. Bye.
+L245 | Ali | Bye, see you.

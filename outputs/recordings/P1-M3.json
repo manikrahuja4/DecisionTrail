@@ -1,0 +1,263 @@
+{
+ "meeting": "24895e78-37e6-4d2c-bdb4-3980746f8e13",
+ "answer_file": "recordings\\P1\\P1-M3.answer.json",
+ "summary": {
+  "decisions": 7,
+  "tasks": 14,
+  "dependencies": 0,
+  "review_items": 7,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 247,
+   "lines_yes": 123,
+   "unreadable": 0,
+   "spans": 11,
+   "review_spans": 0
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 16,
+   "kept": 14,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 222,
+   "candidates": 86,
+   "applied": 14,
+   "review_items": 7,
+   "task_links": 6,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L250",
+ "decisions": {
+  "saved": 7,
+  "right": 2,
+  "repeats": 0,
+  "precision": 0.286,
+  "answer_items": 6,
+  "found": 2,
+  "recall": 0.333,
+  "person_right": "0 of 2",
+  "missed": [
+   "P1-D15: Add iftar pre-ordering (customers schedule delivery for iftar time) to the pilot, led by Hamza with Bilal building the backend queue, by 2 March.",
+   "P1-D17: Launch the pilot on Monday 9 March, provided JazzCash is live and the beta goes well, with Ayesha owning the date.",
+   "P1-D18: Send the client a PKR 300,000 change request for iftar pre-ordering, owned by Ayesha, by Friday before the demo call.",
+   "P1-D19: Sana runs dashboard training sessions at all five pilot restaurants once the dashboard is finished, by Friday 6 March."
+  ],
+  "items": [
+   {
+    "line": 18,
+    "text": "JazzCash moves to the second of March.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 91,
+    "text": "Ayesha Siddiqui: Mapbox by the twenty-fifth.",
+    "person": "Unassigned",
+    "answer": "P1-D14",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 118,
+    "text": "cancel the iOS build",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 152,
+    "text": "ratings and reviews move to phase two",
+    "person": "Sana Javed",
+    "answer": "P1-D16",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 163,
+    "text": "I'll send Ayesha sahab a change request for iftar pre-ordering.",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 194,
+    "text": "Ayesha Siddiqui will own the date for the pilot launch on Monday the ninth of March.",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   },
+   {
+    "line": 246,
+    "text": "JazzCash moves to the second of March",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 14,
+  "right": 2,
+  "repeats": 2,
+  "precision": 0.143,
+  "answer_items": 3,
+  "found": 2,
+  "recall": 0.667,
+  "person_right": "0 of 2",
+  "missed": [
+   "P1-T11: Draft the iftar pre-ordering change request with scope, cost breakdown and descoped items for the team to check"
+  ],
+  "items": [
+   {
+    "line": 21,
+    "text": "The dashboard is due next week",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 74,
+    "text": "The launch date will be on Monday, the ninth of March",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   },
+   {
+    "line": 88,
+    "text": "Work out the technical details of the new feature",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   },
+   {
+    "line": 94,
+    "text": "Work on the interface design",
+    "person": "Unassigned",
+    "answer": "P1-T10",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 95,
+    "text": "Work on the backend",
+    "person": "Unassigned",
+    "answer": "P1-T10",
+    "result": "repeat"
+   },
+   {
+    "line": 127,
+    "text": "Be available for a call on Friday",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   },
+   {
+    "line": 140,
+    "text": "Lead the presentation on the new features",
+    "person": "Hamza Sheikh",
+    "result": "wrong"
+   },
+   {
+    "line": 157,
+    "text": "Work out which of the remaining tasks will be moved to phase two",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 163,
+    "text": "Send a change request to the client for iftar pre-ordering",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 172,
+    "text": "Write up the change request properly by Wednesday",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 190,
+    "text": "The team needs to decide on a launch date",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 214,
+    "text": "Training at all five restaurants is done by Friday, the sixth",
+    "person": "Unassigned",
+    "answer": "P1-T12",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 227,
+    "text": "Prepare a training guide for the managers",
+    "person": "Unassigned",
+    "answer": "P1-T12",
+    "result": "repeat"
+   },
+   {
+    "line": 240,
+    "text": "The team will have to find time for a privacy policy meeting",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 4,
+  "right": 1,
+  "repeats": 0,
+  "precision": 0.25,
+  "answer_items": 6,
+  "found": 1,
+  "recall": 0.167,
+  "person_right": "0 of 1",
+  "missed": [
+   "P1-D14: Replace Google Maps with Mapbox for address search and maps, with Hamza completing the switch by the 25th.",
+   "P1-D16: Move ratings and reviews out of the pilot and into phase two.",
+   "P1-D17: Launch the pilot on Monday 9 March, provided JazzCash is live and the beta goes well, with Ayesha owning the date.",
+   "P1-D18: Send the client a PKR 300,000 change request for iftar pre-ordering, owned by Ayesha, by Friday before the demo call.",
+   "P1-D19: Sana runs dashboard training sessions at all five pilot restaurants once the dashboard is finished, by Friday 6 March."
+  ],
+  "items": [
+   {
+    "line": 56,
+    "text": "Yes, she was the first one. I'll still have all twenty by Friday. And the beta's still on for next Monday, the twenty-third. Good. And the Urdu side? Okay, good news and bad news. The good news is I tested both Urdu fonts on staging, and Noto Nastaliq looks much better. It doesn't get cut off at the bottom. The other one was cutting off the lower part of the letters.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 130,
+    "text": "Scheduled orders. That's not small. On the app side, it's a time picker plus some rules. Which slots are allowed, the cut-off time, what happens if the restaurant is full. On the backend, it's a queue. Orders sit there and get released to the kitchen at the right time. And the restaurant has to see them coming. And it means new screens. Checkout changes, order status changes, the dashboard changes. I know. But it's Ramadan, and iftar is his biggest hour. If we say no, I think the pilot loses its",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 143,
+    "text": "If Mapbox is done by the twenty-fifth... then the second of March. That's tight but doable.",
+    "person": null,
+    "answer": "P1-D15",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 181,
+    "text": "Oh, that's actually nice. One tap, same order as yesterday.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "tentative"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "3 of 6"
+}

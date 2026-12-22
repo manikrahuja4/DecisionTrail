@@ -1,0 +1,170 @@
+[
+ {
+  "meeting": "EN2002b",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 1787,
+  "transcribe_seconds": 151,
+  "strict": {
+   "wer": 0.463,
+   "words": 6035,
+   "wrong": 867,
+   "missed": 1777,
+   "added": 150
+  },
+  "no_fillers": {
+   "wer": 0.446,
+   "words": 5781,
+   "wrong": 839,
+   "missed": 1573,
+   "added": 167
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 25,
+   "right": 0.781,
+   "sentences": 479,
+   "unlabelled": 0
+  }
+ },
+ {
+  "meeting": "TS3003a",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 1506,
+  "transcribe_seconds": 83,
+  "strict": {
+   "wer": 0.314,
+   "words": 2525,
+   "wrong": 213,
+   "missed": 419,
+   "added": 160
+  },
+  "no_fillers": {
+   "wer": 0.273,
+   "words": 2366,
+   "wrong": 209,
+   "missed": 271,
+   "added": 165
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 21,
+   "right": 0.867,
+   "sentences": 233,
+   "unlabelled": 0
+  }
+ },
+ {
+  "meeting": "ES2004c",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 2334,
+  "transcribe_seconds": 163,
+  "strict": {
+   "wer": 0.282,
+   "words": 7023,
+   "wrong": 506,
+   "missed": 1397,
+   "added": 78
+  },
+  "no_fillers": {
+   "wer": 0.257,
+   "words": 6735,
+   "wrong": 508,
+   "missed": 1131,
+   "added": 89
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 33,
+   "right": 0.914,
+   "sentences": 478,
+   "unlabelled": 0
+  }
+ },
+ {
+  "meeting": "ES2004b",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 2345,
+  "transcribe_seconds": 156,
+  "strict": {
+   "wer": 0.301,
+   "words": 6831,
+   "wrong": 647,
+   "missed": 1349,
+   "added": 60
+  },
+  "no_fillers": {
+   "wer": 0.272,
+   "words": 6462,
+   "wrong": 637,
+   "missed": 1032,
+   "added": 87
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 31,
+   "right": 0.93,
+   "sentences": 429,
+   "unlabelled": 0
+  }
+ },
+ {
+  "meeting": "TS3003b",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 2210,
+  "transcribe_seconds": 133,
+  "strict": {
+   "wer": 0.269,
+   "words": 4852,
+   "wrong": 337,
+   "missed": 895,
+   "added": 72
+  },
+  "no_fillers": {
+   "wer": 0.21,
+   "words": 4444,
+   "wrong": 329,
+   "missed": 516,
+   "added": 89
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 30,
+   "right": 0.861,
+   "sentences": 373,
+   "unlabelled": 0
+  }
+ },
+ {
+  "meeting": "IS1009a",
+  "model": "base.en",
+  "device": "cpu int8",
+  "audio_seconds": 839,
+  "transcribe_seconds": 51,
+  "strict": {
+   "wer": 0.309,
+   "words": 2015,
+   "wrong": 121,
+   "missed": 476,
+   "added": 25
+  },
+  "no_fillers": {
+   "wer": 0.269,
+   "words": 1884,
+   "wrong": 123,
+   "missed": 356,
+   "added": 28
+  },
+  "speakers": {
+   "count_given": 4,
+   "seconds": 11,
+   "right": 0.896,
+   "sentences": 134,
+   "unlabelled": 0
+  }
+ }
+]

@@ -1,0 +1,263 @@
+{
+  "series_id": "P3",
+  "meeting_id": "P3-M4",
+  "meeting_number": 4,
+  "title": "Verified units at launch, Eid vendor passes, guard training and go-live risk",
+  "meeting_date": "2026-04-27",
+  "participants": [
+    {
+      "name": "Iqbal",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Saad",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Ali",
+      "role": "Flutter Developer"
+    },
+    {
+      "name": "Bilal",
+      "role": "QA and Data Migration"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P3-D18",
+      "text": "Add multi-day gate passes, valid for at most ten days, for qurbani animal vendors and butchers during the Eid week, scanned offline at the gate.",
+      "evidence_lines": ["L110", "L111", "L118", "L120", "L121", "L122", "L124", "L125", "L205"],
+      "owner": "Ali",
+      "deadline": "2026-05-15",
+      "deadline_text": "Friday the 15th of May",
+      "reason": "Vendors and butchers come repeatedly over several days, residents won't create a new pass each morning, and most vehicles use the back gate, which has no signal.",
+      "depends_on": ["P3-D7"]
+    },
+    {
+      "id": "P3-D19",
+      "text": "The Block C committee's request for its own dashboard is deferred to the September phase and left out of the pilot.",
+      "evidence_lines": ["L092", "L095", "L096", "L097", "L098", "L206"],
+      "owner": "Iqbal",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "It is at least a week of work the team doesn't have, and what the committee may see needs more thought.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D20",
+      "text": "At launch, only Block C units with verified records are onboarded, and the remaining 38 units are invited once the office verifies them.",
+      "evidence_lines": ["L025", "L027", "L031", "L032", "L033", "L034", "L203"],
+      "owner": "Bilal",
+      "deadline": "2026-05-20",
+      "deadline_text": "for the 20th of May",
+      "reason": "With a wrong owner on record, the wrong person could see the bill and create gate passes for the house.",
+      "depends_on": ["P3-D10"]
+    },
+    {
+      "id": "P3-D21",
+      "text": "Train the guards at the Block C gate on 18 May, two days before go-live, in Urdu and with a laminated instruction card.",
+      "evidence_lines": ["L142", "L143", "L145", "L147", "L153", "L154", "L155", "L206"],
+      "owner": "Iqbal",
+      "deadline": "2026-05-18",
+      "deadline_text": "Monday the 18th of May",
+      "reason": "Most of the eight guards haven't seen the app, and training too early would be forgotten.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D22",
+      "text": "The designer finishes only the resident app screens, and the admin portal is built from a ready-made component library.",
+      "evidence_lines": ["L166", "L167", "L168", "L169", "L170", "L204"],
+      "owner": "none",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "The designer could only start on the portal in the second week of May, too late for the freeze, and a library is already clean and tested.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P3-D1",
+      "new_status": "At Risk",
+      "evidence_lines": ["L076", "L080", "L081", "L085", "L202"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The payment change, the late designer, the assisted mode delay and Bilal's leave leave no buffer, but 20 May is kept for now."
+    },
+    {
+      "decision_id": "P3-D3",
+      "new_status": "Completed",
+      "evidence_lines": ["L016", "L017", "L018", "L203"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "All three sheets are merged into the Block C master list, apart from 38 units marked unverified."
+    },
+    {
+      "decision_id": "P3-D4",
+      "new_status": "Completed",
+      "evidence_lines": ["L135", "L137", "L138"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The Urdu-first guard screens are finished ahead of the 8 May deadline."
+    },
+    {
+      "decision_id": "P3-D8",
+      "new_status": "Delayed",
+      "evidence_lines": ["L060", "L062", "L067", "L204"],
+      "new_deadline": "2026-05-19",
+      "superseded_by": null,
+      "explanation": "Saad started late because of the challan work, so the assisted mode moves to 19 May."
+    },
+    {
+      "decision_id": "P3-D10",
+      "new_status": "Completed",
+      "evidence_lines": ["L006", "L008"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The society office returned the full transfer register check on Friday."
+    },
+    {
+      "decision_id": "P3-D11",
+      "new_status": "Active",
+      "evidence_lines": ["L184", "L185", "L186"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The parallel June bills can be prepared now that the master list is done, but they still need the final challan format."
+    },
+    {
+      "decision_id": "P3-D14",
+      "new_status": "Completed",
+      "evidence_lines": ["L039", "L041", "L043"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Mr. Tariq approved the bill payer rule in writing on 24 April."
+    },
+    {
+      "decision_id": "P3-D15",
+      "new_status": "Active",
+      "evidence_lines": ["L177", "L179", "L180"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Both SMS quotes are in, and the budget is waiting for Mr. Tariq's approval."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P3-T13",
+      "title": "Build the multi-day vendor pass type",
+      "assignee": "Ali",
+      "due": "2026-05-12",
+      "decision_id": "P3-D18",
+      "evidence_lines": ["L122", "L124", "L205"]
+    },
+    {
+      "id": "P3-T14",
+      "title": "Design the laminated Urdu instruction card for the guards",
+      "assignee": "Ali",
+      "due": "2026-05-15",
+      "decision_id": "P3-D21",
+      "evidence_lines": ["L156", "L157", "L205"]
+    },
+    {
+      "id": "P3-T15",
+      "title": "Prepare the invitation messages for the verified Block C units",
+      "assignee": "Bilal",
+      "due": "2026-05-19",
+      "decision_id": "P3-D20",
+      "evidence_lines": ["L036", "L037", "L038", "L203"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P3-T1",
+      "new_status": "Completed",
+      "evidence_lines": ["L016"]
+    },
+    {
+      "task_id": "P3-T6",
+      "new_status": "In Progress",
+      "evidence_lines": ["L129", "L131", "L133"]
+    },
+    {
+      "task_id": "P3-T8",
+      "new_status": "In Progress",
+      "evidence_lines": ["L060"]
+    },
+    {
+      "task_id": "P3-T10",
+      "new_status": "In Progress",
+      "evidence_lines": ["L048", "L050", "L204"]
+    },
+    {
+      "task_id": "P3-T11",
+      "new_status": "In Progress",
+      "evidence_lines": ["L193", "L195"]
+    },
+    {
+      "task_id": "P3-T12",
+      "new_status": "Completed",
+      "evidence_lines": ["L177", "L179"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L022", "L023", "L024"],
+      "type": "rejected",
+      "note": "Letting the unverified units in and fixing records later is suggested and rejected as a security problem."
+    },
+    {
+      "lines": ["L070", "L071"],
+      "type": "hypothetical",
+      "note": "The office writing things down is only what could happen if the assisted mode is late."
+    },
+    {
+      "lines": ["L082", "L083"],
+      "type": "hypothetical",
+      "note": "A date after Eid is discussed only as what would happen if they had to move."
+    },
+    {
+      "lines": ["L091"],
+      "type": "opinion",
+      "note": "Bilal's view that payment lists are sensitive."
+    },
+    {
+      "lines": ["L093", "L094"],
+      "type": "tentative",
+      "note": "A monthly PDF for the committee is a maybe that Iqbal would have to ask about."
+    },
+    {
+      "lines": ["L099"],
+      "type": "opinion",
+      "note": "Ali expects the committee to be unhappy. Nothing is decided."
+    },
+    {
+      "lines": ["L112", "L113"],
+      "type": "question",
+      "note": "Whether a pass can be shared is asked and answered with how it already works."
+    },
+    {
+      "lines": ["L126", "L127"],
+      "type": "rejected",
+      "note": "Charging vendors an entry fee in the app is suggested and turned down."
+    },
+    {
+      "lines": ["L158", "L159"],
+      "type": "rejected",
+      "note": "A bonus for the guards is suggested and left as the society's matter."
+    },
+    {
+      "lines": ["L163"],
+      "type": "status_report",
+      "note": "Iqbal reports when the designer could start on the portal."
+    },
+    {
+      "lines": ["L174", "L175", "L176"],
+      "type": "rejected",
+      "note": "Matching the resident app to the same library is suggested and turned down."
+    },
+    {
+      "lines": ["L199", "L200", "L201"],
+      "type": "postponed",
+      "note": "How many months of bill history to show is left until the June bills are compared."
+    }
+  ]
+}

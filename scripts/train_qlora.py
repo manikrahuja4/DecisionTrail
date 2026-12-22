@@ -64,13 +64,36 @@ def encode(tokenizer, row, max_len):
     return torch.tensor(ids), torch.tensor(labels)
 
 
-# Answers start '{"decisions":' and the next token is ' []' (nothing to extract)
-# or ' [{"' (at least one decision). That single token decides recall.
-BRANCH_INDEX = 4
+# Each job has one token that decides the answer: ' []' or ' [{"' after '{"decisions":' or '{"tasks":'
+# (anything to extract?), and 'true' or 'false' after '{"settled":'. Data from scripts/build_focused_data.py
+# names its job; older extraction data has no "job" field and is the "extract" job.
+JOB_ANSWERS = {"extract": ('{"decisions": []}', '{"decisions": [{"text": "x"}]}'),
+               "tasks": ('{"tasks": []}', '{"tasks": [{"evidence_segment_id": 1}]}'),
+               "decisions": ('{"settled": false}', '{"settled": true}')}
 
 
-def answer_loss(model, ids, labels):
+def job_of(row):
+    return row.get("job", "extract")
+
+
+def is_positive(row):
+    """True when the target answer contains a decision or task, or says the choice was settled."""
+    return bool(next(iter(json.loads(row["completion"]).values())))
+
+
+def branch_indexes(tokenizer):
+    """Position of the first answer token that differs between an empty/false and a filled/true answer."""
+    result = {}
+    for job, answers in JOB_ANSWERS.items():
+        no, yes = (tokenizer(text, add_special_tokens=False)["input_ids"] for text in answers)
+        result[job] = next(i for i, (a, b) in enumerate(zip(no, yes)) if a != b)
+    return result
+
+
+def answer_loss(model, ids, labels, branch, branch_weight=1.0):
     """Summed cross-entropy over answer tokens, plus whether the branch token is right.
+
+    ``branch`` is the branch token's position in the answer; ``branch_weight`` multiplies its loss.
 
     Logits are computed only for answer positions (``logits_to_keep``): a
     151k-vocabulary logit tensor for every prompt token does not fit next to
@@ -80,17 +103,59 @@ def answer_loss(model, ids, labels):
     the model to always answer "no decisions" (observed in the first run).
     """
     answer = int((labels != -100).sum())
-    with torch.autocast("cuda", dtype=torch.float16):
-        logits = model(input_ids=ids[None].cuda(), logits_to_keep=answer + 1).logits[0, :-1].float()
-    targets = ids[-answer:].cuda()
-    loss = torch.nn.functional.cross_entropy(logits, targets, reduction="sum")
-    branch_ok = bool(logits[BRANCH_INDEX].argmax() == targets[BRANCH_INDEX]) if answer > BRANCH_INDEX else None
+    device = next(model.parameters()).device
+    with torch.autocast("cuda", dtype=torch.float16, enabled=device.type == "cuda"):
+        logits = model(input_ids=ids[None].to(device), logits_to_keep=answer + 1).logits[0, :-1].float()
+    targets = ids[-answer:].to(device)
+    losses = torch.nn.functional.cross_entropy(logits, targets, reduction="none")
+    loss = losses.sum() + (branch_weight - 1) * losses[branch]
+    branch_ok = bool(logits[branch].argmax() == targets[branch])
     return loss, answer, branch_ok
 
 
 def load_rows(split, limit=None):
     rows = [json.loads(line) for line in (DATA_DIR / f"{split}.jsonl").read_text(encoding="utf-8").splitlines()]
     return rows[:limit] if limit else rows
+
+
+def validation_sample(rows):
+    """Per job: every example with a positive answer plus an equal number without."""
+    sample, rng = [], random.Random(1)
+    for job in sorted({job_of(r) for r in rows}):
+        positives = [r for r in rows if job_of(r) == job and is_positive(r)]
+        negatives = [r for r in rows if job_of(r) == job and not is_positive(r)]
+        sample += positives + rng.sample(negatives, min(len(negatives), len(positives)))
+    return sample
+
+
+def encode_all(tokenizer, rows, max_len):
+    """Encode rows, refusing any whose answer would be cut off: the model would learn broken JSON."""
+    encoded = [encode(tokenizer, row, 10**6) for row in rows]
+    too_long = sum(len(ids) > max_len for ids, _ in encoded)
+    if too_long:
+        raise SystemExit(f"{too_long} examples are longer than --max-len {max_len} tokens.")
+    return encoded
+
+
+def evaluate(model, data, rows, branches):
+    """Token-level validation loss, and branch accuracy per job with / without a positive answer."""
+    model.eval()
+    total = tokens = 0
+    branch = {}
+    with torch.no_grad():
+        for (ids, labels), row in zip(data, rows):
+            loss, count, ok = answer_loss(model, ids, labels, branches[job_of(row)])
+            total += loss.item()
+            tokens += count
+            cell = branch.setdefault(job_of(row), {True: [0, 0], False: [0, 0]})[is_positive(row)]
+            cell[0] += ok
+            cell[1] += 1
+    model.train()
+    result = {"val_loss": round(total / max(tokens, 1), 4)}
+    for job, cells in branch.items():
+        result[job] = {"right_when_yes": round(cells[True][0] / max(cells[True][1], 1), 3),
+                       "right_when_no": round(cells[False][0] / max(cells[False][1], 1), 3)}
+    return result
 
 
 def train(args):
@@ -113,12 +178,10 @@ def train(args):
 
     train_rows = load_rows("train", args.limit)
     val_rows = load_rows("validation", args.limit)
-    # Validation loss on chunks that contain decisions plus an equal number without.
-    positives = [r for r in val_rows if json.loads(r["completion"])["decisions"]]
-    negatives = [r for r in val_rows if not json.loads(r["completion"])["decisions"]]
-    val_rows = positives + random.Random(1).sample(negatives, min(len(negatives), len(positives)))
-    train_data = [encode(tokenizer, row, args.max_len) for row in train_rows]
-    val_data = [encode(tokenizer, row, args.max_len) for row in val_rows]
+    val_rows = validation_sample(val_rows)
+    train_data = encode_all(tokenizer, train_rows, args.max_len)
+    val_data = encode_all(tokenizer, val_rows, args.max_len)
+    branches = branch_indexes(tokenizer)
 
     mean_tokens = sum(int((labels != -100).sum()) for _, labels in train_data) / len(train_data)
     optimizer = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=args.lr)
@@ -127,24 +190,6 @@ def train(args):
     scaler = torch.amp.GradScaler("cuda")
     log = []
 
-    def evaluate():
-        """Token-level validation loss and branch accuracy on chunks with / without decisions."""
-        model.eval()
-        total = tokens = 0
-        branch = {True: [0, 0], False: [0, 0]}
-        with torch.no_grad():
-            for (ids, labels), row in zip(val_data, val_rows):
-                loss, count, ok = answer_loss(model, ids, labels)
-                total += loss.item()
-                tokens += count
-                positive = bool(json.loads(row["completion"])["decisions"])
-                branch[positive][0] += bool(ok)
-                branch[positive][1] += 1
-        model.train()
-        return {"val_loss": round(total / max(tokens, 1), 4),
-                "branch_acc_with_decisions": round(branch[True][0] / max(branch[True][1], 1), 3),
-                "branch_acc_without": round(branch[False][0] / max(branch[False][1], 1), 3)}
-
     rng = random.Random(7)
     model.train()
     step, started = 0, time.time()
@@ -152,7 +197,7 @@ def train(args):
     for _ in range(args.skip_steps):
         scheduler.step()
     print(f"train={len(train_data)} val={len(val_data)} optimizer steps={steps}", flush=True)
-    log.append({"epoch": 0, **evaluate()})
+    log.append({"epoch": 0, **evaluate(model, val_data, val_rows, branches)})
     print(log[-1], flush=True)
     for epoch in range(1, args.epochs + 1):
         order = list(range(len(train_data)))
@@ -162,8 +207,8 @@ def train(args):
             if (epoch - 1) * math.ceil(len(order) / args.accum) + math.ceil(index / args.accum) <= args.skip_steps:
                 continue  # already trained before the checkpoint we resumed from
             ids, labels = train_data[item]
-            loss_sum, count, _ = answer_loss(model, ids, labels)
-            # Every answer token has the same weight across the accumulation batch.
+            loss_sum, count, _ = answer_loss(model, ids, labels, branches[job_of(train_rows[item])], args.branch_weight)
+            # Every answer token (but the branch token, see --branch-weight) has the same weight.
             loss = loss_sum / (mean_tokens * args.accum)
             scaler.scale(loss).backward()
             running += loss_sum.item() / count
@@ -184,7 +229,7 @@ def train(args):
                     # A crash or reboot now costs at most save_every steps (run 2 lost everything).
                     model.save_pretrained(ADAPTER_DIR / "last")
                     (ADAPTER_DIR / "last" / "step.txt").write_text(str(step + args.skip_steps))
-        log.append({"epoch": epoch, **evaluate(), "seconds": round(time.time() - started)})
+        log.append({"epoch": epoch, **evaluate(model, val_data, val_rows, branches), "seconds": round(time.time() - started)})
         print(log[-1], flush=True)
         model.save_pretrained(ADAPTER_DIR)
         model.save_pretrained(ADAPTER_DIR / f"epoch{epoch}")
@@ -212,6 +257,8 @@ def main():
     parser.add_argument("--rank", type=int, default=16)
     parser.add_argument("--accum", type=int, default=8)
     parser.add_argument("--max-len", type=int, default=2048)
+    parser.add_argument("--branch-weight", type=float, default=1.0,
+                        help="Weight of the one token that decides yes/no or empty/filled (1 = like any other token)")
     parser.add_argument("--limit", type=int, default=None, help="Use only the first N rows (smoke test)")
     parser.add_argument("--merge", action="store_true")
     parser.add_argument("--adapter", default="", help="With --merge: adapter folder to merge (default: the run's final adapter)")

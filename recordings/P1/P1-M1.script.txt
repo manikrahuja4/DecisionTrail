@@ -1,296 +1,271 @@
 L001 | Ayesha | Okay, let's start. Is everyone here?
-L002 | Bilal | Hamza's joining in a minute, he's parking. He messaged from downstairs.
-L003 | Sana | Parking in this building at ten in the morning is a full-time job, honestly.
-L004 | Ayesha | Tell me about it. I came on Shahrah-e-Faisal and it took me fifty minutes.
-L005 | Bilal | Fifty? You got lucky. A container was stuck near Nursery when I came through.
-L006 | Sana | I just leave home at seven-thirty now. I sit in the café downstairs and have chai until nine.
-L007 | Ayesha | That's actually smart. Okay, did anyone print the client brief, or is everyone on laptops?
-L008 | Sana | Laptop. I've got the PDF open.
-L009 | Bilal | Same. Um, it's twelve pages and about four of them are photos of biryani.
-L010 | Sana | Those are the best four pages.
-L011 | Ayesha | Ha. Okay, let's give Hamza one more minute and then we'll go.
-L012 | Bilal | Did you guys feel how cold it got last night? My mother took out the razai.
-L013 | Sana | Karachi cold is fifteen degrees and everyone acts like it's Murree.
-L014 | Bilal | Fifteen is cold! Our houses aren't built for it.
-L015 | Hamza | Sorry, sorry, I'm here. The guard made me move my car twice.
-L016 | Ayesha | No worries, we haven't started. Grab a seat.
-L017 | Hamza | Did I miss anything?
-L018 | Sana | Just Bilal complaining about the weather.
-L019 | Hamza | Classic.
-L020 | Ayesha | Okay, so, welcome to the kickoff for the Karachi Bites project. Quick background first, then we'll go through the big technical choices.
-L021 | Ayesha | The contract was signed last Thursday, and the twenty percent advance was paid on Friday. So we're officially live.
-L022 | Bilal | Nice, that was fast. Usually clients sit on the advance for a month.
-L023 | Ayesha | Yeah, Qureshi sahab is quite organised, I'll give him that. The total budget is four point five million rupees, fixed price.
-L024 | Hamza | Fixed price. So every extra feature they think of comes out of our pocket.
-L025 | Ayesha | Unless we do a proper change request, yes. So I'm going to be strict about scope.
-L026 | Sana | Can you remind us what's actually in scope? The brief is, um, a bit all over the place.
-L027 | Ayesha | Sure. A customer app to browse restaurants, order and pay. A way for restaurants to see incoming orders. And a backend that ties it together.
-L028 | Ayesha | The riders are the restaurants' own delivery boys for now, so there's no separate rider app in phase one.
-L029 | Hamza | Honestly, the brief reads like they wrote it on WhatsApp at midnight. Half the requirements contradict the other half.
-L030 | Sana | Page seven says "simple like Foodpanda" and page nine says "with loyalty points, wallet and referrals". So, yeah.
-L031 | Ayesha | I know, I know. I've told him those extras are phase two. He's fine with that, at least verbally.
-L032 | Bilal | Verbally.
-L033 | Ayesha | I'll get it in an email. Okay, first big one: platform. Hamza, you had thoughts.
-L034 | Hamza | Yeah. My suggestion is Flutter. One codebase for Android and iOS, and I've shipped two Flutter apps already, so I'm fast in it.
-L035 | Bilal | I mean, I'm not against it, but should we maybe just go native Android? Kotlin? Ninety percent of their customers are on Android anyway.
-L036 | Hamza | Native Android means if they want iOS later, we write everything again from zero.
-L037 | Bilal | But do they want iOS?
-L038 | Sana | Some of the DHA customers will definitely be on iPhones. That's kind of their crowd.
-L039 | Hamza | Exactly. And Flutter performance is fine for a food app. It's lists, images and a checkout, it's not a game.
-L040 | Bilal | Okay, fair. I just remember the last Flutter project had that issue with the map plugin crashing.
-L041 | Hamza | That was an old plugin version. It's been fixed for about two years.
-L042 | Ayesha | So Bilal, are you pushing for native or just raising it?
-L043 | Bilal | Just raising it. Native's off the table, I'm not going to die on that hill.
-L044 | Sana | But we're not doing both app stores on day one, right? That's double the testing for me.
-L045 | Hamza | No, no. Android first for the pilot. iOS after, once things are stable.
-L046 | Ayesha | Okay, let me say it back. We build in Flutter, one codebase, and the pilot goes out on Android only. iOS comes later.
-L047 | Bilal | Yeah, agreed.
-L048 | Sana | Agreed.
-L049 | Ayesha | Hamza, that's yours then. You own the app side.
-L050 | Hamza | Yep, I'll own it.
-L051 | Sana | And what if the client insists on iOS for the pilot?
-L052 | Hamza | If he insists, we'd need an Apple developer account in the company's name, with all their documents. That could take weeks.
-L053 | Ayesha | Let's not borrow trouble. He hasn't asked. If he does, I'll come back to you.
-L054 | Bilal | Can I just say, I'm glad we're not doing a rider app. Live tracking would kill us.
-L055 | Sana | Actually, I was going to ask about that. Shouldn't we at least have a basic rider screen? Even just "picked up" and "delivered" buttons?
-L056 | Hamza | That's a whole second app, though. Or a whole second role inside this app.
-L057 | Ayesha | I'd rather not, not for the pilot. The restaurant can mark it delivered from their side.
-L058 | Sana | Okay. I'll park it. It was just an idea.
-L059 | Ayesha | It's a good idea for phase two. Write it down somewhere.
-L060 | Sana | Already in my notes.
-L061 | Ayesha | Okay, next. Hosting. Bilal, this is your area.
-L062 | Bilal | Right. So I looked at three options: AWS, a local data centre here in Karachi, and Firebase for everything.
-L063 | Hamza | Firebase for everything would be so easy for me, though.
-L064 | Bilal | Easy for you, expensive for Ayesha. Once you have thousands of orders, the database reads add up fast. And we lose proper SQL for reports.
-L065 | Ayesha | So Firebase for everything is out?
-L066 | Bilal | For the backend, yes, it's out. Too expensive at scale.
-L067 | Sana | What about the local data centre? Isn't it better to keep the data in Pakistan?
-L068 | Bilal | In theory, yes. But the one I called quoted almost a lakh a month for a decent server, and their support basically works nine to five.
-L069 | Hamza | Nine to five, for a food app that peaks at dinner and midnight. Great.
-L070 | Bilal | Exactly. And last year they had a two-day outage during the rains.
-L071 | Ayesha | Okay, so what's your recommendation?
-L072 | Bilal | AWS, the Mumbai region. Latency to Karachi is around forty, fifty milliseconds, which is fine. And we only pay for what we use.
-L073 | Sana | Mumbai? Is that going to bother a Pakistani client?
-L074 | Bilal | It's just an AWS data centre. Plenty of Pakistani companies run there. Bahrain is the other option, but it's slower and costs more for us.
-L075 | Ayesha | What's the monthly cost going to look like?
-L076 | Bilal | For the pilot, maybe forty to fifty thousand rupees with the database and a small server. Depends on the dollar rate, of course.
-L077 | Ayesha | Of course. Okay, I want a hard ceiling on this. The hosting line in the budget is sixty thousand a month.
-L078 | Hamza | So we just set a billing alarm at sixty.
-L079 | Bilal | I'll set alarms at forty-five and at sixty.
-L080 | Ayesha | Good. So it's AWS Mumbai, capped at sixty thousand rupees a month. Bilal, it's yours.
-L081 | Sana | Makes sense.
-L082 | Bilal | Yeah, I'm good with that.
-L083 | Ayesha | When can we have a staging environment? Something Sana can actually test on.
-L084 | Bilal | Um, give me till next Friday. Sorry, no, the Friday after. The thirteenth.
-L085 | Hamza | That's tight but okay. I can point the app at mock data until then.
-L086 | Ayesha | Fine. Staging live by the thirteenth.
-L087 | Sana | Wait, so who's actually setting up the database and the CI and all that?
-L088 | Bilal | Me. The VPC, the Postgres database and the CI pipeline. Same date, the thirteenth.
-L089 | Ayesha | Okay, noted. That's your first task.
-L090 | Bilal | I'm writing it down so I can't pretend I didn't hear it.
-L091 | Hamza | Oh, while we're on infra, we could perhaps try serverless for the API? Lambda? It scales by itself.
-L092 | Bilal | We could, but cold starts are annoying and debugging is painful. Maybe after the pilot.
-L093 | Ayesha | Yeah, not now. Hamza, when can you have the Flutter project actually set up?
-L094 | Hamza | The project skeleton, navigation and the Android build in CI... next Wednesday. The eleventh.
-L095 | Ayesha | Okay, the eleventh for the skeleton.
-L096 | Sana | Can you share the build with me as soon as it installs? Even if it's just a blank screen.
-L097 | Hamza | A blank screen with the logo, I promise.
-L098 | Ayesha | Ha. Okay. Let's do payments next, because I think this is the one that can bite us.
-L099 | Bilal | It will bite us. Payments in Pakistan always bite.
-L100 | Ayesha | So cash on delivery is obviously a must. Most of their current orders are cash, taken on the phone.
-L101 | Sana | Their phone ordering is chaos, by the way. I called one branch as a test and they put me on hold for six minutes.
-L102 | Hamza | That's the whole reason they want an app.
-L103 | Ayesha | Right. So for online payment, the client mentioned JazzCash and Easypaisa. Bilal?
-L104 | Bilal | I'd say pick one for the pilot. JazzCash has a cleaner API and their sandbox actually works. Easypaisa's docs are, um, an adventure.
-L105 | Sana | Are we doing Easypaisa at all, though? A lot of people I know only have Easypaisa.
-L106 | Bilal | Eventually, probably. But not at the same time.
-L107 | Ayesha | Let's decide on Easypaisa once JazzCash is working. No point arguing about it today.
-L108 | Hamza | What about cards? Like, a normal Visa debit card?
-L109 | Bilal | JazzCash's gateway takes cards too, through their hosted page. So we kind of get cards for free.
-L110 | Hamza | Oh, nice. Okay then, JazzCash makes sense.
-L111 | Ayesha | So online payments go through JazzCash, plus cash on delivery. Bilal owns the integration.
-L112 | Sana | Yeah, makes sense.
-L113 | Bilal | The one thing is the merchant account. JazzCash has to approve the client as a merchant, and that takes time.
-L114 | Ayesha | How much time?
-L115 | Bilal | They say two weeks. In reality, who knows. So I want to submit the application this week.
-L116 | Ayesha | Okay, get it in by Friday.
-L117 | Bilal | By Friday, yes. I'll need some documents from the client, though.
-L118 | Ayesha | Send me the list and I'll forward it to Qureshi sahab today.
-L119 | Hamza | And when do you think the integration itself will be done?
-L120 | Bilal | If the sandbox behaves, by the twentieth. That's my target.
-L121 | Ayesha | Okay, the twentieth for the integration. I'll put that on the plan.
-L122 | Hamza | And on the app side, I'll just build the payment screens against the sandbox.
-L123 | Bilal | Yeah, I'll send you the sandbox keys once I have them.
-L124 | Sana | On checkout, do we show cash first or JazzCash first?
-L125 | Hamza | That's a design question. That's literally your job.
-L126 | Sana | I know, I'm asking what the client prefers.
-L127 | Ayesha | He'd probably want online first, because he hates handling cash. But let's see what the wireframes look like.
-L128 | Ayesha | Sorry, one second, Qureshi sahab is calling. I have to take this.
-L129 | Bilal | Go, go.
-L130 | Ayesha | Hello, Qureshi sahab, assalam o alaikum. Yes, we're in the kickoff right now. Can I call you back in... oh, okay, one minute.
-L131 | Ayesha | Guys, sorry, keep talking, I'll be right back.
-L132 | Hamza | Five hundred rupees says he wants something new added.
-L133 | Bilal | I'm not taking that bet.
-L134 | Sana | Did anyone eat breakfast? I'm starving and it's not even eleven.
-L135 | Hamza | There's halwa puri in the kitchen. Someone's mother sent it for the whole floor.
-L136 | Sana | Wait, seriously? Whose mother?
-L137 | Hamza | I think the accounts guy's. Saad? His sister got engaged on Saturday.
-L138 | Bilal | Mubarak to Saad's sister. I'm getting a plate after this.
-L139 | Sana | Speaking of weddings, I've got three in February. Three. I have nothing to wear.
-L140 | Bilal | Wedding season and a project kickoff in the same month. Good luck.
-L141 | Sana | And my cousin's is in early March, so I'll need a few days off then too. Just warning you.
-L142 | Hamza | Tell Ayesha early. She'll put it in the plan with a red box around it.
-L143 | Ayesha | Okay, I'm back. Sorry about that. Hamza, you'll be happy to hear it wasn't a new feature.
-L144 | Hamza | Damn. Well, nobody took the bet anyway.
-L145 | Ayesha | But it's related. He's asking if all twelve restaurants can go live in the pilot.
-L146 | Bilal | All twelve? In five weeks?
-L147 | Ayesha | That's what I said. Well, more politely.
-L148 | Sana | Twelve restaurants means twelve menus to enter, twelve sets of staff to train, and twelve kitchens to call when something breaks.
-L149 | Hamza | And twelve delivery areas. Some of their branches are in Gulshan and North Nazimabad. That's practically a different city.
-L150 | Ayesha | Right. So my proposal is we pilot with five, all in Clifton and DHA. They're close together, easier to support, and that's where the online-ordering crowd is.
-L151 | Bilal | Five sounds right. We can drive to any of them in fifteen minutes if a tablet dies.
-L152 | Sana | Are they even using tablets? Or printers?
-L153 | Ayesha | Tablets, he said. They already have some from their old till system.
-L154 | Hamza | Okay, so five in Clifton and DHA. I'm fully on board, that's way more realistic.
-L155 | Sana | Same. Five.
-L156 | Ayesha | Good. Then I'll own this with the client. I need him to confirm exactly which five by next Monday, so we can go over it here.
-L157 | Bilal | And if the pilot goes well, we'd just add the other seven after Eid, right?
-L158 | Ayesha | If it goes well, yes, that would be the idea. But that's his call, and it's a separate conversation.
-L159 | Hamza | Will he push back, do you think?
-L160 | Ayesha | A little. But I'll tell him five done well is better than twelve done badly. He's a businessman, he'll get it.
-L161 | Sana | Should we suggest which five? Or let him choose?
-L162 | Ayesha | I'll make a shortlist myself first. I'll call the branch managers in Clifton and DHA this week and see who's actually interested and who has decent internet.
-L163 | Bilal | Good call on the internet. Some of those places have one Wi-Fi router sitting behind the tandoor.
-L164 | Ayesha | So that's my task: shortlist and call the candidate branches, also by next Monday.
-L165 | Hamza | Giving yourself homework. Very good, very leader-like.
-L166 | Ayesha | Someone has to set an example around here.
-L167 | Sana | Can I come on one of the visits? I want to see how they handle orders now. It'll help with the restaurant screens.
-L168 | Ayesha | Yeah, sure, if I go in person. Most of it will be calls, though.
-L169 | Bilal | Okay, can we do maps? I have opinions about maps.
-L170 | Ayesha | Go ahead, maps. Hamza, you're the one building the screens.
-L171 | Hamza | So for address search and dropping a pin, I want to use Google Maps Platform. The Flutter plugin is solid, and everyone in Karachi knows how Google Maps works.
-L172 | Sana | Pins are really important here. Half the addresses in Karachi are like "behind the green mosque, third gate, ask for Rafiq".
-L173 | Bilal | Ha, that's my house.
-L174 | Hamza | Exactly. So the customer drops a pin, adds a landmark, done. And the rider calls if he's lost, like always.
-L175 | Bilal | My only worry is cost. Google charges per autocomplete session and per map load once you're past the free credit.
-L176 | Ayesha | How much are we talking about?
-L177 | Bilal | For five restaurants in a pilot, honestly, probably small. It's when you scale that it hurts.
-L178 | Hamza | We could perhaps cache the address lookups, so repeat customers don't trigger new searches. That would cut a lot.
-L179 | Bilal | Maybe. Let's see the actual numbers before we build anything clever.
-L180 | Sana | Are there alternatives? I've seen apps using Mapbox.
-L181 | Hamza | There are, but Google's search results for Karachi are just better. Mapbox doesn't know half the street names in DHA Phase 8.
-L182 | Bilal | That's fair, I've seen that too.
-L183 | Ayesha | So are we agreed on Google Maps for address search and pins?
-L184 | Bilal | Yeah, go with Google Maps. I'll just keep an eye on the bill.
-L185 | Sana | Fine by me.
-L186 | Ayesha | Okay. Hamza, maps are yours, along with the rest of the app.
-L187 | Hamza | Yep.
-L188 | Bilal | One thing. The Google billing account needs a credit card. Whose card is it going on?
-L189 | Ayesha | The company card, I'll ask finance. Don't put it on your personal card, please.
-L190 | Bilal | I wasn't going to. My card limit wouldn't survive it anyway.
-L191 | Ayesha | Okay. We've done platform, hosting, payments, restaurants and maps. Let's take two minutes, refill tea, and then do language, design and the client calls.
-L192 | Hamza | Halwa puri break.
-L193 | Sana | Halwa puri break, yes.
-L194 | Ayesha | Okay, everyone back? Bilal, you've got halwa on your sleeve.
-L195 | Bilal | Worth it. Totally worth it.
-L196 | Ayesha | So, language. The client wants the app in Urdu as well as English.
-L197 | Hamza | From day one? Or is that a later thing?
-L198 | Ayesha | He'd like day one. A lot of their older customers, and honestly some of the restaurant staff, are much more comfortable in Urdu.
-L199 | Sana | I'm in favour. And it's not just translation, it's right-to-left layout. Every screen needs to flip properly.
-L200 | Hamza | Flutter handles right-to-left pretty well, actually. The main pain is fonts. The default font makes Urdu look awful.
-L201 | Sana | We'd use Noto Nastaliq or Jameel Noori. I'll test both.
-L202 | Bilal | Could we just do Roman Urdu instead? Like "Order karein", "Aap ka khana raste mein hai". Way easier, and no right-to-left.
-L203 | Sana | No, please. Roman Urdu looks cheap in an app, and people who prefer Urdu prefer the real script.
-L204 | Ayesha | I agree with Sana. Roman Urdu is out.
-L205 | Bilal | Okay, okay. I tried.
-L206 | Hamza | Who's actually translating? Because my Urdu spelling is a national embarrassment.
-L207 | Sana | I know a freelance translator. She did the Urdu for that pharmacy app last year, and she's good and not expensive.
-L208 | Ayesha | Okay. So the proposal is that the pilot ships bilingual, English and Urdu, and Sana manages the translation with her freelancer.
-L209 | Hamza | Yes, let's do it.
-L210 | Bilal | Agreed, as long as I don't have to translate the error messages.
-L211 | Sana | You'll send me the error messages in English and I'll handle the rest.
-L212 | Ayesha | When do we need the Urdu strings back?
-L213 | Sana | If I send her the string list next week, she can return it by the twentieth. Same as the payments date.
-L214 | Ayesha | Okay, the twentieth for the Urdu translations. Sana, you own that.
-L215 | Sana | Yep, I'll own it.
-L216 | Hamza | Since we're on design, could we do dark mode as well? Everyone asks for it.
-L217 | Sana | We could maybe look at it later. Right now it doubles my colour work.
-L218 | Ayesha | Let's leave dark mode as a maybe. It's not a priority.
-L219 | Sana | Speaking of design, quick update from my side. I've already done a mood board and a draft colour palette based on their logo, the orange and the dark green.
-L220 | Bilal | The orange is very orange.
-L221 | Sana | It's on-brand orange, Bilal.
-L222 | Hamza | Can you put it on the shared drive? I want to set up the theme in Flutter.
-L223 | Sana | It's already there, in the design folder. I uploaded it on Saturday night.
-L224 | Ayesha | Nice. So what's next for design?
-L225 | Sana | Wireframes for the main flow: browse restaurants, menu, cart, checkout. Low fidelity, just boxes.
-L226 | Ayesha | When can we see them?
-L227 | Sana | Um, Tuesday? No, sorry, let's say Wednesday. Next Wednesday, the eleventh.
-L228 | Hamza | Same day as my skeleton. Perfect, I can drop the screens straight in.
-L229 | Ayesha | Okay, wireframes for the ordering flow by the eleventh. That's on you, Sana.
-L230 | Sana | Got it.
-L231 | Bilal | Wait, does the restaurant side need wireframes too? The order screen on the tablet?
-L232 | Sana | Yes, but after the customer flow. One thing at a time.
-L233 | Bilal | Fair.
-L234 | Hamza | Quick question while we're here. For login, are we using Twilio for the OTP? Or something local?
-L235 | Bilal | Twilio's expensive for Pakistani numbers, and their messages get delayed on some networks. There are local vendors.
-L236 | Sana | So which one?
-L237 | Bilal | I need to get a couple of quotes first. Let's decide that next week.
-L238 | Ayesha | Yeah, let's take OTP next Monday, when we know more.
-L239 | Bilal | Fine by me.
-L240 | Ayesha | Okay. Last big item before we wrap up: how we work with the client week to week.
-L241 | Ayesha | My proposal is a demo call with Qureshi sahab every Friday. Thirty minutes, and we show whatever we've built that week, even if it's small.
-L242 | Hamza | Every Friday? Some weeks we'll have nothing to show except backend stuff he can't see.
-L243 | Sana | Even small things help, though. On my last project the client saw the app once a month, and every demo was a shock for them.
-L244 | Bilal | I can show him API responses in Postman. He'll love that. Very visual.
-L245 | Hamza | He'll fall asleep.
-L246 | Ayesha | Ha. No, the point is that he sees steady progress and we catch his surprises early, not in week five.
-L247 | Hamza | Okay, that's fair. Surprises in week five are the worst.
-L248 | Bilal | Just not right after Jummah prayers. Friday lunchtime is dead anyway.
-L249 | Ayesha | Yeah, I was thinking four p.m. He's usually free after his lunch rush.
-L250 | Sana | Four works for me.
-L251 | Hamza | Okay, fine. Weekly Friday demos, I'm in.
-L252 | Bilal | Me too.
-L253 | Ayesha | Great. I'll set up a recurring invite and run the calls myself. You guys just have something on screen.
-L254 | Sana | Who presents? All of us, or just you?
-L255 | Ayesha | I'll drive the call, and whoever built the thing shows it. Two minutes each, max.
-L256 | Hamza | Two minutes. I can do two minutes.
-L257 | Bilal | Sorry to cut in. I've got a dentist appointment at twelve in Bahadurabad, so I need to leave in about five minutes.
-L258 | Hamza | Dentist? On a Monday? Brave.
-L259 | Bilal | Root canal, part two. Don't ask.
-L260 | Sana | Oh no. Good luck.
-L261 | Ayesha | Okay, before you go, let me run through what's on your plate so we're all clear.
-L262 | Bilal | Yeah, please.
-L263 | Ayesha | JazzCash merchant application in by this Friday, and the integration by the twentieth.
-L264 | Bilal | Yes. Assuming the client sends the documents quickly.
-L265 | Ayesha | Fingers crossed. Then staging, with the database and CI, by the thirteenth, and hosting stays under sixty thousand a month.
-L266 | Bilal | Got it. Alarms at forty-five and sixty.
-L267 | Hamza | And don't forget my sandbox keys.
-L268 | Bilal | I won't. Okay, I'm off. Sorry, guys.
-L269 | Sana | Go, go. Feel better.
-L270 | Ayesha | Take care. Message the group if anything comes up.
-L271 | Hamza | And now there's more halwa puri for us.
-L272 | Sana | Hamza!
-L273 | Ayesha | Okay, let's finish quickly. Hamza, yours: the Flutter skeleton with the Android build by Wednesday the eleventh, and you own the app and the maps.
-L274 | Hamza | Yes. The eleventh. A blank screen with the logo, as promised.
-L275 | Ayesha | Sana: wireframes for the ordering flow by the eleventh, and the Urdu translations back by the twentieth.
-L276 | Sana | Yes, both noted.
-L277 | Ayesha | And me: shortlist and call the branches, and get the client to confirm the final five, both by next Monday. Plus the Friday demo invite.
-L278 | Hamza | And tell him no on the twelve restaurants.
-L279 | Ayesha | Tell him "not yet" on the twelve restaurants. Very different.
-L280 | Sana | The art of project management.
-L281 | Ayesha | Exactly. Anything else before we close? Any worries?
-L282 | Sana | Just one, honestly. Ramadan starts around the eighteenth or nineteenth, right? Our hours get shorter right when things get busy.
-L283 | Hamza | Oh yeah. And everyone's sleepy after sehri.
-L284 | Ayesha | I know. I'm thinking about it, but we'll deal with Ramadan hours closer to the time. Let's get the basics moving first.
-L285 | Hamza | Fair enough.
-L286 | Sana | Also, the client will probably want iftar deals in the app. Just saying. Every restaurant in Karachi does iftar deals.
-L287 | Ayesha | Please don't give him ideas. If he asks, it's a change request.
-L288 | Hamza | Ha. Noted.
-L289 | Ayesha | Okay. I think that's everything. Good start, everyone. Honestly, better than I expected for a kickoff.
-L290 | Sana | It helps that nobody fought about Flutter.
-L291 | Hamza | Bilal tried.
-L292 | Sana | Bilal tried for about thirty seconds.
-L293 | Ayesha | Okay, okay. Same time next Monday. I'll send the notes by this evening.
-L294 | Hamza | Thanks, Ayesha.
-L295 | Sana | Thanks. I'm going to find that halwa puri now.
-L296 | Hamza | Race you.
+L002 | Bilal | Hamza's joining in a minute, he's parking.
+L003 | Sana | Okay. I have the client brief open in the meantime.
+L004 | Ayesha | Good. Did everyone get a chance to read it?
+L005 | Sana | Yes, I've got the PDF open.
+L006 | Bilal | Same. It's twelve pages, but a lot of that is photos.
+L007 | Ayesha | Okay, let's give Hamza one more minute and then we'll go.
+L008 | Hamza | Sorry I'm late, I'm here.
+L009 | Ayesha | No problem, we haven't started yet.
+L010 | Hamza | Did I miss anything?
+L011 | Sana | No, we were just opening the brief.
+L012 | Ayesha | Okay, so, welcome to the kickoff for the Karachi Bites project. Quick background first, then we'll go through the big technical choices.
+L013 | Ayesha | The contract was signed last Thursday, and the twenty percent advance was paid on Friday. So we're officially live.
+L014 | Bilal | Nice, that was fast. Usually clients sit on the advance for a month.
+L015 | Ayesha | Yeah, Qureshi sahab is quite organised, I'll give him that. The total budget is four point five million rupees, fixed price.
+L016 | Hamza | Fixed price. So every extra feature they think of comes out of our pocket.
+L017 | Ayesha | Unless we do a proper change request, yes. So I'm going to be strict about scope.
+L018 | Sana | Can you remind us what's actually in scope? The brief is, um, a bit all over the place.
+L019 | Ayesha | Sure. A customer app to browse restaurants, order and pay. A way for restaurants to see incoming orders. And a backend that ties it together.
+L020 | Ayesha | The riders are the restaurants' own delivery boys for now, so there's no separate rider app in phase one.
+L021 | Hamza | Honestly, the brief isn't well written. Half the requirements contradict the other half.
+L022 | Sana | Page seven says "simple like Foodpanda" and page nine says "with loyalty points, wallet and referrals". So, yeah.
+L023 | Ayesha | I know, I know. I've told him those extras are phase two. He's fine with that, at least verbally.
+L024 | Bilal | Verbally.
+L025 | Ayesha | I'll get it in an email. Okay, first big one: platform. Hamza, you had thoughts.
+L026 | Hamza | Yeah. My suggestion is Flutter. One codebase for Android and iOS, and I've shipped two Flutter apps already, so I'm fast in it.
+L027 | Bilal | I mean, I'm not against it, but should we maybe just go native Android? Kotlin? Ninety percent of their customers are on Android anyway.
+L028 | Hamza | Native Android means if they want iOS later, we write everything again from zero.
+L029 | Bilal | But do they want iOS?
+L030 | Sana | Some of the DHA customers will definitely be on iPhones. That's kind of their crowd.
+L031 | Hamza | Exactly. And Flutter performance is fine for a food app. It's lists, images and a checkout, it's not a game.
+L032 | Bilal | Okay, fair. I just remember the last Flutter project had that issue with the map plugin crashing.
+L033 | Hamza | That was an old plugin version. It's been fixed for about two years.
+L034 | Ayesha | So Bilal, are you pushing for native or just raising it?
+L035 | Bilal | Just raising it. Native's off the table, I'm fine with Flutter.
+L036 | Sana | But we're not doing both app stores on day one, right? That's double the testing for me.
+L037 | Hamza | No, no. Android first for the pilot. iOS after, once things are stable.
+L038 | Ayesha | Okay, let me say it back. We build in Flutter, one codebase, and the pilot goes out on Android only. iOS comes later.
+L039 | Bilal | Yeah, agreed.
+L040 | Sana | Agreed.
+L041 | Ayesha | Hamza, that's yours then. You own the app side.
+L042 | Hamza | Yep, I'll own it.
+L043 | Sana | And what if the client insists on iOS for the pilot?
+L044 | Hamza | If he insists, we'd need an Apple developer account in the company's name, with all their documents. That could take weeks.
+L045 | Ayesha | Let's not borrow trouble. He hasn't asked. If he does, I'll come back to you.
+L046 | Bilal | I'm glad we're not doing a rider app. Live tracking would take far too much time.
+L047 | Sana | Actually, I was going to ask about that. Shouldn't we at least have a basic rider screen? Even just "picked up" and "delivered" buttons?
+L048 | Hamza | That's a whole second app, though. Or a whole second role inside this app.
+L049 | Ayesha | I'd rather not, not for the pilot. The restaurant can mark it delivered from their side.
+L050 | Sana | Okay. I'll park it. It was just an idea.
+L051 | Ayesha | It's a good idea for phase two. Write it down somewhere.
+L052 | Sana | Already in my notes.
+L053 | Ayesha | Okay, next. Hosting. Bilal, this is your area.
+L054 | Bilal | Right. So I looked at three options: AWS, a local data centre here in Karachi, and Firebase for everything.
+L055 | Hamza | Firebase for everything would be so easy for me, though.
+L056 | Bilal | Easy for you, expensive for Ayesha. Once you have thousands of orders, the database reads add up fast. And we lose proper SQL for reports.
+L057 | Ayesha | So Firebase for everything is out?
+L058 | Bilal | For the backend, yes, it's out. Too expensive at scale.
+L059 | Sana | What about the local data centre? Isn't it better to keep the data in Pakistan?
+L060 | Bilal | In theory, yes. But the one I called quoted almost a lakh a month for a decent server, and their support basically works nine to five.
+L061 | Hamza | Nine to five, for a food app that peaks at dinner and midnight. Great.
+L062 | Bilal | Exactly. And last year they had a two-day outage during the rains.
+L063 | Ayesha | Okay, so what's your recommendation?
+L064 | Bilal | AWS, the Mumbai region. Latency to Karachi is around forty, fifty milliseconds, which is fine. And we only pay for what we use.
+L065 | Sana | Mumbai? Is that going to bother a Pakistani client?
+L066 | Bilal | It's just an AWS data centre. Plenty of Pakistani companies run there. Bahrain is the other option, but it's slower and costs more for us.
+L067 | Ayesha | What's the monthly cost going to look like?
+L068 | Bilal | For the pilot, maybe forty to fifty thousand rupees with the database and a small server. Depends on the dollar rate, of course.
+L069 | Ayesha | Of course. Okay, I want a hard ceiling on this. The hosting line in the budget is sixty thousand a month.
+L070 | Hamza | So we just set a billing alarm at sixty.
+L071 | Bilal | I'll set alarms at forty-five and at sixty.
+L072 | Ayesha | Good. So it's AWS Mumbai, capped at sixty thousand rupees a month. Bilal, it's yours.
+L073 | Sana | Makes sense.
+L074 | Bilal | Yeah, I'm good with that.
+L075 | Ayesha | When can we have a staging environment? Something Sana can actually test on.
+L076 | Bilal | Um, give me till next Friday. Sorry, no, the Friday after. The thirteenth.
+L077 | Hamza | That's tight but okay. I can point the app at mock data until then.
+L078 | Ayesha | Fine. Staging live by the thirteenth.
+L079 | Sana | Wait, so who's actually setting up the database and the CI and all that?
+L080 | Bilal | Me. The VPC, the Postgres database and the CI pipeline. Same date, the thirteenth.
+L081 | Ayesha | Okay, noted. That's your first task.
+L082 | Bilal | I've written it down.
+L083 | Hamza | Oh, while we're on infra, we could perhaps try serverless for the API? Lambda? It scales by itself.
+L084 | Bilal | We could, but cold starts are annoying and debugging is painful. Maybe after the pilot.
+L085 | Ayesha | Yeah, not now. Hamza, when can you have the Flutter project actually set up?
+L086 | Hamza | The project skeleton, navigation and the Android build in CI... next Wednesday. The eleventh.
+L087 | Ayesha | Okay, the eleventh for the skeleton.
+L088 | Sana | Can you share the build with me as soon as it installs? Even if it's just a blank screen.
+L089 | Hamza | A blank screen with the logo, I promise.
+L090 | Ayesha | Okay. Let's do payments next, because I think this is the one with the most risk.
+L091 | Bilal | I agree. Payment integrations always take longer than planned here.
+L092 | Ayesha | So cash on delivery is obviously a must. Most of their current orders are cash, taken on the phone.
+L093 | Sana | Their phone ordering is chaos, by the way. I called one branch as a test and they put me on hold for six minutes.
+L094 | Hamza | That's the whole reason they want an app.
+L095 | Ayesha | Right. So for online payment, the client mentioned JazzCash and Easypaisa. Bilal?
+L096 | Bilal | I'd say pick one for the pilot. JazzCash has a cleaner API and their sandbox actually works. Easypaisa's docs are, um, hard to follow.
+L097 | Sana | Are we doing Easypaisa at all, though? A lot of people I know only have Easypaisa.
+L098 | Bilal | Eventually, probably. But not at the same time.
+L099 | Ayesha | Let's decide on Easypaisa once JazzCash is working. No point arguing about it today.
+L100 | Hamza | What about cards? Like, a normal Visa debit card?
+L101 | Bilal | JazzCash's gateway takes cards too, through their hosted page. So we kind of get cards for free.
+L102 | Hamza | Oh, nice. Okay then, JazzCash makes sense.
+L103 | Ayesha | So online payments go through JazzCash, plus cash on delivery. Bilal owns the integration.
+L104 | Sana | Yeah, makes sense.
+L105 | Bilal | The one thing is the merchant account. JazzCash has to approve the client as a merchant, and that takes time.
+L106 | Ayesha | How much time?
+L107 | Bilal | They say two weeks. In reality, who knows. So I want to submit the application this week.
+L108 | Ayesha | Okay, get it in by Friday.
+L109 | Bilal | By Friday, yes. I'll need some documents from the client, though.
+L110 | Ayesha | Send me the list and I'll forward it to Qureshi sahab today.
+L111 | Hamza | And when do you think the integration itself will be done?
+L112 | Bilal | If the sandbox behaves, by the twentieth. That's my target.
+L113 | Ayesha | Okay, the twentieth for the integration. I'll put that on the plan.
+L114 | Hamza | And on the app side, I'll just build the payment screens against the sandbox.
+L115 | Bilal | Yeah, I'll send you the sandbox keys once I have them.
+L116 | Sana | On checkout, do we show cash first or JazzCash first?
+L117 | Hamza | That's a design question, so I'd leave it to you.
+L118 | Sana | I know, I'm asking what the client prefers.
+L119 | Ayesha | He'd probably want online first, because he hates handling cash. But let's see what the wireframes look like.
+L120 | Ayesha | Sorry, one second, Qureshi sahab is calling. I have to take this.
+L121 | Bilal | Sure, go ahead.
+L122 | Ayesha | Hello, Qureshi sahab, assalam o alaikum. Yes, we're in the kickoff right now. Can I call you back in... oh, okay, one minute.
+L123 | Ayesha | Sorry, keep going, I'll be right back.
+L124 | Hamza | I hope it isn't a new feature.
+L125 | Bilal | Let's see what he says.
+L126 | Sana | While she's out, I should mention that my cousin's wedding is in early March, so I'll need a few days off then.
+L127 | Hamza | Tell Ayesha early, so she can put it in the plan.
+L128 | Ayesha | Okay, I'm back. Sorry about that. Hamza, you'll be happy to hear it wasn't a new feature.
+L129 | Hamza | Good.
+L130 | Ayesha | But it's related. He's asking if all twelve restaurants can go live in the pilot.
+L131 | Bilal | All twelve? In five weeks?
+L132 | Ayesha | That's what I said. Well, more politely.
+L133 | Sana | Twelve restaurants means twelve menus to enter, twelve sets of staff to train, and twelve kitchens to call when something breaks.
+L134 | Hamza | And twelve delivery areas. Some of their branches are in Gulshan and North Nazimabad. That's practically a different city.
+L135 | Ayesha | Right. So my proposal is we pilot with five, all in Clifton and DHA. They're close together, easier to support, and that's where the online-ordering crowd is.
+L136 | Bilal | Five sounds right. We can drive to any of them in fifteen minutes if a tablet dies.
+L137 | Sana | Are they even using tablets? Or printers?
+L138 | Ayesha | Tablets, he said. They already have some from their old till system.
+L139 | Hamza | Okay, so five in Clifton and DHA. I'm fully on board, that's way more realistic.
+L140 | Sana | Same. Five.
+L141 | Ayesha | Good. Then I'll own this with the client. I need him to confirm exactly which five by next Monday, so we can go over it here.
+L142 | Bilal | And if the pilot goes well, we'd just add the other seven after Eid, right?
+L143 | Ayesha | If it goes well, yes, that would be the idea. But that's his call, and it's a separate conversation.
+L144 | Hamza | Will he push back, do you think?
+L145 | Ayesha | A little. But I'll tell him five done well is better than twelve done badly. He's a businessman, he'll get it.
+L146 | Sana | Should we suggest which five? Or let him choose?
+L147 | Ayesha | I'll make a shortlist myself first. I'll call the branch managers in Clifton and DHA this week and see who's actually interested and who has decent internet.
+L148 | Bilal | Good call on the internet. Some of those places have one weak router for the whole building.
+L149 | Ayesha | So that's my task: shortlist and call the candidate branches, also by next Monday.
+L150 | Hamza | That gives us something solid to discuss next Monday.
+L151 | Sana | Can I come on one of the visits? I want to see how they handle orders now. It'll help with the restaurant screens.
+L152 | Ayesha | Yeah, sure, if I go in person. Most of it will be calls, though.
+L153 | Bilal | Okay, can we do maps next?
+L154 | Ayesha | Go ahead, maps. Hamza, you're the one building the screens.
+L155 | Hamza | So for address search and dropping a pin, I want to use Google Maps Platform. The Flutter plugin is solid, and everyone in Karachi knows how Google Maps works.
+L156 | Sana | Pins are really important here. Half the addresses in Karachi are like "behind the green mosque, third gate, ask for Rafiq".
+L157 | Bilal | Yes, mine is like that too.
+L158 | Hamza | Exactly. So the customer drops a pin, adds a landmark, done. And the rider calls if he's lost, like always.
+L159 | Bilal | My only worry is cost. Google charges per autocomplete session and per map load once you're past the free credit.
+L160 | Ayesha | How much are we talking about?
+L161 | Bilal | For five restaurants in a pilot, honestly, probably small. It's when you scale that it hurts.
+L162 | Hamza | We could perhaps cache the address lookups, so repeat customers don't trigger new searches. That would cut a lot.
+L163 | Bilal | Maybe. Let's see the actual numbers before we build anything clever.
+L164 | Sana | Are there alternatives? I've seen apps using Mapbox.
+L165 | Hamza | There are, but Google's search results for Karachi are just better. Mapbox doesn't know half the street names in DHA Phase 8.
+L166 | Bilal | That's fair, I've seen that too.
+L167 | Ayesha | So are we agreed on Google Maps for address search and pins?
+L168 | Bilal | Yeah, go with Google Maps. I'll just keep an eye on the bill.
+L169 | Sana | Fine by me.
+L170 | Ayesha | Okay. Hamza, maps are yours, along with the rest of the app.
+L171 | Hamza | Yep.
+L172 | Bilal | One thing. The Google billing account needs a credit card. Whose card is it going on?
+L173 | Ayesha | The company card, I'll ask finance. Don't put it on your personal card, please.
+L174 | Bilal | I wasn't going to. The company card is better.
+L175 | Ayesha | Okay. We've done platform, hosting, payments, restaurants and maps. Let's take two minutes, refill tea, and then do language, design and the client calls.
+L176 | Hamza | Okay.
+L177 | Sana | Sounds good.
+L178 | Ayesha | Okay, everyone back? Let's continue.
+L179 | Ayesha | So, language. The client wants the app in Urdu as well as English.
+L180 | Hamza | From day one? Or is that a later thing?
+L181 | Ayesha | He'd like day one. A lot of their older customers, and honestly some of the restaurant staff, are much more comfortable in Urdu.
+L182 | Sana | I'm in favour. And it's not just translation, it's right-to-left layout. Every screen needs to flip properly.
+L183 | Hamza | Flutter handles right-to-left pretty well, actually. The main pain is fonts. The default font makes Urdu look awful.
+L184 | Sana | We'd use Noto Nastaliq or Jameel Noori. I'll test both.
+L185 | Bilal | Could we just do Roman Urdu instead? Like "Order karein", "Aap ka khana raste mein hai". Way easier, and no right-to-left.
+L186 | Sana | No, please. Roman Urdu looks cheap in an app, and people who prefer Urdu prefer the real script.
+L187 | Ayesha | I agree with Sana. Roman Urdu is out.
+L188 | Bilal | Okay, that's fine. I just wanted to raise it.
+L189 | Hamza | Who's actually translating? My written Urdu isn't good enough for this.
+L190 | Sana | I know a freelance translator. She did the Urdu for that pharmacy app last year, and she's good and not expensive.
+L191 | Ayesha | Okay. So the proposal is that the pilot ships bilingual, English and Urdu, and Sana manages the translation with her freelancer.
+L192 | Hamza | Yes, let's do it.
+L193 | Bilal | Agreed, as long as I don't have to translate the error messages.
+L194 | Sana | You'll send me the error messages in English and I'll handle the rest.
+L195 | Ayesha | When do we need the Urdu strings back?
+L196 | Sana | If I send her the string list next week, she can return it by the twentieth. Same as the payments date.
+L197 | Ayesha | Okay, the twentieth for the Urdu translations. Sana, you own that.
+L198 | Sana | Yep, I'll own it.
+L199 | Hamza | Since we're on design, could we do dark mode as well? Everyone asks for it.
+L200 | Sana | We could maybe look at it later. Right now it doubles my colour work.
+L201 | Ayesha | Let's leave dark mode as a maybe. It's not a priority.
+L202 | Sana | Speaking of design, quick update from my side. I've already done a mood board and a draft colour palette based on their logo, the orange and the dark green.
+L203 | Bilal | The orange is quite strong.
+L204 | Sana | It's their brand orange, so we should keep it.
+L205 | Hamza | Can you put it on the shared drive? I want to set up the theme in Flutter.
+L206 | Sana | It's already there, in the design folder. I uploaded it on Saturday night.
+L207 | Ayesha | Nice. So what's next for design?
+L208 | Sana | Wireframes for the main flow: browse restaurants, menu, cart, checkout. Low fidelity, just boxes.
+L209 | Ayesha | When can we see them?
+L210 | Sana | Um, Tuesday? No, sorry, let's say Wednesday. Next Wednesday, the eleventh.
+L211 | Hamza | Same day as my skeleton. Perfect, I can drop the screens straight in.
+L212 | Ayesha | Okay, wireframes for the ordering flow by the eleventh. That's on you, Sana.
+L213 | Sana | Got it.
+L214 | Bilal | Wait, does the restaurant side need wireframes too? The order screen on the tablet?
+L215 | Sana | Yes, but after the customer flow. One thing at a time.
+L216 | Bilal | Fair.
+L217 | Hamza | Quick question while we're here. For login, are we using Twilio for the OTP? Or something local?
+L218 | Bilal | Twilio's expensive for Pakistani numbers, and their messages get delayed on some networks. There are local vendors.
+L219 | Sana | So which one?
+L220 | Bilal | I need to get a couple of quotes first. Let's decide that next week.
+L221 | Ayesha | Yeah, let's take OTP next Monday, when we know more.
+L222 | Bilal | Fine by me.
+L223 | Ayesha | Okay. Last big item before we wrap up: how we work with the client week to week.
+L224 | Ayesha | My proposal is a demo call with Qureshi sahab every Friday. Thirty minutes, and we show whatever we've built that week, even if it's small.
+L225 | Hamza | Every Friday? Some weeks we'll have nothing to show except backend stuff he can't see.
+L226 | Sana | Even small things help, though. On my last project the client saw the app once a month, and every demo was a shock for them.
+L227 | Bilal | I can show him API responses, but they won't mean much to him.
+L228 | Hamza | No, he needs to see screens.
+L229 | Ayesha | The point is that he sees steady progress and we catch his surprises early, not in week five.
+L230 | Hamza | Okay, that's fair. Surprises in week five are the worst.
+L231 | Bilal | Just not right after Jummah prayers. Friday lunchtime is dead anyway.
+L232 | Ayesha | Yeah, I was thinking four p.m. He's usually free after his lunch rush.
+L233 | Sana | Four works for me.
+L234 | Hamza | Okay, fine. Weekly Friday demos, I'm in.
+L235 | Bilal | Me too.
+L236 | Ayesha | Great. I'll set up a recurring invite and run the calls myself. You guys just have something on screen.
+L237 | Sana | Who presents? All of us, or just you?
+L238 | Ayesha | I'll drive the call, and whoever built the thing shows it. Two minutes each, max.
+L239 | Hamza | Two minutes each is fine.
+L240 | Bilal | Sorry to cut in. I've got an appointment at twelve, so I need to leave in about five minutes.
+L241 | Ayesha | Okay, before you go, let me run through what's on your plate so we're all clear.
+L242 | Bilal | Yeah, please.
+L243 | Ayesha | JazzCash merchant application in by this Friday, and the integration by the twentieth.
+L244 | Bilal | Yes. Assuming the client sends the documents quickly.
+L245 | Ayesha | Right. Then staging, with the database and CI, by the thirteenth, and hosting stays under sixty thousand a month.
+L246 | Bilal | Got it. Alarms at forty-five and sixty.
+L247 | Hamza | And don't forget my sandbox keys.
+L248 | Bilal | I won't. Okay, I have to go. Sorry, everyone.
+L249 | Sana | No problem.
+L250 | Ayesha | Take care. Message the group if anything comes up.
+L251 | Ayesha | Okay, let's finish quickly. Hamza, yours: the Flutter skeleton with the Android build by Wednesday the eleventh, and you own the app and the maps.
+L252 | Hamza | Yes. The eleventh. A blank screen with the logo, as promised.
+L253 | Ayesha | Sana: wireframes for the ordering flow by the eleventh, and the Urdu translations back by the twentieth.
+L254 | Sana | Yes, both noted.
+L255 | Ayesha | And me: shortlist and call the branches, and get the client to confirm the final five, both by next Monday. Plus the Friday demo invite.
+L256 | Hamza | And tell him no on the twelve restaurants.
+L257 | Ayesha | Tell him "not yet" on the twelve restaurants. Very different.
+L258 | Sana | That should be easier for him to accept.
+L259 | Ayesha | I think so too. Anything else before we close? Any worries?
+L260 | Sana | Just one, honestly. Ramadan starts around the eighteenth or nineteenth, right? Our hours get shorter right when things get busy.
+L261 | Hamza | Yes, and everyone's energy drops in the afternoon.
+L262 | Ayesha | I know. I'm thinking about it, but we'll deal with Ramadan hours closer to the time. Let's get the basics moving first.
+L263 | Hamza | Fair enough.
+L264 | Sana | Also, the client will probably want iftar deals in the app. Just saying. Every restaurant in Karachi does iftar deals.
+L265 | Ayesha | Please don't give him ideas. If he asks, it's a change request.
+L266 | Hamza | Understood.
+L267 | Ayesha | Okay. I think that's everything. Good start, everyone.
+L268 | Ayesha | Same time next Monday. I'll send the notes by this evening.
+L269 | Hamza | Thanks, Ayesha.
+L270 | Sana | Thanks, everyone.
+L271 | Hamza | Thanks. Bye.

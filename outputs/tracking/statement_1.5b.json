@@ -1,0 +1,467 @@
+{
+ "method": "statement",
+ "model": "qwen2.5:1.5b",
+ "confidence": 0.75,
+ "similarity": 0.35,
+ "passage_threshold": 0.12,
+ "seconds": 620,
+ "stats": {
+  "checks": 266,
+  "applied": 78,
+  "invalid": 17,
+  "review": 20
+ },
+ "all_updates": {
+  "applied": 48,
+  "right": 18,
+  "precision": 0.375,
+  "gold": 60,
+  "recall": 0.3,
+  "linked": 52,
+  "linked_to_a_decision_with_an_update": 36
+ },
+ "status_changes_only": {
+  "applied": 21,
+  "right": 6,
+  "precision": 0.286,
+  "gold": 39,
+  "recall": 0.154,
+  "linked": 52,
+  "linked_to_a_decision_with_an_update": 36
+ },
+ "records": [
+  {
+   "meeting": "P1-M2",
+   "gold": {
+    "P1-D4": "Completed",
+    "P1-D6": "Active",
+    "P1-D3": "Blocked",
+    "P1-D2": "Active"
+   },
+   "applied": {
+    "P1-D4": {
+     "status": "Completed",
+     "line": "L004",
+     "type": "completion"
+    },
+    "P1-D6": {
+     "status": "Active",
+     "line": "L014",
+     "type": "progress"
+    },
+    "P1-D3": {
+     "status": "Active",
+     "line": "L081",
+     "type": "progress"
+    },
+    "P1-D7": {
+     "status": "Active",
+     "line": "L228",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P1-D3",
+    "P1-D4",
+    "P1-D6",
+    "P1-D7"
+   ]
+  },
+  {
+   "meeting": "P1-M3",
+   "gold": {
+    "P1-D3": "Delayed",
+    "P1-D2": "Completed",
+    "P1-D9": "At Risk",
+    "P1-D8": "Active",
+    "P1-D11": "Active",
+    "P1-D7": "Delayed",
+    "P1-D5": "Superseded",
+    "P1-D12": "Cancelled",
+    "P1-D6": "Active"
+   },
+   "applied": {
+    "P1-D6": {
+     "status": "Active",
+     "line": "L008",
+     "type": "progress"
+    },
+    "P1-D2": {
+     "status": "At Risk",
+     "line": "L073",
+     "type": "risk"
+    },
+    "P1-D9": {
+     "status": "Active",
+     "line": "L033",
+     "type": "progress"
+    },
+    "P1-D7": {
+     "status": "Superseded",
+     "line": "L066",
+     "type": "replacement"
+    },
+    "P1-D5": {
+     "status": "Cancelled",
+     "line": "L254",
+     "type": "cancellation"
+    }
+   },
+   "linked": [
+    "P1-D1",
+    "P1-D11",
+    "P1-D2",
+    "P1-D5",
+    "P1-D6",
+    "P1-D7",
+    "P1-D9"
+   ]
+  },
+  {
+   "meeting": "P1-M4",
+   "gold": {
+    "P1-D18": "Completed",
+    "P1-D8": "Completed",
+    "P1-D19": "Active",
+    "P1-D14": "Completed",
+    "P1-D15": "Active",
+    "P1-D7": "Completed",
+    "P1-D11": "Active",
+    "P1-D3": "Delayed",
+    "P1-D17": "At Risk",
+    "P1-D9": "At Risk",
+    "P1-D6": "Active"
+   },
+   "applied": {
+    "P1-D19": {
+     "status": "Completed",
+     "line": "L024",
+     "type": "completion"
+    },
+    "P1-D15": {
+     "status": "Active",
+     "line": "L237",
+     "type": "progress"
+    },
+    "P1-D17": {
+     "status": "Delayed",
+     "line": "L224",
+     "type": "postponement"
+    },
+    "P1-D9": {
+     "status": "Active",
+     "line": "L133",
+     "type": "progress"
+    },
+    "P1-D11": {
+     "status": "Active",
+     "line": "L223",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P1-D11",
+    "P1-D15",
+    "P1-D17",
+    "P1-D19",
+    "P1-D9"
+   ]
+  },
+  {
+   "meeting": "P2-M2",
+   "gold": {
+    "P2-D1": "Active",
+    "P2-D3": "Blocked",
+    "P2-D5": "At Risk",
+    "P2-D7": "Delayed"
+   },
+   "applied": {
+    "P2-D1": {
+     "status": "Active",
+     "line": "L201",
+     "type": "progress"
+    },
+    "P2-D4": {
+     "status": "Active",
+     "line": "L011",
+     "type": "progress"
+    },
+    "P2-D3": {
+     "status": "At Risk",
+     "line": "L030",
+     "type": "risk"
+    },
+    "P2-D6": {
+     "status": "Active",
+     "line": "L147",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P2-D1",
+    "P2-D3",
+    "P2-D4",
+    "P2-D5",
+    "P2-D6",
+    "P2-D7"
+   ]
+  },
+  {
+   "meeting": "P2-M3",
+   "gold": {
+    "P2-D3": "Superseded",
+    "P2-D4": "Active",
+    "P2-D5": "Delayed",
+    "P2-D7": "Completed",
+    "P2-D8": "Active",
+    "P2-D9": "Completed"
+   },
+   "applied": {
+    "P2-D6": {
+     "status": "At Risk",
+     "line": "L084",
+     "type": "risk"
+    },
+    "P2-D7": {
+     "status": "Completed",
+     "line": "L054",
+     "type": "completion"
+    },
+    "P2-D9": {
+     "status": "Completed",
+     "line": "L061",
+     "type": "completion"
+    },
+    "P2-D8": {
+     "status": "Active",
+     "line": "L126",
+     "type": "progress"
+    },
+    "P2-D1": {
+     "status": "At Risk",
+     "line": "L159",
+     "type": "risk"
+    }
+   },
+   "linked": [
+    "P2-D1",
+    "P2-D6",
+    "P2-D7",
+    "P2-D8",
+    "P2-D9"
+   ]
+  },
+  {
+   "meeting": "P2-M4",
+   "gold": {
+    "P2-D1": "Active",
+    "P2-D5": "Completed",
+    "P2-D8": "Completed",
+    "P2-D10": "Delayed",
+    "P2-D11": "At Risk",
+    "P2-D12": "Cancelled",
+    "P2-D14": "Active",
+    "P2-D15": "Active"
+   },
+   "applied": {
+    "P2-D17": {
+     "status": "Superseded",
+     "line": "L029",
+     "type": "replacement"
+    },
+    "P2-D18": {
+     "status": "Completed",
+     "line": "L064",
+     "type": "completion"
+    },
+    "P2-D8": {
+     "status": "Active",
+     "line": "L068",
+     "type": "progress"
+    },
+    "P2-D6": {
+     "status": "At Risk",
+     "line": "L083",
+     "type": "risk"
+    },
+    "P2-D12": {
+     "status": "Cancelled",
+     "line": "L087",
+     "type": "cancellation"
+    },
+    "P2-D14": {
+     "status": "Active",
+     "line": "L099",
+     "type": "progress"
+    },
+    "P2-D5": {
+     "status": "Active",
+     "line": "L159",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P2-D12",
+    "P2-D14",
+    "P2-D17",
+    "P2-D18",
+    "P2-D5",
+    "P2-D6",
+    "P2-D8"
+   ]
+  },
+  {
+   "meeting": "P3-M2",
+   "gold": {
+    "P3-D2": "At Risk",
+    "P3-D3": "Delayed",
+    "P3-D4": "Active",
+    "P3-D6": "Active"
+   },
+   "applied": {
+    "P3-D6": {
+     "status": "Active",
+     "line": "L192",
+     "type": "progress"
+    },
+    "P3-D1": {
+     "status": "At Risk",
+     "line": "L077",
+     "type": "risk"
+    },
+    "P3-D3": {
+     "status": "Completed",
+     "line": "L163",
+     "type": "completion"
+    },
+    "P3-D2": {
+     "status": "Active",
+     "line": "L073",
+     "type": "progress"
+    },
+    "P3-D4": {
+     "status": "Active",
+     "line": "L196",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P3-D1",
+    "P3-D2",
+    "P3-D3",
+    "P3-D4",
+    "P3-D6"
+   ]
+  },
+  {
+   "meeting": "P3-M3",
+   "gold": {
+    "P3-D2": "Superseded",
+    "P3-D3": "Blocked",
+    "P3-D7": "Active",
+    "P3-D9": "Completed",
+    "P3-D10": "Active",
+    "P3-D12": "Cancelled"
+   },
+   "applied": {
+    "P3-D12": {
+     "status": "Cancelled",
+     "line": "L110",
+     "type": "cancellation"
+    },
+    "P3-D7": {
+     "status": "Active",
+     "line": "L118",
+     "type": "progress"
+    },
+    "P3-D4": {
+     "status": "Completed",
+     "line": "L131",
+     "type": "completion"
+    },
+    "P3-D10": {
+     "status": "Active",
+     "line": "L155",
+     "type": "progress"
+    },
+    "P3-D8": {
+     "status": "Active",
+     "line": "L188",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P3-D10",
+    "P3-D12",
+    "P3-D4",
+    "P3-D7",
+    "P3-D8"
+   ]
+  },
+  {
+   "meeting": "P3-M4",
+   "gold": {
+    "P3-D1": "At Risk",
+    "P3-D3": "Completed",
+    "P3-D4": "Completed",
+    "P3-D8": "Delayed",
+    "P3-D10": "Completed",
+    "P3-D11": "Active",
+    "P3-D14": "Completed",
+    "P3-D15": "Active"
+   },
+   "applied": {
+    "P3-D10": {
+     "status": "Active",
+     "line": "L203",
+     "type": "progress"
+    },
+    "P3-D14": {
+     "status": "Completed",
+     "line": "L016",
+     "type": "completion"
+    },
+    "P3-D13": {
+     "status": "Completed",
+     "line": "L048",
+     "type": "completion"
+    },
+    "P3-D5": {
+     "status": "Active",
+     "line": "L075",
+     "type": "progress"
+    },
+    "P3-D7": {
+     "status": "Active",
+     "line": "L129",
+     "type": "progress"
+    },
+    "P3-D1": {
+     "status": "Active",
+     "line": "L187",
+     "type": "progress"
+    },
+    "P3-D6": {
+     "status": "Active",
+     "line": "L181",
+     "type": "progress"
+    },
+    "P3-D11": {
+     "status": "Active",
+     "line": "L201",
+     "type": "progress"
+    }
+   },
+   "linked": [
+    "P3-D1",
+    "P3-D10",
+    "P3-D11",
+    "P3-D13",
+    "P3-D14",
+    "P3-D5",
+    "P3-D6",
+    "P3-D7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+L001 | Iqbal | Good afternoon, everyone. Can you all hear me?
+L002 | Bilal | Yes, clearly.
+L003 | Saad | Yes, I'm here.
+L004 | Ali | I'm here too. Sorry, my camera isn't working today, so it's audio only.
+L005 | Iqbal | That's fine. Last week we left three things open, the elderly residents, the gate signal and the bill history. I want to get through those today.
+L006 | Iqbal | But first, a quick round on last week. I'll start with mine. I emailed Mr. Tariq on Wednesday, and he confirmed the scope and the pilot date in writing.
+L007 | Bilal | In writing? Not a voice note?
+L008 | Iqbal | An actual email. Two lines, but it's enough.
+L009 | Saad | Good. That protects us if the scope changes later.
+L010 | Iqbal | And I sent him the first Monday status email last week, as we agreed. He replied the same evening, asking what happens at the gates during Eid.
+L011 | Ali | What did you tell him?
+L012 | Iqbal | That we're working on it, and he'll hear more in the next emails. The format works, so I'll send today's after this meeting.
+L013 | Saad | Has he stopped sending voice notes?
+L014 | Iqbal | Only two this week. I'd call that progress.
+L015 | Iqbal | Okay, the designer. I called her three times. She apologised, and she's promised the screens by Thursday.
+L016 | Ali | Which screens? All of them?
+L017 | Iqbal | The resident app, starting with the gate pass screens. I'm still following up, so let's treat it as open.
+L018 | Bilal | Last week we asked what happens if she doesn't deliver, and we said we'd talk about it today.
+L019 | Iqbal | Yes. So let's talk about it. Ali, how long can you wait?
+L020 | Ali | Not beyond this week, honestly. If I don't have screens by Friday, I lose a week, and there are only five weeks left.
+L021 | Saad | Can't you start with the parts that don't depend on the design?
+L022 | Ali | I've been doing that already. The login and the API calls are in place. What's left is the screens themselves.
+L023 | Bilal | What would it look like without her?
+L024 | Ali | The wireframes are good enough for the layout. I'd use the default theme, standard buttons and standard colours. It looks plain, but it works.
+L025 | Iqbal | So let's fix it now, so we don't have this discussion again. If the final screens aren't in by Friday the 17th, the pilot gets built from the wireframes on the default theme.
+L026 | Bilal | And we don't wait another week after that, even if she says "tomorrow".
+L027 | Saad | Agreed. A plain app is better than a late app.
+L028 | Ali | Yes, I'm fine with that.
+L029 | Iqbal | Good. I'll let her know about the date as well, so it's fair to her.
+L030 | Iqbal | Bilal, the data. How far did you get?
+L031 | Bilal | Two of the three sheets are merged into the template. The accounts sheet and the security sheet. The third one is still left.
+L032 | Saad | The one with the remarks column?
+L033 | Bilal | That one. But the bigger problem is what I found while merging. It's worse than I expected.
+L034 | Iqbal | Worse in what way?
+L035 | Bilal | There are duplicate owners, the same person with two or three spellings. There are houses that were sold two years ago and still show the old owner. And a lot of tenants have no CNIC at all.
+L036 | Ali | How many units are we talking about?
+L037 | Bilal | About a hundred and forty, out of roughly three hundred and fifty.
+L038 | Saad | That's forty percent of the block.
+L039 | Bilal | Yes. For those, the sheets disagree with each other, and I can't tell which one is right.
+L040 | Iqbal | So the 17th isn't realistic.
+L041 | Bilal | No. I can finish the clean ones by then, but not the full list. I need one more week, so Friday the 24th.
+L042 | Iqbal | Okay. The master list moves to the 24th.
+L043 | Saad | Could we use a script to match the names? Something that catches the different spellings?
+L044 | Bilal | I tried it on fifty rows. It matched two different people called Muhammad Aslam and missed a real duplicate. I don't trust it for this.
+L045 | Saad | Okay, then let's not use it.
+L046 | Ali | What does a conflict look like? Can you give us an example?
+L047 | Bilal | House 118. The accounts sheet says the owner is Mr. Rashid. The security sheet says Mrs. Farooqi, and the remarks in the third sheet say "sold, papers pending".
+L048 | Saad | So who pays the bill for that house today?
+L049 | Bilal | Somebody does, because it has no arrears. But the name on the bill is Mr. Rashid, and I don't think he lives there anymore.
+L050 | Iqbal | So how do we resolve those hundred and forty?
+L051 | Bilal | Somebody has to check them against an official record. The society office keeps a transfer register. Every time a house is sold, the transfer is written there.
+L052 | Ali | Is that also on paper?
+L053 | Bilal | On paper, but it's signed and stamped, so it's the one record everyone accepts.
+L054 | Iqbal | Can you go there and look them up yourself?
+L055 | Bilal | I asked. They don't let outsiders open the register. It has to be their own staff.
+L056 | Iqbal | Then we send them the list. All the units with conflicting records, the sold houses and the unclear tenants, and the office checks each one against the transfer register.
+L057 | Bilal | Yes, that's the right way to do it. I can't decide who owns a house.
+L058 | Saad | Will they actually do it? A hundred and forty look-ups is real work for them.
+L059 | Iqbal | I'll take it up with Mr. Tariq directly. I own this one. I want the checked list back by Friday the 24th.
+L060 | Bilal | That's the same day my list is due, so please push them to send it in parts.
+L061 | Iqbal | I will. And I'll send them the list tomorrow. Bilal, can you give it to me tonight?
+L062 | Bilal | Yes, I'll export it this evening. Unit number, what each sheet says, and what the question is.
+L063 | Iqbal | Perfect. Then it goes out tomorrow, Tuesday.
+L064 | Ali | While we're on residents, could people upload a photo of their ownership papers in the app?
+L065 | Saad | We could, perhaps, but then somebody has to verify the papers. It's the same problem again.
+L066 | Iqbal | Let's see how far the register takes us first.
+L067 | Iqbal | Saad, payments.
+L068 | Saad | The 1Link forms are submitted. The society gave me the letter on Thursday, and I took everything to the branch myself. Now it's with the bank.
+L069 | Iqbal | That's good, no?
+L070 | Saad | The forms, yes. But the branch manager said the bank needs three to four weeks to sponsor the onboarding.
+L071 | Ali | From when?
+L072 | Saad | From when head office picks it up. So the best case is the first week of May, and the worst case is the middle of May.
+L073 | Iqbal | And we said it would be working in test by the end of April.
+L074 | Saad | Yes, and I can't promise that anymore. I'd mark the 1Link integration as at risk.
+L075 | Bilal | The middle of May is one week before the pilot. That leaves no time to test real payments.
+L076 | Saad | That's exactly my worry. I'm calling the branch every two days.
+L077 | Iqbal | If it doesn't move by next week, we might have to look at something else for the pilot.
+L078 | Saad | Yes. I have one or two ideas, but let me first see what the bank says.
+L079 | Bilal | In my opinion we shouldn't have depended on a bank in the first place.
+L080 | Saad | For payments, there's always a bank somewhere.
+L081 | Iqbal | Okay. Now the open items from last week. The elderly residents. Bilal, you raised it.
+L082 | Bilal | Yes. So I asked the office how many there are. They think around thirty or forty homes in Block C have someone elderly living alone, or a couple, without a smartphone.
+L083 | Ali | That's more than ten percent of the block.
+L084 | Bilal | They can still pay at the bank. But for complaints and gate passes, they'd have nothing.
+L085 | Ali | What about a phone line? They call a number, and a recorded menu takes the complaint.
+L086 | Saad | That's a separate product, Ali. We'd need a telephone provider, recordings, everything.
+L087 | Ali | Okay, yes, that's too big.
+L088 | Saad | What do they do today when a pipe breaks?
+L089 | Bilal | They call the society office, or they walk there. The office writes it in a complaints book.
+L090 | Saad | Then let's keep that habit. They call the office, and the office staff enter it for them in the admin portal.
+L091 | Iqbal | So the staff act on behalf of the resident?
+L092 | Saad | Yes, call it assisted mode. A staff member picks the unit, raises the complaint or issues the gate pass, and the system records which staff member did it.
+L093 | Bilal | And the gate pass? A basic phone can't show a QR code.
+L094 | Saad | The pass would have a short number as well. The visitor tells the guard the number, and the guard types it in.
+L095 | Ali | That's easy on the guard app. It already has a number field for the CNIC digits.
+L096 | Bilal | I really like this. The resident doesn't have to learn anything new.
+L097 | Iqbal | Same here. Is the office willing to do it, though?
+L098 | Bilal | They're doing it already, only on paper.
+L099 | Iqbal | Okay, then we go with assisted mode. The office raises complaints and issues passes for residents who don't use the app. Saad, it's in the portal, so it's yours?
+L100 | Saad | Yes, it's mine. I need to finish payments first, so let me say Friday the 15th of May.
+L101 | Iqbal | The 15th of May. That's close to go-live, but okay.
+L102 | Saad | It's three screens. Find the unit, raise a complaint, issue a pass. I'll build those by the 15th.
+L103 | Iqbal | Good. Next, the signal at the gates. Ali, you were going to think about it.
+L104 | Ali | I did. So the question is what the guard app does when there's no internet and a visitor is standing there with a QR code.
+L105 | Bilal | Right now it would just show an error.
+L106 | Ali | Right, and the guard would open the gate anyway, or call the house. So the app has to work without a connection.
+L107 | Saad | How? The passes are on the server.
+L108 | Ali | We download them in advance. Every time the tablet has a connection, it gets all the valid passes for that day and keeps them on the device.
+L109 | Ali | Then the scan is checked on the tablet itself. And each scan is saved, and sent to the server when the signal comes back.
+L110 | Bilal | What if a resident creates a pass at two o'clock and the tablet last connected at noon?
+L111 | Ali | Then the tablet doesn't know about it. In that case the guard calls the house, like he does today.
+L112 | Saad | So it's not perfect, but it covers most visitors.
+L113 | Ali | It covers everything that was created before the last connection.
+L114 | Iqbal | Could we ask the society to install proper internet at both gates instead?
+L115 | Ali | We can ask, but the router goes off with the electricity, so we'd still need this.
+L116 | Saad | And cable to the back gate would mean digging up the road. I don't see them doing that before May.
+L117 | Bilal | How many passes are there on a normal day?
+L118 | Ali | The guards said around sixty or seventy visitors at the main gate, and maybe twenty at the back. So it's a small amount of data.
+L119 | Saad | And during Eid it could be five times that, but it's still small. Storage won't be a problem.
+L120 | Bilal | What happens if a resident cancels a pass after the tablet has downloaded it?
+L121 | Ali | The same as with a new pass. The tablet only finds out at the next connection, so for a while the old pass would still be accepted.
+L122 | Saad | I'm okay with the offline approach. I'll give Ali one endpoint that returns all the passes for the day.
+L123 | Iqbal | Then that's agreed. The guard app works offline, with the day's passes stored on the tablet and the scans synced later. Ali, when?
+L124 | Ali | Together with the rest of the guard app, the 8th of May.
+L125 | Iqbal | Okay, the 8th of May.
+L126 | Ali | But the difficult part is the storage and the sync queue, so I want that done early. I'll build those two by the 30th of April.
+L127 | Bilal | Before you build it, shouldn't we measure the signal properly? So far we only know what your phone showed.
+L128 | Ali | That would help. If one gate is fine, I can set the sync differently.
+L129 | Bilal | I'm going to the society on Thursday anyway. I'll test both gates, the main gate and the back gate, with the mobile signal and the Wi-Fi. I'll have the results by this Friday.
+L130 | Iqbal | Try it at different times of the day, if you can.
+L131 | Bilal | I'll do one round in the morning and one in the evening.
+L132 | Iqbal | Good. Let's take a two-minute break, and then we'll do the bills.
+L133 | Saad | Sure.
+L134 | Bilal | Okay.
+L135 | Iqbal | Alright, are we all back?
+L136 | Ali | Yes.
+L137 | Saad | Yes.
+L138 | Iqbal | Ali, before the bills, can you show us the guard prototype?
+L139 | Ali | Yes, I'm sharing my screen now. The icons are done. A green tick, a red cross, a camera, and a phone icon for calling the house. The Urdu labels are still pending.
+L140 | Bilal | The icons are very clear. I understood all of them without reading anything.
+L141 | Saad | The green and red are strong. Will that work in direct sunlight?
+L142 | Ali | I don't know yet. I tested it on my balcony and it was readable, but the tablet has a weaker screen.
+L143 | Bilal | I'd suggest we put it in front of real guards before you go further. What's clear to us may not be clear to them.
+L144 | Ali | Yes, I'd like that. Once the Urdu labels are in, I'll take it to the gate.
+L145 | Iqbal | Who's checking the Urdu itself?
+L146 | Ali | My father. He used to teach Urdu, so he's strict about it.
+L147 | Bilal | Then it's in good hands.
+L148 | Iqbal | On tablets, Mr. Tariq told me the society has ordered four. They have three gigabytes of RAM and an autofocus camera.
+L149 | Bilal | That's much better than I expected. When do they arrive?
+L150 | Iqbal | He said about two weeks.
+L151 | Iqbal | Now, the bills. Bilal, you wanted to raise something.
+L152 | Bilal | Yes. The first time we generate real bills is for June. If our amounts are wrong, three hundred and fifty families get a wrong bill in our first month.
+L153 | Saad | The calculation is simple. It's a fixed maintenance charge plus arrears.
+L154 | Bilal | The calculation is simple, but the arrears come from their register. And I've seen the register.
+L155 | Iqbal | So what do you suggest?
+L156 | Bilal | For June, we run both. We generate the bills in Society Hub, and the society also issues its usual paper bills. Then we compare them, unit by unit.
+L157 | Ali | So every resident gets two bills? That could confuse people.
+L158 | Bilal | They'd get one to pay, the paper one as usual. Ours is only to compare. That's only for the first month.
+L159 | Saad | I was going to say it's double work, but it's double work for the computer, not for us. It's fine.
+L160 | Iqbal | And the society's accounts team keeps their own process, so nothing is new for them. I like it.
+L161 | Iqbal | Okay, June bills for Block C run in parallel, ours and the paper ones. Bilal, will you take it?
+L162 | Bilal | Yes. The paper bills go out at the end of May, so ours have to be generated by Monday the 25th of May.
+L163 | Saad | That needs your master list to be finished, though. Without correct owners, there's nobody to bill.
+L164 | Bilal | Yes, it depends on the master list. If that slips again, this slips too.
+L165 | Iqbal | Understood. And the bill history? We said we'd look at it when Bilal has seen the files.
+L166 | Bilal | The accounts sheet only goes back to last July, and some months are missing.
+L167 | Saad | So twelve months isn't possible for everyone. Let me look at the data before we choose.
+L168 | Iqbal | Okay, we'll leave that until the list is clean.
+L169 | Bilal | Hosting was the other question. Last week we said we'd come back to it.
+L170 | Saad | Yes. I've been thinking about it. At the moment the dev server is on my usual cloud plan, and that's physically in Singapore.
+L171 | Bilal | So the residents' names, phone numbers and CNIC digits would be sitting in Singapore.
+L172 | Saad | Yes. It's common, but for a housing society I think people would be more comfortable if it stayed in Pakistan.
+L173 | Iqbal | Is there a law about it?
+L174 | Saad | There's been a draft data protection law for years. I don't know where it stands now.
+L175 | Iqbal | Let's not depend on that.
+L176 | Saad | There are a few good data centres in Islamabad and Lahore now. We could rent a server from one of them.
+L177 | Ali | Are they reliable? If the server goes down during Eid, the gates stop. Well, not completely, with the offline mode.
+L178 | Saad | The ones I've looked at have backup power and proper support. I'm comfortable with it.
+L179 | Bilal | I think it's the right thing to do. It's their personal data.
+L180 | Iqbal | Okay, then we host it in a Pakistani data centre, so the residents' data stays in the country. Saad, you'll handle that.
+L181 | Saad | Yes. I'll get quotes and choose one.
+L182 | Iqbal | What will it cost, roughly?
+L183 | Saad | I don't know yet. More than now, probably, but I don't have a number.
+L184 | Iqbal | Okay. Send it to me when you have it.
+L185 | Ali | One more idea. Since the guards are there all day, maybe the app could also let them report things, like a broken street light.
+L186 | Iqbal | Maybe later. I don't want to give the guards more than one job in the first version.
+L187 | Ali | Understood.
+L188 | Bilal | Can I ask about testing accounts? I need a few fake residents, with an owner, a tenant and an empty house.
+L189 | Saad | I'll add them to the dev server today. Are ten units enough?
+L190 | Bilal | Ten is enough.
+L191 | Iqbal | Okay, let's recap, so everybody is clear.
+L192 | Iqbal | The status emails continue every Monday. The designer has until Friday the 17th, and if the screens aren't in, we build from the wireframes.
+L193 | Bilal | The master list moves to the 24th. Two sheets are merged, one is left. And I test the signal at both gates by Friday.
+L194 | Iqbal | I send the conflicting units to the society office tomorrow, and I want their answers by the 24th.
+L195 | Saad | 1Link is at risk because of the bank. The assisted mode for elderly residents is mine, by the 15th of May. And the Pakistani hosting is mine too.
+L196 | Ali | The guard app works offline, that's mine, by the 8th of May, with the storage and the sync by the 30th of April. And I'm finishing the Urdu labels.
+L197 | Bilal | And the parallel bills for June, by the 25th of May.
+L198 | Iqbal | Very good. Is there anything I've missed?
+L199 | Saad | Only that I need the society's contact at the bank's head office, if Mr. Tariq has one.
+L200 | Iqbal | I'll ask him in today's email.
+L201 | Saad | Thank you.
+L202 | Iqbal | Okay, that's it. Thank you, everyone. Same time next Monday.
+L203 | Bilal | Thanks. Bye.
+L204 | Ali | Bye, everyone.
+L205 | Saad | Bye.

@@ -1,0 +1,52 @@
+{
+  "args": {
+    "model": "qwen2.5:3b",
+    "split": "validation",
+    "series": "",
+    "tail": 0.25,
+    "window": 20,
+    "tolerance": 2,
+    "check": true,
+    "tag": "v1"
+  },
+  "meetings": 20,
+  "windows": 194,
+  "failed": 0,
+  "seconds_per_window": 3.15,
+  "strict": {
+    "precision": 0.083,
+    "recall": 0.25,
+    "predicted": 96,
+    "correct": 8,
+    "gold": 28,
+    "found": 7,
+    "assignee_accuracy_on_found": "2/7"
+  },
+  "near": {
+    "precision": 0.26,
+    "recall": 0.75,
+    "predicted": 96,
+    "correct": 25,
+    "gold": 28,
+    "found": 21,
+    "assignee_accuracy_on_found": "8/17"
+  },
+  "checked_strict": {
+    "precision": 0.194,
+    "recall": 0.179,
+    "predicted": 31,
+    "correct": 6,
+    "gold": 28,
+    "found": 5,
+    "assignee_accuracy_on_found": "2/5"
+  },
+  "checked_near": {
+    "precision": 0.516,
+    "recall": 0.536,
+    "predicted": 31,
+    "correct": 16,
+    "gold": 28,
+    "found": 15,
+    "assignee_accuracy_on_found": "5/11"
+  }
+}

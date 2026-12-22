@@ -1,0 +1,254 @@
+{
+  "series_id": "P2",
+  "meeting_id": "P2-M4",
+  "meeting_number": 4,
+  "title": "Earlier exams, homework photos cancelled and go-live readiness",
+  "meeting_date": "2026-04-27",
+  "participants": [
+    {
+      "name": "Tanisha",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Amisha",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Anisha",
+      "role": "Flutter Mobile Developer and QA"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P2-D19",
+      "text": "Tanisha makes a short video tutorial in Urdu for teachers, as a backup in case the training is cut short.",
+      "evidence_lines": ["L041", "L042", "L043", "L044", "L045", "L200"],
+      "owner": "Tanisha",
+      "deadline": "2026-05-04",
+      "deadline_text": "By next Monday, the fourth of May",
+      "reason": "The principal now offers only thirty minutes for training, and teachers can rewatch a video on WhatsApp.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D20",
+      "text": "In August, teachers upload results on a fixed Excel template instead of entering them by hand on the portal.",
+      "evidence_lines": ["L157", "L159", "L161", "L162", "L163", "L205"],
+      "owner": "Amisha",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Nine subjects for 2,600 students is too much to type without mistakes, teachers already keep marks in Excel, and the import checking code can be reused.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D21",
+      "text": "Hold a go or no-go meeting with Mrs. Malik on 8 May, with three conditions: the UAT has passed, no critical bugs are open, and reconciliation is tested with a real bank file.",
+      "evidence_lines": ["L175", "L176", "L177", "L178", "L179", "L180", "L181", "L182", "L183", "L204"],
+      "owner": "Tanisha",
+      "deadline": "2026-05-08",
+      "deadline_text": "Friday the eighth of May",
+      "reason": "With exams and several deadlines so close to go-live, the team wants a clear checkpoint instead of hoping.",
+      "depends_on": ["P2-D17"]
+    },
+    {
+      "id": "P2-D22",
+      "text": "Show a privacy notice and consent screen at the first parent login, with the text approved by Mrs. Malik.",
+      "evidence_lines": ["L142", "L145", "L149", "L150", "L151", "L203"],
+      "owner": "Anisha",
+      "deadline": "2026-05-04",
+      "deadline_text": "by Monday the fourth",
+      "reason": "The app shows children's data, and the school's old admission form does not mention an app.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P2-D1",
+      "new_status": "Active",
+      "evidence_lines": ["L013", "L015", "L199"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Go-live stays on 11 May even though exams now start on 7 May, because the principal does not want to move it."
+    },
+    {
+      "decision_id": "P2-D5",
+      "new_status": "Completed",
+      "evidence_lines": ["L051", "L053", "L064"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Anisha finished importing the Johar Town data on Friday with zero errors on the last run."
+    },
+    {
+      "decision_id": "P2-D8",
+      "new_status": "Completed",
+      "evidence_lines": ["L067", "L068", "L070"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "OTP login and sibling linking both work on staging with the real data."
+    },
+    {
+      "decision_id": "P2-D10",
+      "new_status": "Delayed",
+      "evidence_lines": ["L024", "L026", "L036", "L200", "L201"],
+      "new_deadline": "2026-04-30",
+      "superseded_by": null,
+      "explanation": "Amisha lost three days to leave and the late-arrival option took longer, so the attendance page moves to Thursday 30 April."
+    },
+    {
+      "decision_id": "P2-D11",
+      "new_status": "At Risk",
+      "evidence_lines": ["L007", "L018", "L019", "L021", "L036", "L200"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Exams now start on 7 May, the principal offers only thirty minutes on 6 May, and the attendance page is late."
+    },
+    {
+      "decision_id": "P2-D12",
+      "new_status": "Cancelled",
+      "evidence_lines": ["L077", "L087", "L088", "L089", "L202"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Board photos show children's faces and names, which breaks the privacy rule, so the diary stays text only."
+    },
+    {
+      "decision_id": "P2-D14",
+      "new_status": "Active",
+      "evidence_lines": ["L099", "L103", "L113", "L201"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The challan PDF is done and the reconciliation upload is in progress, still aimed at 1 May."
+    },
+    {
+      "decision_id": "P2-D15",
+      "new_status": "Active",
+      "evidence_lines": ["L120", "L122"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Tanisha sent Mrs. Malik the SMS cost estimate, and it is not approved yet."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P2-T14",
+      "title": "Record the teacher video tutorial in Urdu",
+      "assignee": "Tanisha",
+      "due": "2026-05-04",
+      "decision_id": "P2-D19",
+      "evidence_lines": ["L045", "L046", "L047", "L200"]
+    },
+    {
+      "id": "P2-T15",
+      "title": "Write and share the go or no-go checklist",
+      "assignee": "Tanisha",
+      "due": "2026-05-06",
+      "decision_id": "P2-D21",
+      "evidence_lines": ["L194", "L204"]
+    },
+    {
+      "id": "P2-T16",
+      "title": "Draft the results Excel template",
+      "assignee": "Amisha",
+      "due": null,
+      "decision_id": "P2-D20",
+      "evidence_lines": ["L163", "L164"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P2-T7",
+      "new_status": "Blocked",
+      "evidence_lines": ["L118"]
+    },
+    {
+      "task_id": "P2-T9",
+      "new_status": "In Progress",
+      "evidence_lines": ["L024", "L026"]
+    },
+    {
+      "task_id": "P2-T10",
+      "new_status": "Cancelled",
+      "evidence_lines": ["L087", "L089"]
+    },
+    {
+      "task_id": "P2-T11",
+      "new_status": "In Progress",
+      "evidence_lines": ["L099", "L103"]
+    },
+    {
+      "task_id": "P2-T12",
+      "new_status": "Completed",
+      "evidence_lines": ["L105", "L106"]
+    },
+    {
+      "task_id": "P2-T13",
+      "new_status": "In Progress",
+      "evidence_lines": ["L126", "L128", "L207"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L016", "L017"],
+      "type": "hypothetical",
+      "note": "Going live with fees only is raised as something they might do if next week looks bad."
+    },
+    {
+      "lines": ["L038", "L039", "L040"],
+      "type": "rejected",
+      "note": "A PDF guide for teachers is suggested and rejected because they wouldn't read it."
+    },
+    {
+      "lines": ["L058", "L059"],
+      "type": "tentative",
+      "note": "A better message for twins in the error report is mentioned and left as 'let's see'."
+    },
+    {
+      "lines": ["L080", "L081", "L082"],
+      "type": "rejected",
+      "note": "Blurring faces automatically is suggested and dropped because it would miss some."
+    },
+    {
+      "lines": ["L083", "L084"],
+      "type": "rejected",
+      "note": "Asking teachers to keep children out of photos is suggested and dismissed as unreliable."
+    },
+    {
+      "lines": ["L092", "L093"],
+      "type": "tentative",
+      "note": "Anisha may ask a teacher to try voice typing. The team adopts nothing."
+    },
+    {
+      "lines": ["L116", "L117"],
+      "type": "question",
+      "note": "Whether parents may pay part of a voucher is asked and not answered."
+    },
+    {
+      "lines": ["L123", "L124"],
+      "type": "opinion",
+      "note": "Amisha and Tanisha expect the SMS budget to be approved, but it has not been."
+    },
+    {
+      "lines": ["L143", "L144"],
+      "type": "question",
+      "note": "What happens when a parent does not agree to the notice is left for the school to say."
+    },
+    {
+      "lines": ["L165", "L166", "L167"],
+      "type": "postponed",
+      "note": "Result graphs are suggested and put off until July."
+    },
+    {
+      "lines": ["L168", "L169"],
+      "type": "status_report",
+      "note": "Amisha reports that staging went down twice. No action is agreed."
+    },
+    {
+      "lines": ["L192", "L193"],
+      "type": "hypothetical",
+      "note": "Going live after the exams is only what would probably happen after a no-go."
+    },
+    {
+      "lines": ["L197", "L198"],
+      "type": "postponed",
+      "note": "Telling the other campuses about the pilot waits until after the go or no-go meeting."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+ "meeting": "dc9aca11-7db8-4442-92d4-af5d369f2164",
+ "answer_file": "recordings\\P1\\P1-M4.answer.json",
+ "summary": {
+  "decisions": 8,
+  "tasks": 17,
+  "dependencies": 0,
+  "review_items": 7,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 232,
+   "lines_yes": 67,
+   "unreadable": 0,
+   "spans": 8,
+   "review_spans": 4
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 17,
+   "kept": 15,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 202,
+   "candidates": 103,
+   "applied": 14,
+   "review_items": 13,
+   "task_links": 11,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L217",
+ "decisions": {
+  "saved": 8,
+  "right": 3,
+  "repeats": 1,
+  "precision": 0.375,
+  "answer_items": 5,
+  "found": 3,
+  "recall": 0.6,
+  "person_right": "2 of 3",
+  "missed": [
+   "P1-D21: If JazzCash isn't live by Wednesday 4 March, launch the pilot on the 9th with cash on delivery only and switch JazzCash on later, with Ayesha making the call on the 4th.",
+   "P1-D23: Put daily database backups and uptime monitoring in place before launch, owned by Bilal, by Wednesday 4 March."
+  ],
+  "items": [
+   {
+    "line": 100,
+    "text": "Hamza Sheikh will build the switch and hide the option in the app.",
+    "person": "Hamza Sheikh",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 122,
+    "text": "We'll go with SwiftSMS as the main vendor, and TextLink as an automatic fallback if the code isn't delivered in thirty seconds.",
+    "person": "Bilal Qureshi",
+    "answer": "P1-D20",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 136,
+    "text": "Sana Javed will test the backup vendor's solution with her Zong number.",
+    "person": "Bilal Qureshi",
+    "answer": "P1-D20",
+    "result": "repeat"
+   },
+   {
+    "line": 157,
+    "text": "Hire a freelance QA tester for two weeks, eighty thousand from contingency, Sana Javed will own it, and the hiring will be done by Friday.",
+    "person": "Sana Javed",
+    "answer": "P1-D22",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 174,
+    "text": "We'll do daily backups and monitoring.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 205,
+    "text": "We'll hold a phase two planning session with the client after Eid.",
+    "person": "Ayesha Siddiqui",
+    "answer": "P1-D24",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 223,
+    "text": "we'll go with the launch on the ninth",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 232,
+    "text": "someone sends the invite",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 17,
+  "right": 4,
+  "repeats": 2,
+  "precision": 0.235,
+  "answer_items": 4,
+  "found": 4,
+  "recall": 1.0,
+  "person_right": "3 of 4",
+  "missed": [],
+  "items": [
+   {
+    "line": 20,
+    "text": "Worked on menu editing, image upload with compression, and the orders tab",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 30,
+    "text": "Will cover accepting an order, marking it as ready, changing a price, and marking an item as sold out",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 63,
+    "text": "Work on getting approval for live payments",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 71,
+    "text": "Forward the signed form to compliance",
+    "person": "Farhan",
+    "result": "wrong"
+   },
+   {
+    "line": 102,
+    "text": "Hide the option for users who have not turned on the flag",
+    "person": "Hamza Sheikh",
+    "answer": "P1-T16",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 120,
+    "text": "Work out a backup plan for SwiftSMS",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 136,
+    "text": "Test the backup vendor",
+    "person": "Bilal Qureshi",
+    "answer": "P1-T13",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 140,
+    "text": "The team will have to find a way to test the app during the launch period",
+    "person": "Sana Javed",
+    "result": "wrong"
+   },
+   {
+    "line": 160,
+    "text": "Be available for the team meeting on Friday to discuss the project's progress and any issues that arose during the week",
+    "person": "Sana Javed",
+    "answer": "P1-T14",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 162,
+    "text": "Post the job listing on freelancer groups by Friday",
+    "person": "Unassigned",
+    "answer": "P1-T14",
+    "result": "repeat"
+   },
+   {
+    "line": 184,
+    "text": "Daily database backups and uptime monitoring",
+    "person": "Unassigned",
+    "answer": "P1-T15",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 190,
+    "text": "Set up the snapshots and alerts",
+    "person": "Bilal Qureshi",
+    "answer": "P1-T15",
+    "result": "repeat"
+   },
+   {
+    "line": 203,
+    "text": "Hold a phase two planning session with the client after Eid",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 220,
+    "text": "Recap the meeting's progress",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 231,
+    "text": "Work on phase two planning after Eid",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 232,
+    "text": "someone sends the invite",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 233,
+    "text": "someone sends the invite",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 4,
+  "right": 0,
+  "repeats": 0,
+  "precision": 0.0,
+  "answer_items": 5,
+  "found": 0,
+  "recall": 0.0,
+  "person_right": "0 of 0",
+  "missed": [
+   "P1-D20: Keep SwiftSMS as the main OTP vendor and add TextLink as an automatic fallback whenever a code isn't delivered within 30 seconds, built by Bilal by Tuesday 3 March.",
+   "P1-D21: If JazzCash isn't live by Wednesday 4 March, launch the pilot on the 9th with cash on delivery only and switch JazzCash on later, with Ayesha making the call on the 4th.",
+   "P1-D22: Hire a freelance QA tester for two weeks, paid PKR 80,000 from contingency, to cover Sana's leave and launch week, with Sana hiring by Friday.",
+   "P1-D23: Put daily database backups and uptime monitoring in place before launch, owned by Bilal, by Wednesday 4 March.",
+   "P1-D24: Hold a phase two planning session with the client after Eid, with no date set yet."
+  ],
+  "items": [
+   {
+    "line": 8,
+    "text": "I'll start with good news. Qureshi sahab approved the change request on Thursday. The full three hundred thousand, no bargaining. No bargaining? That's a surprise. I sent him the draft you all checked on Wednesday, and he called on Thursday morning and said yes. I think he really wants iftar ordering.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 24,
+    "text": "And that means I can start the training earlier. I don't have to wait for the week of the second.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 74,
+    "text": "Which means the launch on the ninth is at risk. I don't want to pretend it isn't.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 210,
+    "text": "Maybe the client. Maybe nobody. It's just a thought. Let's see how the beta goes first.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "tentative"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "3 of 5"
+}

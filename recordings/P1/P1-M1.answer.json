@@ -14,7 +14,7 @@
     {
       "id": "P1-D1",
       "text": "Build the app in Flutter as a single codebase, releasing the pilot on Android only and iOS later, with Hamza owning the app side.",
-      "evidence_lines": ["L046", "L047", "L049", "L050", "L273"],
+      "evidence_lines": ["L038", "L039", "L041", "L042", "L251"],
       "owner": "Hamza",
       "deadline": null,
       "deadline_text": null,
@@ -24,7 +24,7 @@
     {
       "id": "P1-D2",
       "text": "Host the backend on AWS in the Mumbai region with hosting capped at PKR 60,000 a month, and have staging live by the 13th.",
-      "evidence_lines": ["L080", "L082", "L084", "L086", "L265"],
+      "evidence_lines": ["L072", "L074", "L076", "L078", "L245"],
       "owner": "Bilal",
       "deadline": "2026-02-13",
       "deadline_text": "the Friday after, the thirteenth",
@@ -34,7 +34,7 @@
     {
       "id": "P1-D3",
       "text": "Use JazzCash for online payments alongside cash on delivery, with Bilal completing the integration by the 20th.",
-      "evidence_lines": ["L110", "L111", "L112", "L120", "L121", "L263"],
+      "evidence_lines": ["L102", "L103", "L104", "L112", "L113", "L243"],
       "owner": "Bilal",
       "deadline": "2026-02-20",
       "deadline_text": "by the twentieth",
@@ -44,7 +44,7 @@
     {
       "id": "P1-D4",
       "text": "Run the pilot with five restaurants in Clifton and DHA instead of all twelve, with Ayesha getting the client to confirm which five by next Monday.",
-      "evidence_lines": ["L150", "L154", "L155", "L156", "L277"],
+      "evidence_lines": ["L135", "L139", "L140", "L141", "L255"],
       "owner": "Ayesha",
       "deadline": "2026-02-09",
       "deadline_text": "by next Monday",
@@ -54,7 +54,7 @@
     {
       "id": "P1-D5",
       "text": "Use Google Maps Platform for address search and drop-off pins, owned by Hamza.",
-      "evidence_lines": ["L171", "L183", "L184", "L186", "L273"],
+      "evidence_lines": ["L155", "L167", "L168", "L170", "L251"],
       "owner": "Hamza",
       "deadline": null,
       "deadline_text": null,
@@ -64,7 +64,7 @@
     {
       "id": "P1-D6",
       "text": "Hold a weekly Friday demo call with Qureshi sahab, which Ayesha sets up and runs.",
-      "evidence_lines": ["L241", "L251", "L252", "L253", "L277"],
+      "evidence_lines": ["L224", "L234", "L235", "L236", "L255"],
       "owner": "Ayesha",
       "deadline": null,
       "deadline_text": null,
@@ -74,7 +74,7 @@
     {
       "id": "P1-D7",
       "text": "Ship the pilot bilingual in English and Urdu, with Sana managing a freelance translator and the Urdu strings back by the 20th.",
-      "evidence_lines": ["L208", "L209", "L210", "L214", "L215", "L275"],
+      "evidence_lines": ["L191", "L192", "L193", "L197", "L198", "L253"],
       "owner": "Sana",
       "deadline": "2026-02-20",
       "deadline_text": "by the twentieth",
@@ -90,7 +90,7 @@
       "assignee": "Bilal",
       "due": "2026-02-06",
       "decision_id": "P1-D3",
-      "evidence_lines": ["L115", "L116", "L117", "L263"]
+      "evidence_lines": ["L107", "L108", "L109", "L243"]
     },
     {
       "id": "P1-T2",
@@ -98,7 +98,7 @@
       "assignee": "Bilal",
       "due": "2026-02-13",
       "decision_id": "P1-D2",
-      "evidence_lines": ["L087", "L088", "L089", "L265"]
+      "evidence_lines": ["L079", "L080", "L081", "L245"]
     },
     {
       "id": "P1-T3",
@@ -106,7 +106,7 @@
       "assignee": "Ayesha",
       "due": "2026-02-09",
       "decision_id": "P1-D4",
-      "evidence_lines": ["L162", "L164", "L277"]
+      "evidence_lines": ["L147", "L149", "L255"]
     },
     {
       "id": "P1-T4",
@@ -114,7 +114,7 @@
       "assignee": "Sana",
       "due": "2026-02-11",
       "decision_id": "P1-D1",
-      "evidence_lines": ["L225", "L227", "L229", "L230", "L275"]
+      "evidence_lines": ["L208", "L210", "L212", "L213", "L253"]
     },
     {
       "id": "P1-T5",
@@ -122,88 +122,88 @@
       "assignee": "Hamza",
       "due": "2026-02-11",
       "decision_id": "P1-D1",
-      "evidence_lines": ["L094", "L095", "L273"]
+      "evidence_lines": ["L086", "L087", "L251"]
     }
   ],
   "task_updates": [],
   "non_decisions": [
     {
-      "lines": ["L021"],
+      "lines": ["L013"],
       "type": "status_report",
       "note": "Reports that the contract was signed and the advance paid; nothing is decided."
     },
     {
-      "lines": ["L029", "L030"],
+      "lines": ["L021", "L022"],
       "type": "opinion",
       "note": "Complaints that the client brief is vague and contradictory; no action is agreed."
     },
     {
-      "lines": ["L035", "L043"],
+      "lines": ["L027", "L035"],
       "type": "proposal",
       "note": "Bilal raises going native Android with Kotlin but drops it himself; nobody adopts it."
     },
     {
-      "lines": ["L051", "L052"],
+      "lines": ["L043", "L044"],
       "type": "hypothetical",
       "note": "Discusses what an iOS pilot would require if the client insisted; the client has not asked."
     },
     {
-      "lines": ["L055", "L056", "L057", "L058"],
+      "lines": ["L047", "L048", "L049", "L050"],
       "type": "proposal",
       "note": "Sana suggests a basic rider screen; Ayesha declines it for the pilot and Sana parks it."
     },
     {
-      "lines": ["L063", "L064", "L065", "L066"],
+      "lines": ["L055", "L056", "L057", "L058"],
       "type": "rejected",
       "note": "Running the whole backend on Firebase is rejected as too expensive at scale."
     },
     {
-      "lines": ["L091", "L092"],
+      "lines": ["L083", "L084"],
       "type": "tentative",
       "note": "Hamza floats a serverless API; Bilal pushes it to maybe after the pilot."
     },
     {
-      "lines": ["L105", "L106"],
+      "lines": ["L097", "L098"],
       "type": "question",
       "note": "Sana asks whether Easypaisa will be supported; the answer is only 'eventually, probably'."
     },
     {
-      "lines": ["L107"],
+      "lines": ["L099"],
       "type": "postponed",
       "note": "The Easypaisa decision is explicitly deferred until JazzCash is working."
     },
     {
-      "lines": ["L157", "L158"],
+      "lines": ["L142", "L143"],
       "type": "hypothetical",
       "note": "Adding the other seven restaurants after Eid depends on the pilot going well and on the client."
     },
     {
-      "lines": ["L178", "L179"],
+      "lines": ["L162", "L163"],
       "type": "tentative",
       "note": "Caching address lookups is suggested, but Bilal wants to see real costs first."
     },
     {
-      "lines": ["L202", "L203", "L204", "L205"],
+      "lines": ["L185", "L186", "L187", "L188"],
       "type": "rejected",
       "note": "Using Roman Urdu instead of Urdu script is proposed and rejected."
     },
     {
-      "lines": ["L216", "L217", "L218"],
+      "lines": ["L199", "L200", "L201"],
       "type": "tentative",
       "note": "Dark mode is left as a 'maybe' and is not a priority."
     },
     {
-      "lines": ["L219", "L223"],
+      "lines": ["L202", "L206"],
       "type": "status_report",
       "note": "Sana reports that the mood board and draft palette are done and uploaded."
     },
     {
-      "lines": ["L234", "L235", "L236", "L237", "L238"],
+      "lines": ["L217", "L218", "L219", "L220", "L221"],
       "type": "postponed",
       "note": "Hamza asks whether to use Twilio for OTP; the vendor choice is deferred to next Monday."
     },
     {
-      "lines": ["L282", "L284"],
+      "lines": ["L260", "L262"],
       "type": "postponed",
       "note": "Concern about shorter Ramadan working hours is acknowledged but left for later."
     }

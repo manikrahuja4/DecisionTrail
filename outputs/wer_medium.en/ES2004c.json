@@ -1,0 +1,2846 @@
+[
+ {
+  "id": 0,
+  "start": 0.0,
+  "end": 80.11,
+  "text": "I'll wait until you're all done."
+ },
+ {
+  "id": 1,
+  "start": 80.11,
+  "end": 82.11,
+  "text": "Welcome back everybody."
+ },
+ {
+  "id": 2,
+  "start": 82.11,
+  "end": 83.11,
+  "text": "After lunch."
+ },
+ {
+  "id": 3,
+  "start": 83.11,
+  "end": 85.11,
+  "text": "Hope you've had fun."
+ },
+ {
+  "id": 4,
+  "start": 85.11,
+  "end": 86.11,
+  "text": "Right."
+ },
+ {
+  "id": 5,
+  "start": 86.11,
+  "end": 91.11,
+  "text": "This is our conceptual design meeting."
+ },
+ {
+  "id": 6,
+  "start": 91.11,
+  "end": 96.11,
+  "text": "I think we're slightly ahead of ourselves from the last meeting."
+ },
+ {
+  "id": 7,
+  "start": 96.11,
+  "end": 98.11,
+  "text": "Yeah, I was getting the impression as well."
+ },
+ {
+  "id": 8,
+  "start": 98.11,
+  "end": 101.11,
+  "text": "I think, yeah."
+ },
+ {
+  "id": 9,
+  "start": 101.11,
+  "end": 112.1,
+  "text": "This is where we talk about properties, materials, user interface, and trend watching."
+ },
+ {
+  "id": 10,
+  "start": 112.1,
+  "end": 122.1,
+  "text": "So I think we've touched on a few things to do with that already, but we'll just go over it."
+ },
+ {
+  "id": 11,
+  "start": 122.1,
+  "end": 136.1,
+  "text": "The minutes from last time, we had a couple of changes in our plans in that we couldn't use teletext, it wasn't going to be a control for everything,"
+ },
+ {
+  "id": 12,
+  "start": 136.1,
+  "end": 142.1,
+  "text": "and that we had to incorporate the image of a company into it sometime."
+ },
+ {
+  "id": 13,
+  "start": 142.1,
+  "end": 151.1,
+  "text": "We have decided on leaving out the voice recognition."
+ },
+ {
+  "id": 14,
+  "start": 151.1,
+  "end": 158.94,
+  "text": "we've decided on there being a flip design and a different shape from what's"
+ },
+ {
+  "id": 15,
+  "start": 158.94,
+  "end": 183.82,
+  "text": "normal. You were going to look into the rechargeable batteries and we were going to think about the port and an alarm for getting it lost and things like that and our market was going to be"
+ },
+ {
+  "id": 16,
+  "start": 183.82,
+  "end": 226.18,
+  "text": "So we decided on our market and so this feedback from the marketing department is really about"
+ },
+ {
+  "id": 17,
+  "start": 226.18,
+  "end": 236.46,
+  "text": "trend watching. The methods we use to decide on current trends and so on, market trends,"
+ },
+ {
+  "id": 18,
+  "start": 236.46,
+  "end": 244.66,
+  "text": "We did our usual market research study with our 100 subjects and the general feedback"
+ },
+ {
+  "id": 19,
+  "start": 244.66,
+  "end": 251.42,
+  "text": "from them is that the most...I'm sorry, I'm slightly tongue-tied after lunch, sorry."
+ },
+ {
+  "id": 20,
+  "start": 251.42,
+  "end": 255.76,
+  "text": "We decided on the most important aspect required in a remote control device and we'll come"
+ },
+ {
+  "id": 21,
+  "start": 255.76,
+  "end": 256.76,
+  "text": "to that later."
+ },
+ {
+  "id": 22,
+  "start": 256.76,
+  "end": 258.72,
+  "text": "So that was one of the first things we did."
+ },
+ {
+  "id": 23,
+  "start": 258.72,
+  "end": 264.18,
+  "text": "Also with our company being forerunners in putting fashion into technology, we also looked"
+ },
+ {
+  "id": 24,
+  "start": 264.18,
+  "end": 270.94,
+  "text": "a fashion update using our consultants on fashion and design in Paris and Milan. So"
+ },
+ {
+  "id": 25,
+  "start": 270.94,
+  "end": 275.9,
+  "text": "the general findings from that was that in the market trends, the most important aspects"
+ },
+ {
+  "id": 26,
+  "start": 275.9,
+  "end": 283.38,
+  "text": "for remote controls were, people want a fancy look and feel rather than the current functional"
+ },
+ {
+  "id": 27,
+  "start": 283.38,
+  "end": 288.82,
+  "text": "look and feel of remote controls. They also want a remote control to be technologically"
+ },
+ {
+  "id": 28,
+  "start": 288.82,
+  "end": 293.82,
+  "text": "innovative, and of course, as you predicted, that it should be easy to use."
+ },
+ {
+  "id": 29,
+  "start": 293.82,
+  "end": 297.54,
+  "text": "Now I should point out that the first of those findings,"
+ },
+ {
+  "id": 30,
+  "start": 297.54,
+  "end": 301.86,
+  "text": "fantasy look and feel, is the most important. It's twice as important as the second,"
+ },
+ {
+  "id": 31,
+  "start": 301.86,
+  "end": 306.42,
+  "text": "technologically innovative, which is in turn twice as important as being easy to use."
+ },
+ {
+  "id": 32,
+  "start": 306.42,
+  "end": 310.82,
+  "text": "So possibly that the feature that we put first is actually third."
+ },
+ {
+  "id": 33,
+  "start": 310.82,
+  "end": 315.82,
+  "text": "It's still important, but it's third in order of preference for the subject that we looked at."
+ },
+ {
+  "id": 34,
+  "start": 315.82,
+  "end": 323.32,
+  "text": "Okay. Now the fashion update, which relates to very personal preferences among our subject"
+ },
+ {
+  "id": 35,
+  "start": 323.32,
+  "end": 329.32,
+  "text": "group, we found from our consultants in Paris and Milan, who attended all the design and"
+ },
+ {
+  "id": 36,
+  "start": 329.32,
+  "end": 333.82,
+  "text": "fashion fairs then, that fruit and vegetables are going to be the theme for clothes, shoes"
+ },
+ {
+  "id": 37,
+  "start": 333.82,
+  "end": 338.32,
+  "text": "and furniture. So should we be thinking of using something like that in our remote control"
+ },
+ {
+  "id": 38,
+  "start": 338.32,
+  "end": 345.32,
+  "text": "design too? There also seems to be a trend towards a spongy feel to materials, again"
+ },
+ {
+  "id": 39,
+  "start": 345.32,
+  "end": 350.36,
+  "text": "in contrast to last year. So a lot of interesting feedback there both from our market research"
+ },
+ {
+  "id": 40,
+  "start": 350.36,
+  "end": 355.16,
+  "text": "departments and from our people in Paris in Milan. It'll be interesting to see what our"
+ },
+ {
+  "id": 41,
+  "start": 355.16,
+  "end": 363.0,
+  "text": "design people make of that. Okay thank you very much. Let's start from the inside and work our"
+ },
+ {
+  "id": 42,
+  "start": 363.0,
+  "end": 388.91,
+  "text": "way out. Yeah okay. Unless anyone has any questions about that? Not yet? I hate those"
+ },
+ {
+  "id": 43,
+  "start": 388.91,
+  "end": 395.91,
+  "text": "little things. Especially if you do them on too tight and you can't get the leverage on"
+ },
+ {
+  "id": 44,
+  "start": 395.91,
+  "end": 412.6,
+  "text": "them to undo them."
+ },
+ {
+  "id": 45,
+  "start": 412.6,
+  "end": 418.76,
+  "text": "This is all about the design of the edge components and the availability of the components we"
+ },
+ {
+  "id": 46,
+  "start": 418.76,
+  "end": 423.56,
+  "text": "have in stock at the moment."
+ },
+ {
+  "id": 47,
+  "start": 423.56,
+  "end": 433.08,
+  "text": "Just into the method, the main idea of the whole thing is just so you just press buttons"
+ },
+ {
+  "id": 48,
+  "start": 433.08,
+  "end": 438.0,
+  "text": "and it should activate things on the TV and we discussed last meeting it should be easy"
+ },
+ {
+  "id": 49,
+  "start": 438.0,
+  "end": 440.32,
+  "text": "to find."
+ },
+ {
+  "id": 50,
+  "start": 440.32,
+  "end": 445.24,
+  "text": "Also in this study I've looked into the availability of some of the materials because some of the"
+ },
+ {
+  "id": 51,
+  "start": 445.24,
+  "end": 451.96,
+  "text": "the things that we looked at last time unfortunately aren't available."
+ },
+ {
+  "id": 52,
+  "start": 451.96,
+  "end": 459.96,
+  "text": "Findings, I've got my nice little picture there. This is the chip called the TA-11-835"
+ },
+ {
+  "id": 53,
+  "start": 459.96,
+  "end": 464.84,
+  "text": "which is what's used in pretty much every remote control because it sends out standard"
+ },
+ {
+  "id": 54,
+  "start": 464.84,
+  "end": 474.84,
+  "text": "signals based on your input and it's pretty much used for all TV remotes at the moment."
+ },
+ {
+  "id": 55,
+  "start": 474.84,
+  "end": 484.52,
+  "text": "and then we we're looking into battery options there's actually no rechargeable option available"
+ },
+ {
+  "id": 56,
+  "start": 484.52,
+  "end": 491.96,
+  "text": "so we i saw the um the standard double a and triple a which we thought were a bit"
+ },
+ {
+  "id": 57,
+  "start": 491.96,
+  "end": 497.56,
+  "text": "a bit too bulky at the moment dynamo charging i thought that that might be a bit silly to be"
+ },
+ {
+  "id": 58,
+  "start": 497.56,
+  "end": 503.0,
+  "text": "to be honest people what it's it's basically like wind up radio right so you wind up your"
+ },
+ {
+  "id": 59,
+  "start": 503.0,
+  "end": 509.48,
+  "text": "remote control before you use it. How long can you get out of that? Can you pick it up"
+ },
+ {
+  "id": 60,
+  "start": 509.48,
+  "end": 514.44,
+  "text": "and then wind it for two minutes and then that's it for the night? Yeah, I presume."
+ },
+ {
+  "id": 61,
+  "start": 514.44,
+  "end": 521.96,
+  "text": "You wouldn't have to wind it for very long, but I don't think it's really necessary when"
+ },
+ {
+  "id": 62,
+  "start": 521.96,
+  "end": 528.68,
+  "text": "you think of the next two options like the solar charging, because most people have the"
+ },
+ {
+  "id": 63,
+  "start": 528.68,
+  "end": 532.68,
+  "text": "the light on in the room anyway, so they could get when you got TV."
+ },
+ {
+  "id": 64,
+  "start": 532.68,
+  "end": 536.68,
+  "text": "Does this light charge a sunlight up? Artificial?"
+ },
+ {
+  "id": 65,
+  "start": 536.68,
+  "end": 540.68,
+  "text": "Is it? Oh right."
+ },
+ {
+  "id": 66,
+  "start": 540.68,
+  "end": 544.68,
+  "text": "Regarding the sizes, which one do you think it will be like? Because we have to take into consideration"
+ },
+ {
+  "id": 67,
+  "start": 544.68,
+  "end": 548.68,
+  "text": "the size also. So maybe standard AAA might take less space"
+ },
+ {
+  "id": 68,
+  "start": 548.68,
+  "end": 552.68,
+  "text": "or Dynamo might take more space. Yeah, it would."
+ },
+ {
+  "id": 69,
+  "start": 552.68,
+  "end": 556.68,
+  "text": "The Dynamo would take more space because you'd actually need a physical sort of handle to wind up."
+ },
+ {
+  "id": 70,
+  "start": 556.68,
+  "end": 562.08,
+  "text": "wind up. I'm pretty sure that solar is from the sun. Yeah, okay. I don't think it counts."
+ },
+ {
+  "id": 71,
+  "start": 562.08,
+  "end": 568.28,
+  "text": "Artificial light, no. But I mean, that's not many, you don't want to limit your market,"
+ },
+ {
+  "id": 72,
+  "start": 568.28,
+  "end": 571.68,
+  "text": "I mean people who live in basement flats, there's not that many people. I know, different"
+ },
+ {
+  "id": 73,
+  "start": 571.68,
+  "end": 575.48,
+  "text": "parts of the world. There are people. If we're upper marketing internationally. Yeah, and"
+ },
+ {
+  "id": 74,
+  "start": 575.48,
+  "end": 582.28,
+  "text": "most people, most people also watch TV in the night anyway. But then it would be charging"
+ },
+ {
+  "id": 75,
+  "start": 582.28,
+  "end": 587.08,
+  "text": "of the day. I think the point is that it charges through the day and then got it charged."
+ },
+ {
+  "id": 76,
+  "start": 587.08,
+  "end": 594.44,
+  "text": "But I think the next one's the best anyway, the kinetic charging, which is like, you get it in"
+ },
+ {
+  "id": 77,
+  "start": 594.44,
+  "end": 601.48,
+  "text": "wristwatches and you don't even notice it. I mean the amount of probably moving around you'd be"
+ },
+ {
+  "id": 78,
+  "start": 601.48,
+  "end": 606.04,
+  "text": "doing all the time would charge it up. I don't think you'd ever need to actually physically"
+ },
+ {
+  "id": 79,
+  "start": 606.04,
+  "end": 611.48,
+  "text": "start shaking it up to make it work. And are this like, what is the life of the kinetic battery?"
+ },
+ {
+  "id": 80,
+  "start": 612.28,
+  "end": 613.78,
+  "text": "It runs for a long time?"
+ },
+ {
+  "id": 81,
+  "start": 613.78,
+  "end": 621.78,
+  "text": "Yeah, it charges into some form of, it's a smaller cell, which it charges into,"
+ },
+ {
+  "id": 82,
+  "start": 621.78,
+  "end": 628.78,
+  "text": "and the size of a watch battery, because they use them quite frequently in watches,"
+ },
+ {
+  "id": 83,
+  "start": 628.78,
+  "end": 637.78,
+  "text": "and that would last for, well, I'm not entirely sure how long it would last,"
+ },
+ {
+  "id": 84,
+  "start": 637.78,
+  "end": 639.78,
+  "text": "but I've never seen one run out."
+ },
+ {
+  "id": 85,
+  "start": 639.78,
+  "end": 645.78,
+  "text": "But then if you think about a watch, it's on your wrist, so it's on your body the whole time."
+ },
+ {
+  "id": 86,
+  "start": 645.78,
+  "end": 649.78,
+  "text": "So you're walking around, you're doing things, it is moving a lot of the time."
+ },
+ {
+  "id": 87,
+  "start": 649.78,
+  "end": 655.78,
+  "text": "I mean, you switch the TV on, then you put it on the side, then you pick it up to change it, and then you put it on the side."
+ },
+ {
+  "id": 88,
+  "start": 655.78,
+  "end": 657.78,
+  "text": "Is it really going to be enough?"
+ },
+ {
+  "id": 89,
+  "start": 657.78,
+  "end": 669.38,
+  "text": "I think it is, because if you think about it, the watch, although it's only a tiny amount, it's always moving for the whole day."
+ },
+ {
+  "id": 90,
+  "start": 669.38,
+  "end": 674.94,
+  "text": "they don't run out overnight when you leave them on the side and for the same"
+ },
+ {
+  "id": 91,
+  "start": 674.94,
+  "end": 679.3,
+  "text": "the same reason you're only using it for an incredibly short amount of time just"
+ },
+ {
+  "id": 92,
+  "start": 679.3,
+  "end": 684.24,
+  "text": "to send the signal and then you're finished with it no no I don't I don't"
+ },
+ {
+  "id": 93,
+  "start": 684.24,
+  "end": 690.7,
+  "text": "think referring back to solar charging is that compatible with standard"
+ },
+ {
+  "id": 94,
+  "start": 690.7,
+  "end": 694.04,
+  "text": "batteries I mean could people put standard batteries in but with us you"
+ },
+ {
+  "id": 95,
+  "start": 694.04,
+  "end": 696.54,
+  "text": "know they could leave it in the sunlight for solar charging or the two things not"
+ },
+ {
+  "id": 96,
+  "start": 696.54,
+  "end": 703.34,
+  "text": "compatible? Yeah I think you could have a dual power thing but the thing with the"
+ },
+ {
+  "id": 97,
+  "start": 703.34,
+  "end": 708.22,
+  "text": "solar cells is you would need to put them on the case and they because if you"
+ },
+ {
+  "id": 98,
+  "start": 708.22,
+  "end": 713.82,
+  "text": "like on a calculator they they're quite they're quite big and they all they all"
+ },
+ {
+  "id": 99,
+  "start": 713.82,
+  "end": 722.86,
+  "text": "look identical. So that would be expensive as well? They're expensive. What kind of price they were looking at for, I presume the normal batteries are the cheapest?"
+ },
+ {
+  "id": 100,
+  "start": 722.86,
+  "end": 728.74,
+  "text": "Yeah, the normal batteries would be the cheapest. I presume then it would actually be the the solar charging ones"
+ },
+ {
+  "id": 101,
+  "start": 729.46,
+  "end": 731.46,
+  "text": "but the"
+ },
+ {
+  "id": 102,
+  "start": 732.06,
+  "end": 735.8,
+  "text": "It's I think they're not very resistant to"
+ },
+ {
+  "id": 103,
+  "start": 736.86,
+  "end": 739.32,
+  "text": "Dropping because if you drop stuff, yeah"
+ },
+ {
+  "id": 104,
+  "start": 739.32,
+  "end": 745.1,
+  "text": "if you if you have the size you'd need to charge a remote wouldn't be that big but I mean if"
+ },
+ {
+  "id": 105,
+  "start": 745.82,
+  "end": 748.74,
+  "text": "Remotes always get thrown around and stuff. So I"
+ },
+ {
+  "id": 106,
+  "start": 749.9,
+  "end": 751.9,
+  "text": "Think yeah, practically"
+ },
+ {
+  "id": 107,
+  "start": 752.86,
+  "end": 759.86,
+  "text": "I mean calculators you don't really throw around a lot. Whereas remotes you do, they can't do."
+ },
+ {
+  "id": 108,
+  "start": 759.86,
+  "end": 762.86,
+  "text": "Don't calculators have a battery in them as well?"
+ },
+ {
+  "id": 109,
+  "start": 762.86,
+  "end": 766.86,
+  "text": "Yeah they do, they've got dual things but the batteries are smaller I think."
+ },
+ {
+  "id": 110,
+  "start": 766.86,
+  "end": 774.86,
+  "text": "The question is like, sorry, which one would last the longest? Because we don't want customers to be like charging a mobile phone everyday."
+ },
+ {
+  "id": 111,
+  "start": 774.86,
+  "end": 779.86,
+  "text": "Or remote control like. So look at the life also."
+ },
+ {
+  "id": 112,
+  "start": 779.86,
+  "end": 790.02,
+  "text": "Yeah, if you had something using the standard batteries and the solar charging, I don't"
+ },
+ {
+  "id": 113,
+  "start": 790.02,
+  "end": 796.26,
+  "text": "think you'd, I think it would, well you know how long the standard AA's would last in."
+ },
+ {
+  "id": 114,
+  "start": 796.26,
+  "end": 799.42,
+  "text": "It would just detract from the attractiveness of the whole feature."
+ },
+ {
+  "id": 115,
+  "start": 799.42,
+  "end": 800.42,
+  "text": "Yeah, I think it would."
+ },
+ {
+  "id": 116,
+  "start": 800.42,
+  "end": 801.42,
+  "text": "It's not going to add anything."
+ },
+ {
+  "id": 117,
+  "start": 801.42,
+  "end": 802.42,
+  "text": "Okay."
+ },
+ {
+  "id": 118,
+  "start": 802.42,
+  "end": 803.42,
+  "text": "Can we add in an attachment to clothing feature?"
+ },
+ {
+  "id": 119,
+  "start": 803.42,
+  "end": 804.42,
+  "text": "Okay."
+ },
+ {
+  "id": 120,
+  "start": 804.42,
+  "end": 805.42,
+  "text": "Can we think about that?"
+ },
+ {
+  "id": 121,
+  "start": 805.42,
+  "end": 811.42,
+  "text": "in the future. Can we think about that? Because if we're doing the kinetic thing, and..."
+ },
+ {
+  "id": 122,
+  "start": 811.42,
+  "end": 816.42,
+  "text": "Shouldn't we do some market research on that first before we add it in? Because I personally..."
+ },
+ {
+  "id": 123,
+  "start": 816.42,
+  "end": 819.42,
+  "text": "Add it in to think about. Right, okay."
+ },
+ {
+  "id": 124,
+  "start": 819.42,
+  "end": 830.34,
+  "text": "Because, where am I? If it is the kinetic thing, and it is small and it is portable"
+ },
+ {
+  "id": 125,
+  "start": 830.34,
+  "end": 835.34,
+  "text": "and it is a different shape, and the kinetic is something people don't do,"
+ },
+ {
+  "id": 126,
+  "start": 835.34,
+  "end": 841.4,
+  "text": "kind of we're doing something original and different but if you wore it if it's"
+ },
+ {
+  "id": 127,
+  "start": 841.4,
+  "end": 845.68,
+  "text": "something you could just click on your pocket then you would have that less you"
+ },
+ {
+  "id": 128,
+  "start": 845.68,
+  "end": 851.0,
+  "text": "wouldn't lose it yeah so much but then maybe that's looking at someone who's"
+ },
+ {
+  "id": 129,
+  "start": 851.0,
+  "end": 857.48,
+  "text": "just sitting on their own rather than the eternal battle for control it's not"
+ },
+ {
+  "id": 130,
+  "start": 857.48,
+  "end": 862.0,
+  "text": "something that's come up in any of our focus groups and market research it's"
+ },
+ {
+  "id": 131,
+  "start": 862.0,
+  "end": 868.0,
+  "text": "not a thing that people are looking for. Okay. Let me throw it open to the field, yeah."
+ },
+ {
+  "id": 132,
+  "start": 868.0,
+  "end": 874.8,
+  "text": "But it's something to put on the side to think about maybe. Okay, right. Okay, well I'll move on."
+ },
+ {
+  "id": 133,
+  "start": 874.8,
+  "end": 882.56,
+  "text": "My second part of my findings, the most current remotes use this"
+ },
+ {
+  "id": 134,
+  "start": 882.56,
+  "end": 890.08,
+  "text": "silicon PCB board which, printed circuit board, which basically has"
+ },
+ {
+  "id": 135,
+  "start": 890.08,
+  "end": 894.16,
+  "text": "these contacts that are really close together and then when you press down on the rubber"
+ },
+ {
+  "id": 136,
+  "start": 894.16,
+  "end": 901.48,
+  "text": "button it'll connect the circuit and each switch is connected to two different legs"
+ },
+ {
+  "id": 137,
+  "start": 901.48,
+  "end": 910.84,
+  "text": "on the chip and so sends a different message and that then gets translated by the chip"
+ },
+ {
+  "id": 138,
+  "start": 910.84,
+  "end": 917.32,
+  "text": "into a code and then it's fired out of this LED in a sequence of on and off bursts."
+ },
+ {
+  "id": 139,
+  "start": 917.32,
+  "end": 927.32,
+  "text": "What kind of things do we have to consider there? Can we, what kind of size, does it come in varying sizes or is it just one size and we would have to fit the design of it?"
+ },
+ {
+  "id": 140,
+  "start": 927.32,
+  "end": 937.32,
+  "text": "Well, the thing about it is they can be as big or as small as you want them to be because you can print a circuit board like that."
+ },
+ {
+  "id": 141,
+  "start": 937.32,
+  "end": 942.32,
+  "text": "It's simply spaced like that so you can fit the size of the nine buttons in."
+ },
+ {
+  "id": 142,
+  "start": 942.32,
+  "end": 947.6,
+  "text": "buttons in. If you if you see how thin the tracks are, you could you could you"
+ },
+ {
+  "id": 143,
+  "start": 947.6,
+  "end": 951.04,
+  "text": "could put them virtually right next to each other and have a much smaller"
+ },
+ {
+  "id": 144,
+  "start": 951.04,
+  "end": 958.28,
+  "text": "switch on each one if you if you wanted to but the there is an option to do to"
+ },
+ {
+  "id": 145,
+  "start": 958.28,
+  "end": 964.9,
+  "text": "do it like that or you could have some sort of array of switches which I'll"
+ },
+ {
+  "id": 146,
+  "start": 964.9,
+  "end": 973.16,
+  "text": "that I'll speak about in the next bit. So that. And then to yeah so to conserve battery"
+ },
+ {
+  "id": 147,
+  "start": 973.16,
+  "end": 977.34,
+  "text": "life the remote should be in a standby mode while not being used. Now what I was thinking"
+ },
+ {
+  "id": 148,
+  "start": 977.34,
+  "end": 982.72,
+  "text": "about that was because sometimes when when you have these things they've got little lights"
+ },
+ {
+  "id": 149,
+  "start": 982.72,
+  "end": 987.32,
+  "text": "on behind the buttons so you can see what all the buttons are like on a mobile phone"
+ },
+ {
+  "id": 150,
+  "start": 987.32,
+  "end": 993.6,
+  "text": "they do it more often than on a than on a TV remote but you could you could have lights"
+ },
+ {
+  "id": 151,
+  "start": 993.6,
+  "end": 998.52,
+  "text": "behind the buttons and after like five or ten seconds and not being used I'd"
+ },
+ {
+  "id": 152,
+  "start": 998.52,
+  "end": 1006.1,
+  "text": "have that turned off if we decided to go for buttons that could light up. The case"
+ },
+ {
+  "id": 153,
+  "start": 1006.1,
+  "end": 1015.18,
+  "text": "material I've been sent what the factory can actually give us. There's the"
+ },
+ {
+  "id": 154,
+  "start": 1015.18,
+  "end": 1021.34,
+  "text": "plastic which I think we were going to go for anyway as the main case"
+ },
+ {
+  "id": 155,
+  "start": 1021.34,
+  "end": 1030.22,
+  "text": "housing and the the main problems with the well you could go for wood but I"
+ },
+ {
+  "id": 156,
+  "start": 1030.22,
+  "end": 1037.9,
+  "text": "think it would be a bit impractical. Titanium very expensive just the process"
+ },
+ {
+  "id": 157,
+  "start": 1037.9,
+  "end": 1045.26,
+  "text": "which to make it is expensive and rubber well you're saying that people like this"
+ },
+ {
+  "id": 158,
+  "start": 1045.26,
+  "end": 1052.36,
+  "text": "spongy feel this year so perhaps some something made of rubber but I was"
+ },
+ {
+  "id": 159,
+  "start": 1052.36,
+  "end": 1058.04,
+  "text": "thinking more of the buttons because the buttons which they've they've said that"
+ },
+ {
+  "id": 160,
+  "start": 1058.04,
+  "end": 1066.76,
+  "text": "they've put across are what is used in some stressful manufacture and it's"
+ },
+ {
+  "id": 161,
+  "start": 1066.76,
+  "end": 1073.48,
+  "text": "meant to be anti RSI. I'm not sure how that would work because surely your"
+ },
+ {
+  "id": 162,
+  "start": 1073.48,
+  "end": 1078.2,
+  "text": "fingers would still be moving over the short distances but that's what they"
+ },
+ {
+  "id": 163,
+  "start": 1078.2,
+  "end": 1089.2,
+  "text": "said. The problem with the casing is that there's quite a few"
+ },
+ {
+  "id": 164,
+  "start": 1089.2,
+  "end": 1094.8,
+  "text": "design restrictions that they've got on the shape of the case. If you go for"
+ },
+ {
+  "id": 165,
+  "start": 1094.8,
+  "end": 1099.98,
+  "text": "titanium they can only do a standard box shape whereas if you come to plastic"
+ },
+ {
+  "id": 166,
+  "start": 1099.98,
+  "end": 1104.4,
+  "text": "they can they can be a little more they can they can do sort of curved shapes"
+ },
+ {
+  "id": 167,
+  "start": 1104.4,
+  "end": 1111.68,
+  "text": "but whether whether or not because we'd have it in two separate units so for the"
+ },
+ {
+  "id": 168,
+  "start": 1111.68,
+  "end": 1115.36,
+  "text": "flip phone yeah and second question is like mobile you can change the cover"
+ },
+ {
+  "id": 169,
+  "start": 1115.36,
+  "end": 1119.72,
+  "text": "yeah skin or whatever so in this case if you're looking at like the customer can"
+ },
+ {
+  "id": 170,
+  "start": 1119.72,
+  "end": 1123.08,
+  "text": "change the color like from green parrot green to chili red or something like"
+ },
+ {
+  "id": 171,
+  "start": 1123.08,
+  "end": 1129.88,
+  "text": "that yeah is that feature available in like titanium yeah in in titanium I"
+ },
+ {
+  "id": 172,
+  "start": 1129.88,
+  "end": 1134.2,
+  "text": "don't I don't think it would be available at all really the just it"
+ },
+ {
+  "id": 173,
+  "start": 1134.2,
+  "end": 1138.58,
+  "text": "would well you could make it available in the titanium it was just it would be"
+ },
+ {
+  "id": 174,
+  "start": 1138.58,
+  "end": 1143.68,
+  "text": "so expensive to buy a new case for it because of the expense of how much"
+ },
+ {
+  "id": 175,
+  "start": 1143.68,
+  "end": 1149.62,
+  "text": "titanium is is it's light and strong but I think it should be left for aircraft"
+ },
+ {
+  "id": 176,
+  "start": 1149.62,
+  "end": 1155.88,
+  "text": "design rather than for it doesn't work quite easily too if you let it fall I've got a mobile phone myself which is"
+ },
+ {
+  "id": 177,
+  "start": 1155.88,
+  "end": 1163.24,
+  "text": "I was just wondering if we make the basic mold out of plastic but have like a rubber"
+ },
+ {
+  "id": 178,
+  "start": 1163.24,
+  "end": 1168.74,
+  "text": "cover that you give the spongy feel, that also allows us to kind of have different fascias."
+ },
+ {
+  "id": 179,
+  "start": 1168.74,
+  "end": 1169.74,
+  "text": "And you can peel them off."
+ },
+ {
+  "id": 180,
+  "start": 1169.74,
+  "end": 1170.74,
+  "text": "So instead of the fascia that comes off being plastic, the fascia that comes off would be"
+ },
+ {
+  "id": 181,
+  "start": 1170.74,
+  "end": 1171.74,
+  "text": "the rubber."
+ },
+ {
+  "id": 182,
+  "start": 1171.74,
+  "end": 1172.74,
+  "text": "Like a rubber sleeve almost."
+ },
+ {
+  "id": 183,
+  "start": 1172.74,
+  "end": 1177.74,
+  "text": "It's like those pens that you get with the grip that you can pull that off."
+ },
+ {
+  "id": 184,
+  "start": 1177.74,
+  "end": 1184.78,
+  "text": "It could be comfortable to hold on also."
+ },
+ {
+  "id": 185,
+  "start": 1184.78,
+  "end": 1188.78,
+  "text": "It's a very cheap way of changing the look of it and people can just buy a new one if they want to."
+ },
+ {
+  "id": 186,
+  "start": 1188.78,
+  "end": 1193.78,
+  "text": "Well, that's been really popular with mobile phones, so I don't see why not."
+ },
+ {
+  "id": 187,
+  "start": 1193.78,
+  "end": 1200.78,
+  "text": "Also, just going back to the interface designs with the buttons,"
+ },
+ {
+  "id": 188,
+  "start": 1200.78,
+  "end": 1204.78,
+  "text": "we were planning to do some sort of touch screen."
+ },
+ {
+  "id": 189,
+  "start": 1204.78,
+  "end": 1212.78,
+  "text": "Now, what I was saying before about instead of having, you could have just a bare PCB circuit board"
+ },
+ {
+  "id": 190,
+  "start": 1212.78,
+  "end": 1219.46,
+  "text": "I'm sure you could probably get it in different colors and say just by touching it with your finger. It would make the connection"
+ },
+ {
+  "id": 191,
+  "start": 1220.66,
+  "end": 1223.86,
+  "text": "Over if you have them close enough that would be one option"
+ },
+ {
+  "id": 192,
+  "start": 1225.02,
+  "end": 1230.22,
+  "text": "The second option they offer rub buttons, but I thought that an LCD"
+ },
+ {
+  "id": 193,
+  "start": 1230.82,
+  "end": 1234.58,
+  "text": "Type of screen because one they're incredibly thin"
+ },
+ {
+  "id": 194,
+  "start": 1235.98,
+  "end": 1237.98,
+  "text": "And don't take up much space"
+ },
+ {
+  "id": 195,
+  "start": 1238.02,
+  "end": 1239.22,
+  "text": "to"
+ },
+ {
+  "id": 196,
+  "start": 1239.22,
+  "end": 1243.86,
+  "text": "They you can have them in a sort of a rain"
+ },
+ {
+  "id": 197,
+  "start": 1243.86,
+  "end": 1249.28,
+  "text": "You could arrange the buttons on the screen in a source that thing you could have them like a touch"
+ },
+ {
+  "id": 198,
+  "start": 1254.54,
+  "end": 1258.64,
+  "text": "What what just what you said I didn't get the meaning of it completely"
+ },
+ {
+  "id": 199,
+  "start": 1258.64,
+  "end": 1261.56,
+  "text": "Oh on the on the LCD screen you could"
+ },
+ {
+  "id": 200,
+  "start": 1261.82,
+  "end": 1267.58,
+  "text": "Big it you could fit it the problem with it basically is that it's flat and so you can't do lots of curves"
+ },
+ {
+  "id": 201,
+  "start": 1267.58,
+  "end": 1274.7,
+  "text": "curved things with it but you can you wouldn't have with the LCD you'd have"
+ },
+ {
+  "id": 202,
+  "start": 1274.7,
+  "end": 1280.54,
+  "text": "the wires coming off you wouldn't have that with the with the LCD you'd only"
+ },
+ {
+  "id": 203,
+  "start": 1280.54,
+  "end": 1286.86,
+  "text": "have that with the printed circuit board with also with sorry to interrupt I"
+ },
+ {
+  "id": 204,
+  "start": 1286.86,
+  "end": 1290.38,
+  "text": "don't see why the curved thing is a problem if we for example had a shell"
+ },
+ {
+  "id": 205,
+  "start": 1290.38,
+  "end": 1296.38,
+  "text": "yeah once we open up yes you can have a flat screen inside yeah I'm just"
+ },
+ {
+  "id": 206,
+  "start": 1296.38,
+  "end": 1300.98,
+  "text": "wondering whether we want an LCD screen inside it wouldn't be like full color it"
+ },
+ {
+  "id": 207,
+  "start": 1300.98,
+  "end": 1305.9,
+  "text": "would just be black and white but there'd be touch touch buttons so you"
+ },
+ {
+  "id": 208,
+  "start": 1305.9,
+  "end": 1309.82,
+  "text": "wouldn't be pressing down on them or we could have rubber buttons which are made"
+ },
+ {
+  "id": 209,
+  "start": 1309.82,
+  "end": 1313.34,
+  "text": "of this material which is anti-ISR I think it would be good to have a"
+ },
+ {
+  "id": 210,
+  "start": 1313.34,
+  "end": 1319.34,
+  "text": "contrast between if the whole thing is rubber thing it would be good to open it"
+ },
+ {
+  "id": 211,
+  "start": 1319.34,
+  "end": 1323.9,
+  "text": "up and see something quite fancy looking inside now how would you distinguish if"
+ },
+ {
+  "id": 212,
+  "start": 1323.9,
+  "end": 1327.9,
+  "text": "If you had it bare, how would you distinguish where you had to press?"
+ },
+ {
+  "id": 213,
+  "start": 1327.9,
+  "end": 1329.9,
+  "text": "Yeah, I hadn't really thought of that experience."
+ },
+ {
+  "id": 214,
+  "start": 1329.9,
+  "end": 1333.9,
+  "text": "I just had another idea, I don't know if it helps with that, but just to do with the RSI,"
+ },
+ {
+  "id": 215,
+  "start": 1333.9,
+  "end": 1338.9,
+  "text": "is it possible, just as an option, when we open it up, people can use their fingers to press the button,"
+ },
+ {
+  "id": 216,
+  "start": 1338.9,
+  "end": 1340.9,
+  "text": "or we have inside like a small pointer thing."
+ },
+ {
+  "id": 217,
+  "start": 1340.9,
+  "end": 1348.9,
+  "text": "Yeah, you could have some sort of stylus that you could pull out, but I think they could get a bit easily lost."
+ },
+ {
+  "id": 218,
+  "start": 1348.9,
+  "end": 1351.9,
+  "text": "Yeah, but easy to replace as well."
+ },
+ {
+  "id": 219,
+  "start": 1351.9,
+  "end": 1357.18,
+  "text": "very often. A person who switches channels very often or does reuse a particular function"
+ },
+ {
+  "id": 220,
+  "start": 1357.18,
+  "end": 1361.94,
+  "text": "very often, he'll find it very irritating to use early on. And he might spoil your touchpad"
+ },
+ {
+  "id": 221,
+  "start": 1361.94,
+  "end": 1367.94,
+  "text": "very fast compared to a button like, if you keep punching with a pointer or whatever."
+ },
+ {
+  "id": 222,
+  "start": 1367.94,
+  "end": 1371.38,
+  "text": "Just a thought, they wouldn't actually need one and they could use anything they've got,"
+ },
+ {
+  "id": 223,
+  "start": 1371.38,
+  "end": 1374.38,
+  "text": "couldn't they? A pencil, a pen, so they wouldn't really need a..."
+ },
+ {
+  "id": 224,
+  "start": 1374.38,
+  "end": 1378.38,
+  "text": "Okay, we'll talk about that. So if you finish here and we'll come back to that."
+ },
+ {
+  "id": 225,
+  "start": 1378.38,
+  "end": 1380.38,
+  "text": "Yeah, that's the end of the..."
+ },
+ {
+  "id": 226,
+  "start": 1380.38,
+  "end": 1384.98,
+  "text": "There was one small question before, regarding the circuit, since we are having a flip-top,"
+ },
+ {
+  "id": 227,
+  "start": 1384.98,
+  "end": 1388.18,
+  "text": "we can customize the two circuits for different types of buttons, like we are keeping the"
+ },
+ {
+  "id": 228,
+  "start": 1388.18,
+  "end": 1391.74,
+  "text": "standard buttons on the top, and the more complex buttons on the other things, so we"
+ },
+ {
+  "id": 229,
+  "start": 1391.74,
+  "end": 1393.38,
+  "text": "can divide the circuit like that."
+ },
+ {
+  "id": 230,
+  "start": 1393.38,
+  "end": 1398.78,
+  "text": "Yeah, yeah, that would be fairly simple, I mean you'd actually have two separate, you'd"
+ },
+ {
+  "id": 231,
+  "start": 1398.78,
+  "end": 1406.06,
+  "text": "have two separate circuit boards, but they'd be joined by wires or like some cabling between"
+ },
+ {
+  "id": 232,
+  "start": 1406.06,
+  "end": 1415.42,
+  "text": "them because in the in the actual flip that you'd have some linking it kind of"
+ },
+ {
+  "id": 233,
+  "start": 1415.42,
+  "end": 1420.86,
+  "text": "applies to both our designers here if we flip open now you know how you've got"
+ },
+ {
+  "id": 234,
+  "start": 1420.86,
+  "end": 1425.1,
+  "text": "some mirrors in nightclubs there are mirrors when you turn to them and you"
+ },
+ {
+  "id": 235,
+  "start": 1425.1,
+  "end": 1428.54,
+  "text": "turn away and it gives like an advertising display you see those and"
+ },
+ {
+  "id": 236,
+  "start": 1428.54,
+  "end": 1432.74,
+  "text": "they kind of respond to the turn of your body is it possible that when we open"
+ },
+ {
+  "id": 237,
+  "start": 1432.74,
+  "end": 1437.14,
+  "text": "our flip-top shell it's a little compact mirror and when you press a button it"
+ },
+ {
+  "id": 238,
+  "start": 1437.14,
+  "end": 1441.14,
+  "text": "then goes onto the phone display, the remote control display thing."
+ },
+ {
+  "id": 239,
+  "start": 1441.14,
+  "end": 1445.14,
+  "text": "We're marketing to guys as much as we are to women."
+ },
+ {
+  "id": 240,
+  "start": 1445.14,
+  "end": 1447.14,
+  "text": "They don't look at themselves?"
+ },
+ {
+  "id": 241,
+  "start": 1447.14,
+  "end": 1449.14,
+  "text": "It's just a thought."
+ },
+ {
+  "id": 242,
+  "start": 1449.14,
+  "end": 1451.14,
+  "text": "Well, it's remote control, you were sitting watching TV."
+ },
+ {
+  "id": 243,
+  "start": 1451.14,
+  "end": 1452.14,
+  "text": "Yeah."
+ },
+ {
+  "id": 244,
+  "start": 1452.14,
+  "end": 1454.14,
+  "text": "Are you going to want to sort of open it and say, oh shit,"
+ },
+ {
+  "id": 245,
+  "start": 1454.14,
+  "end": 1456.14,
+  "text": "she's got to have a shower and do her hair before..."
+ },
+ {
+  "id": 246,
+  "start": 1456.14,
+  "end": 1458.14,
+  "text": "I know what you mean."
+ },
+ {
+  "id": 247,
+  "start": 1458.14,
+  "end": 1459.14,
+  "text": "So they're using the ideas from mobile phones."
+ },
+ {
+  "id": 248,
+  "start": 1459.14,
+  "end": 1461.14,
+  "text": "They've kind of got sidetracked onto that, I think."
+ },
+ {
+  "id": 249,
+  "start": 1461.14,
+  "end": 1462.14,
+  "text": "Okay."
+ },
+ {
+  "id": 250,
+  "start": 1462.14,
+  "end": 1464.14,
+  "text": "I'm just trying to think of other features we can build in that wouldn't cost too much,"
+ },
+ {
+  "id": 251,
+  "start": 1464.14,
+  "end": 1466.14,
+  "text": "but one would be that one on the side."
+ },
+ {
+  "id": 252,
+  "start": 1466.14,
+  "end": 1466.98,
+  "text": "Yeah."
+ },
+ {
+  "id": 253,
+  "start": 1469.42,
+  "end": 1472.46,
+  "text": "I mean, you could do it, you could have a,"
+ },
+ {
+  "id": 254,
+  "start": 1472.46,
+  "end": 1475.86,
+  "text": "because if you just put the full charge"
+ },
+ {
+  "id": 255,
+  "start": 1475.86,
+  "end": 1479.22,
+  "text": "through an LCD display, it will completely blank it out."
+ },
+ {
+  "id": 256,
+  "start": 1479.22,
+  "end": 1481.22,
+  "text": "But I don't know if you could get any mirror effect on it."
+ },
+ {
+  "id": 257,
+  "start": 1481.22,
+  "end": 1482.62,
+  "text": "Oh, I think one of you forget about the mirror."
+ },
+ {
+  "id": 258,
+  "start": 1482.62,
+  "end": 1484.82,
+  "text": "That was just a very quick passing thought, yeah."
+ },
+ {
+  "id": 259,
+  "start": 1484.82,
+  "end": 1485.98,
+  "text": "Okay."
+ },
+ {
+  "id": 260,
+  "start": 1485.98,
+  "end": 1492.46,
+  "text": "Okay, I would like to share something which I did here."
+ },
+ {
+  "id": 261,
+  "start": 1492.46,
+  "end": 1494.42,
+  "text": "First thing is, basically on design,"
+ },
+ {
+  "id": 262,
+  "start": 1494.42,
+  "end": 1496.78,
+  "text": "we just took the input from the previous meeting,"
+ },
+ {
+  "id": 263,
+  "start": 1496.78,
+  "end": 1499.12,
+  "text": "especially from the marketing and industrial design"
+ },
+ {
+  "id": 264,
+  "start": 1499.12,
+  "end": 1502.96,
+  "text": "to check on the customer needs and feasibility."
+ },
+ {
+  "id": 265,
+  "start": 1502.96,
+  "end": 1504.44,
+  "text": "Second is we checked into competitors."
+ },
+ {
+  "id": 266,
+  "start": 1504.44,
+  "end": 1506.28,
+  "text": "The picture here shows what are the standard models"
+ },
+ {
+  "id": 267,
+  "start": 1506.28,
+  "end": 1508.04,
+  "text": "offered by competitors here."
+ },
+ {
+  "id": 268,
+  "start": 1508.04,
+  "end": 1510.48,
+  "text": "So you generally see there is not much of variety"
+ },
+ {
+  "id": 269,
+  "start": 1510.48,
+  "end": 1513.82,
+  "text": "and like marketing team said, people need trendy."
+ },
+ {
+  "id": 270,
+  "start": 1513.82,
+  "end": 1515.74,
+  "text": "They are bought of black and white."
+ },
+ {
+  "id": 271,
+  "start": 1515.74,
+  "end": 1518.52,
+  "text": "So you generally see rectangular shape,"
+ },
+ {
+  "id": 272,
+  "start": 1518.52,
+  "end": 1521.36,
+  "text": "very monotonous kind of designs here."
+ },
+ {
+  "id": 273,
+  "start": 1521.36,
+  "end": 1526.96,
+  "text": "And second thing is there's too much of confusion here."
+ },
+ {
+  "id": 274,
+  "start": 1526.96,
+  "end": 1529.48,
+  "text": "No particular remote is standard."
+ },
+ {
+  "id": 275,
+  "start": 1529.48,
+  "end": 1535.91,
+  "text": "Like some people have here, you see this?"
+ },
+ {
+  "id": 276,
+  "start": 1535.91,
+  "end": 1539.15,
+  "text": "This is on, I found that"
+ },
+ {
+  "id": 277,
+  "start": 1539.15,
+  "end": 1542.87,
+  "text": "the only common feature is the channel control and the volume control."
+ },
+ {
+  "id": 278,
+  "start": 1542.87,
+  "end": 1544.57,
+  "text": "Rest other buttons, they are in a very"
+ },
+ {
+  "id": 279,
+  "start": 1544.57,
+  "end": 1548.63,
+  "text": "disorganized and they are not consistent with other models and all."
+ },
+ {
+  "id": 280,
+  "start": 1548.63,
+  "end": 1551.79,
+  "text": "Okay. And second as already discussed with William,"
+ },
+ {
+  "id": 281,
+  "start": 1551.79,
+  "end": 1557.25,
+  "text": "We are going to have maybe a GUI interface in the middle of the flip top"
+ },
+ {
+  "id": 282,
+  "start": 1557.25,
+  "end": 1558.67,
+  "text": "Sorry, what does that stand for?"
+ },
+ {
+  "id": 283,
+  "start": 1558.67,
+  "end": 1563.51,
+  "text": "Graphic user interface basically which is what we do in computer. Have icons or touchpad or whatever"
+ },
+ {
+  "id": 284,
+  "start": 1564.39,
+  "end": 1567.93,
+  "text": "Yeah, if you have like buttons that appear on the screen in this LCD screen"
+ },
+ {
+  "id": 285,
+  "start": 1568.57,
+  "end": 1570.57,
+  "text": "Like you have a known"
+ },
+ {
+  "id": 286,
+  "start": 1570.63,
+  "end": 1575.09,
+  "text": "Icons are something you have is a good example of GUI, graphic user interface"
+ },
+ {
+  "id": 287,
+  "start": 1575.97,
+  "end": 1578.57,
+  "text": "So basically a person need not point or click or"
+ },
+ {
+  "id": 288,
+  "start": 1578.57,
+  "end": 1584.69,
+  "text": "any particular device, he just has to click on that particular icon to simplify. And on"
+ },
+ {
+  "id": 289,
+  "start": 1584.69,
+  "end": 1589.65,
+  "text": "the top, repetitive buttons which are like volume or channel changing and all could be"
+ },
+ {
+  "id": 290,
+  "start": 1589.65,
+  "end": 1595.45,
+  "text": "on the pointing device. That means use of button. So he need not use a pointer to keep"
+ },
+ {
+  "id": 291,
+  "start": 1595.45,
+  "end": 1600.17,
+  "text": "changing the channel if a person is frequent surfboard. So we are having a combination"
+ },
+ {
+  "id": 292,
+  "start": 1600.17,
+  "end": 1606.41,
+  "text": "of both. So on the simpler board on the top, we have this button, rubber buttons to keep"
+ },
+ {
+  "id": 293,
+  "start": 1606.41,
+  "end": 1613.41,
+  "text": "the channels. Can we swap that round so that the ones that we use all the time are on the"
+ },
+ {
+  "id": 294,
+  "start": 1613.41,
+  "end": 1620.41,
+  "text": "bottom part? Because if you're thinking about holding it, you would be using your thumbs"
+ },
+ {
+  "id": 295,
+  "start": 1620.41,
+  "end": 1626.78,
+  "text": "to press? Just like a mobile phone? Yeah. You'd flip it open and you'd be...wouldn't"
+ },
+ {
+  "id": 296,
+  "start": 1626.78,
+  "end": 1631.78,
+  "text": "you? Isn't that the idea? If we just use the shell as an example again, you open that,"
+ },
+ {
+  "id": 297,
+  "start": 1631.78,
+  "end": 1635.78,
+  "text": "you've got your LCD display there and you've got the buttons there. That's what I was just"
+ },
+ {
+  "id": 298,
+  "start": 1635.78,
+  "end": 1638.4,
+  "text": "Yeah, but you can't do it with your thumb, like."
+ },
+ {
+  "id": 299,
+  "start": 1638.4,
+  "end": 1640.96,
+  "text": "And then have this LCD at the top,"
+ },
+ {
+  "id": 300,
+  "start": 1640.96,
+  "end": 1643.56,
+  "text": "and then be able to touch that for the other controls."
+ },
+ {
+  "id": 301,
+  "start": 1643.56,
+  "end": 1644.4,
+  "text": "Okay, and you mean to the."
+ },
+ {
+  "id": 302,
+  "start": 1644.4,
+  "end": 1649.4,
+  "text": "So have the volume and the program, things like that."
+ },
+ {
+  "id": 303,
+  "start": 1649.48,
+  "end": 1650.32,
+  "text": "And the lower this."
+ },
+ {
+  "id": 304,
+  "start": 1650.32,
+  "end": 1651.14,
+  "text": "On the lower side."
+ },
+ {
+  "id": 305,
+  "start": 1651.14,
+  "end": 1651.96,
+  "text": "Oh, perfect."
+ },
+ {
+  "id": 306,
+  "start": 1651.96,
+  "end": 1655.61,
+  "text": "Okay."
+ },
+ {
+  "id": 307,
+  "start": 1655.61,
+  "end": 1658.61,
+  "text": "So the findings are too many cluttered buttons."
+ },
+ {
+  "id": 308,
+  "start": 1658.61,
+  "end": 1660.21,
+  "text": "Repetition of certain patterns,"
+ },
+ {
+  "id": 309,
+  "start": 1660.21,
+  "end": 1661.05,
+  "text": "which I already explained."
+ },
+ {
+  "id": 310,
+  "start": 1661.05,
+  "end": 1663.93,
+  "text": "Example, the volume and channel control buttons."
+ },
+ {
+  "id": 311,
+  "start": 1663.93,
+  "end": 1666.13,
+  "text": "All are confusing and inconsistent."
+ },
+ {
+  "id": 312,
+  "start": 1666.13,
+  "end": 1667.53,
+  "text": "Okay, we had a latest finding"
+ },
+ {
+  "id": 313,
+  "start": 1667.53,
+  "end": 1671.21,
+  "text": "of voice recognition, there was a mail which mentioned"
+ },
+ {
+  "id": 314,
+  "start": 1671.21,
+  "end": 1674.29,
+  "text": "that our division has developed a new speech recognition"
+ },
+ {
+  "id": 315,
+  "start": 1674.29,
+  "end": 1675.57,
+  "text": "feature."
+ },
+ {
+  "id": 316,
+  "start": 1675.57,
+  "end": 1679.51,
+  "text": "We have to check into the financial feasibility"
+ },
+ {
+  "id": 317,
+  "start": 1679.51,
+  "end": 1682.69,
+  "text": "whether we can incorporate this at a low cost."
+ },
+ {
+  "id": 318,
+  "start": 1682.69,
+  "end": 1687.89,
+  "text": "But for like we had a response from the customers"
+ },
+ {
+  "id": 319,
+  "start": 1687.89,
+  "end": 1691.21,
+  "text": "that they would like to have the feature of finding it."
+ },
+ {
+  "id": 320,
+  "start": 1691.21,
+  "end": 1692.89,
+  "text": "So it could be like, where is the remote?"
+ },
+ {
+  "id": 321,
+  "start": 1692.89,
+  "end": 1696.01,
+  "text": "And the remote answers, I am here, some kind of thing."
+ },
+ {
+  "id": 322,
+  "start": 1696.01,
+  "end": 1700.15,
+  "text": "or it gives a bleep sound or some kind of sound."
+ },
+ {
+  "id": 323,
+  "start": 1700.15,
+  "end": 1703.07,
+  "text": "And if this can be incorporated, this would be more,"
+ },
+ {
+  "id": 324,
+  "start": 1703.07,
+  "end": 1704.47,
+  "text": "you can say trendy also,"
+ },
+ {
+  "id": 325,
+  "start": 1704.47,
+  "end": 1706.75,
+  "text": "and technologically innovative also."
+ },
+ {
+  "id": 326,
+  "start": 1708.35,
+  "end": 1711.47,
+  "text": "Yeah, so we can check into the financial feasibility"
+ },
+ {
+  "id": 327,
+  "start": 1711.47,
+  "end": 1716.2,
+  "text": "of incorporating this."
+ },
+ {
+  "id": 328,
+  "start": 1716.2,
+  "end": 1718.2,
+  "text": "My personal preferences would be like,"
+ },
+ {
+  "id": 329,
+  "start": 1718.2,
+  "end": 1721.52,
+  "text": "as already highlighted by marketing department,"
+ },
+ {
+  "id": 330,
+  "start": 1721.52,
+  "end": 1722.96,
+  "text": "they want something to do with fruit."
+ },
+ {
+  "id": 331,
+  "start": 1722.96,
+  "end": 1725.52,
+  "text": "So I wouldn't say the design should be like a fruit."
+ },
+ {
+  "id": 332,
+  "start": 1725.52,
+  "end": 1727.96,
+  "text": "But yeah, we can take inspiration from fruit colors,"
+ },
+ {
+  "id": 333,
+  "start": 1727.96,
+  "end": 1734.8,
+  "text": "like the vibrant colors, red chili, tomato red or whatever."
+ },
+ {
+  "id": 334,
+  "start": 1734.8,
+  "end": 1738.8,
+  "text": "And second thing is certain standard buttons we should have."
+ },
+ {
+  "id": 335,
+  "start": 1738.8,
+  "end": 1746.12,
+  "text": "For example, if you see the previous slide,"
+ },
+ {
+  "id": 336,
+  "start": 1746.12,
+  "end": 1751.52,
+  "text": "I think most of the users would now be well acquainted with this central pattern here."
+ },
+ {
+  "id": 337,
+  "start": 1751.52,
+  "end": 1754.2,
+  "text": "So we would not change that particular pattern,"
+ },
+ {
+  "id": 338,
+  "start": 1754.2,
+  "end": 1757.48,
+  "text": "because this is the most consistent thing in all remote controls."
+ },
+ {
+  "id": 339,
+  "start": 1757.48,
+  "end": 1760.18,
+  "text": "I can't see that. Is that Play and Stop and things?"
+ },
+ {
+  "id": 340,
+  "start": 1760.18,
+  "end": 1761.48,
+  "text": "This is the central one, the one you..."
+ },
+ {
+  "id": 341,
+  "start": 1761.48,
+  "end": 1762.48,
+  "text": "Oh, is that Volume and Channel?"
+ },
+ {
+  "id": 342,
+  "start": 1762.48,
+  "end": 1764.48,
+  "text": "Yeah, Volume and Channel."
+ },
+ {
+  "id": 343,
+  "start": 1764.48,
+  "end": 1769.48,
+  "text": "So, keep that standardized because that's the most common feature across all models."
+ },
+ {
+  "id": 344,
+  "start": 1769.48,
+  "end": 1771.48,
+  "text": "If you look at all the models, it's here."
+ },
+ {
+  "id": 345,
+  "start": 1771.48,
+  "end": 1787.82,
+  "text": "And Voice Recognition."
+ },
+ {
+  "id": 346,
+  "start": 1787.82,
+  "end": 1792.1,
+  "text": "Right. Okay."
+ },
+ {
+  "id": 347,
+  "start": 1792.1,
+  "end": 1798.1,
+  "text": "I'm not sure how long we've got left, but we need to make a decision about..."
+ },
+ {
+  "id": 348,
+  "start": 1798.1,
+  "end": 1804.99,
+  "text": "Is it discussed?"
+ },
+ {
+  "id": 349,
+  "start": 1804.99,
+  "end": 1818.55,
+  "text": "agree on the battery? Kinetic. That means that there's no function for the port, you"
+ },
+ {
+  "id": 350,
+  "start": 1818.55,
+  "end": 1822.45,
+  "text": "know that it sits in then pressing the button then having, so we could incorporate voice"
+ },
+ {
+  "id": 351,
+  "start": 1822.45,
+  "end": 1829.79,
+  "text": "recognition in finding it. It's a gadget, it's a selling point. It's quite a cool feature"
+ },
+ {
+  "id": 352,
+  "start": 1829.79,
+  "end": 1834.87,
+  "text": "to have and also if they've got it, if they've got these parts already in stock"
+ },
+ {
+  "id": 353,
+  "start": 1834.87,
+  "end": 1840.71,
+  "text": "then it won't be cheap to remanufacture them, it will be cheap so to remanufacture them."
+ },
+ {
+  "id": 354,
+  "start": 1840.71,
+  "end": 1846.47,
+  "text": "So do you reckon that's a good idea that where's the remote I'm here thing? I"
+ },
+ {
+  "id": 355,
+  "start": 1846.47,
+  "end": 1854.99,
+  "text": "think that would be quite fun. I think the only, I think the only pitfall that we would have would be how much it's going to cost."
+ },
+ {
+  "id": 356,
+  "start": 1854.99,
+  "end": 1857.99,
+  "text": "So that means we have to cut down somewhere else."
+ },
+ {
+  "id": 357,
+  "start": 1857.99,
+  "end": 1864.99,
+  "text": "But I think pretty much we've used cheap, relatively cheap and simple things."
+ },
+ {
+  "id": 358,
+  "start": 1864.99,
+  "end": 1866.99,
+  "text": "The LCD is not cheap."
+ },
+ {
+  "id": 359,
+  "start": 1866.99,
+  "end": 1871.99,
+  "text": "Well, it's not as expensive as it would be if it was full colour."
+ },
+ {
+  "id": 360,
+  "start": 1871.99,
+  "end": 1876.99,
+  "text": "Because if we've just got a black and white one, I mean they use them in calculators."
+ },
+ {
+  "id": 361,
+  "start": 1876.99,
+  "end": 1879.99,
+  "text": "Maybe we could start with the black and white."
+ },
+ {
+  "id": 362,
+  "start": 1879.99,
+  "end": 1880.99,
+  "text": "Yeah."
+ },
+ {
+  "id": 363,
+  "start": 1880.99,
+  "end": 1883.99,
+  "text": "That would be a good upgrade later on."
+ },
+ {
+  "id": 364,
+  "start": 1883.99,
+  "end": 1888.11,
+  "text": "We talked about kinetic charging, we seem to have decided on that. Did we decide on"
+ },
+ {
+  "id": 365,
+  "start": 1888.11,
+  "end": 1889.55,
+  "text": "double A or triple A batteries?"
+ },
+ {
+  "id": 366,
+  "start": 1889.55,
+  "end": 1892.99,
+  "text": "What, you could, erm. Do you want like a backup?"
+ },
+ {
+  "id": 367,
+  "start": 1892.99,
+  "end": 1897.07,
+  "text": "No, one of the decisions we had to make was whether we had double A or triple A batteries"
+ },
+ {
+  "id": 368,
+  "start": 1897.07,
+  "end": 1898.87,
+  "text": "because they've still got to be charged this way, haven't they?"
+ },
+ {
+  "id": 369,
+  "start": 1898.87,
+  "end": 1901.95,
+  "text": "No, the kinetic ones come with a"
+ },
+ {
+  "id": 370,
+  "start": 1901.95,
+  "end": 1905.75,
+  "text": "sort of watch, a battery that goes in the watch. Right, okay, got you."
+ },
+ {
+  "id": 371,
+  "start": 1905.75,
+  "end": 1909.35,
+  "text": "So it's a lot smaller, so we'd. Got you on that, okay."
+ },
+ {
+  "id": 372,
+  "start": 1909.35,
+  "end": 1916.29,
+  "text": "Okay, got battery."
+ },
+ {
+  "id": 373,
+  "start": 1916.29,
+  "end": 1920.79,
+  "text": "inside components is pretty standardized across the board, isn't it?"
+ },
+ {
+  "id": 374,
+  "start": 1920.79,
+  "end": 1921.79,
+  "text": "Yeah."
+ },
+ {
+  "id": 375,
+  "start": 1921.79,
+  "end": 1924.79,
+  "text": "So there's not really a decision to be made there."
+ },
+ {
+  "id": 376,
+  "start": 1924.79,
+  "end": 1931.26,
+  "text": "The buttons, what did you give us as our..."
+ },
+ {
+  "id": 377,
+  "start": 1931.26,
+  "end": 1935.98,
+  "text": "The bare board LCD..."
+ },
+ {
+  "id": 378,
+  "start": 1935.98,
+  "end": 1940.98,
+  "text": "Yeah, I think we're going for the LCD on that one, on the buttons."
+ },
+ {
+  "id": 379,
+  "start": 1940.98,
+  "end": 1944.98,
+  "text": "On the top one."
+ },
+ {
+  "id": 380,
+  "start": 1944.98,
+  "end": 1946.98,
+  "text": "On the top one, okay, you've got the touch."
+ },
+ {
+  "id": 381,
+  "start": 1946.98,
+  "end": 1947.98,
+  "text": "Yeah."
+ },
+ {
+  "id": 382,
+  "start": 1947.98,
+  "end": 1948.98,
+  "text": "Okay."
+ },
+ {
+  "id": 383,
+  "start": 1948.98,
+  "end": 1949.98,
+  "text": "And then..."
+ },
+ {
+  "id": 384,
+  "start": 1949.98,
+  "end": 1954.98,
+  "text": "On the bottom we were going to have the rubber ones, the anti-RSI ones."
+ },
+ {
+  "id": 385,
+  "start": 1959.98,
+  "end": 1961.98,
+  "text": "Sorry, could you repeat that last part?"
+ },
+ {
+  "id": 386,
+  "start": 1962.98,
+  "end": 1969.98,
+  "text": "On the flip screen, the top one is going to be the LCD and the bottom one is going to be the rubberized button."
+ },
+ {
+  "id": 387,
+  "start": 1972.98,
+  "end": 1978.82,
+  "text": "For the body design I think plastic."
+ },
+ {
+  "id": 388,
+  "start": 1979.82,
+  "end": 1980.82,
+  "text": "Plastic?"
+ },
+ {
+  "id": 389,
+  "start": 1981.82,
+  "end": 1982.82,
+  "text": "For the inside end."
+ },
+ {
+  "id": 390,
+  "start": 1983.82,
+  "end": 1987.76,
+  "text": "rubber as a padding or for the crepes something like to add to the design"
+ },
+ {
+  "id": 391,
+  "start": 1989.04,
+  "end": 1993.6,
+  "text": "So we decided on a rubber casing for the plastic shell and variety of designs, okay"
+ },
+ {
+  "id": 392,
+  "start": 1994.14,
+  "end": 2001.76,
+  "text": "And it is just always rubberized and spongy apart from that. We're just going to go for sort of vegetable and fruit colors"
+ },
+ {
+  "id": 393,
+  "start": 2001.76,
+  "end": 2003.76,
+  "text": "we're not going to try and make it actually a"
+ },
+ {
+  "id": 394,
+  "start": 2004.22,
+  "end": 2006.22,
+  "text": "Vegetable or fruit design or anything else?"
+ },
+ {
+  "id": 395,
+  "start": 2007.02,
+  "end": 2012.7,
+  "text": "No, I think we don't want to be tacky if we've got a different shape anyway"
+ },
+ {
+  "id": 396,
+  "start": 2012.7,
+  "end": 2017.7,
+  "text": "The fact that the material that we would be using would be cheap."
+ },
+ {
+  "id": 397,
+  "start": 2017.7,
+  "end": 2023.7,
+  "text": "So we could make it red, we could make it psychedelic."
+ },
+ {
+  "id": 398,
+  "start": 2023.7,
+  "end": 2026.7,
+  "text": "We could make it black and white, zebra stripes."
+ },
+ {
+  "id": 399,
+  "start": 2026.7,
+  "end": 2030.7,
+  "text": "But that's not really what we're focusing on, what we're focusing on."
+ },
+ {
+  "id": 400,
+  "start": 2030.7,
+  "end": 2031.7,
+  "text": "The feel?"
+ },
+ {
+  "id": 401,
+  "start": 2031.7,
+  "end": 2036.7,
+  "text": "Yes. So we could just pick anything."
+ },
+ {
+  "id": 402,
+  "start": 2036.7,
+  "end": 2041.7,
+  "text": "Is that going to be this image I've got in my head of something kind of shaped like that?"
+ },
+ {
+  "id": 403,
+  "start": 2041.7,
+  "end": 2047.9,
+  "text": "maybe about that size, made of plastic, fits into the palm of the hand, rubberized cover"
+ },
+ {
+  "id": 404,
+  "start": 2047.9,
+  "end": 2053.5,
+  "text": "that's spongy. Is that really going to fit fancy look and feel, which was the major thing"
+ },
+ {
+  "id": 405,
+  "start": 2053.5,
+  "end": 2056.5,
+  "text": "that people wanted market research? Is that something that's different?"
+ },
+ {
+  "id": 406,
+  "start": 2056.5,
+  "end": 2060.5,
+  "text": "It's just different. It's just different from everything else. And I mean, I'm trying to"
+ },
+ {
+  "id": 407,
+  "start": 2060.5,
+  "end": 2069.7,
+  "text": "imagine clean looking houses, sort of beige and black. Do you either want something that"
+ },
+ {
+  "id": 408,
+  "start": 2069.7,
+  "end": 2074.7,
+  "text": "goes with that, which is what's on the market anyway, or you want something that contrasts"
+ },
+ {
+  "id": 409,
+  "start": 2074.7,
+  "end": 2080.7,
+  "text": "as, you know, like you get clocks now that are more of a talking point than an actual"
+ },
+ {
+  "id": 410,
+  "start": 2080.7,
+  "end": 2081.7,
+  "text": "clock."
+ },
+ {
+  "id": 411,
+  "start": 2081.7,
+  "end": 2082.7,
+  "text": "Yeah."
+ },
+ {
+  "id": 412,
+  "start": 2082.7,
+  "end": 2083.7,
+  "text": "Because they're so interesting."
+ },
+ {
+  "id": 413,
+  "start": 2083.7,
+  "end": 2085.7,
+  "text": "I'm just kind of pushing at that to see if you came out with anything else, but I mean,"
+ },
+ {
+  "id": 414,
+  "start": 2085.7,
+  "end": 2086.7,
+  "text": "I totally agree."
+ },
+ {
+  "id": 415,
+  "start": 2086.7,
+  "end": 2087.7,
+  "text": "We looked at those remotes."
+ },
+ {
+  "id": 416,
+  "start": 2087.7,
+  "end": 2090.7,
+  "text": "I mean, they are kind of anonymous, very similar looking things."
+ },
+ {
+  "id": 417,
+  "start": 2090.7,
+  "end": 2091.7,
+  "text": "This would definitely be different enough."
+ },
+ {
+  "id": 418,
+  "start": 2091.7,
+  "end": 2093.7,
+  "text": "I just wondered if anybody could come up with something even more."
+ },
+ {
+  "id": 419,
+  "start": 2093.7,
+  "end": 2099.7,
+  "text": "And you would just have so many different options you could do."
+ },
+ {
+  "id": 420,
+  "start": 2099.7,
+  "end": 2102.7,
+  "text": "You could have a plain black one."
+ },
+ {
+  "id": 421,
+  "start": 2102.7,
+  "end": 2105.7,
+  "text": "You could have sparkly pink, glittery ones."
+ },
+ {
+  "id": 422,
+  "start": 2105.7,
+  "end": 2108.7,
+  "text": "The rubberized covers are going to be so relatively cheap to produce"
+ },
+ {
+  "id": 423,
+  "start": 2108.7,
+  "end": 2111.7,
+  "text": "that if in a year's time we get feedback from the design fears"
+ },
+ {
+  "id": 424,
+  "start": 2111.7,
+  "end": 2114.7,
+  "text": "that show something else is coming, it's so easy for us to produce that"
+ },
+ {
+  "id": 425,
+  "start": 2114.7,
+  "end": 2117.7,
+  "text": "and it can be slipped on, which is another beauty of it."
+ },
+ {
+  "id": 426,
+  "start": 2117.7,
+  "end": 2120.7,
+  "text": "Ones that have rubbery spikes."
+ },
+ {
+  "id": 427,
+  "start": 2120.7,
+  "end": 2130.7,
+  "text": "You know, it just goes so far with it. Like a puffer fish, you could just take it wherever, so I think that's quite flexible."
+ },
+ {
+  "id": 428,
+  "start": 2130.7,
+  "end": 2136.7,
+  "text": "And finally the body should be detachable, maybe you can change the body of the case outside."
+ },
+ {
+  "id": 429,
+  "start": 2136.7,
+  "end": 2141.7,
+  "text": "It should be molded with the design in such a way you can change it every time."
+ },
+ {
+  "id": 430,
+  "start": 2141.7,
+  "end": 2148.94,
+  "text": "Yeah. Yeah. With these rubber, these rubberized. Okay. Not the actual plastic outside case."
+ },
+ {
+  "id": 431,
+  "start": 2148.94,
+  "end": 2157.1,
+  "text": "Just the rubber. Okay. We've got five minutes. Um, or that might have been up for a while."
+ },
+ {
+  "id": 432,
+  "start": 2157.1,
+  "end": 2162.38,
+  "text": "So can I just recap, uh, Sarah, for the decisions that we've made, kinetic charging, the watch"
+ },
+ {
+  "id": 433,
+  "start": 2162.38,
+  "end": 2169.94,
+  "text": "type batteries, um, LCD display on the top side of the flip top rubberized buttons on"
+ },
+ {
+  "id": 434,
+  "start": 2169.94,
+  "end": 2173.42,
+  "text": "the bottom side. We're going to use fruit and vegetable colors for the rubber cover."
+ },
+ {
+  "id": 435,
+  "start": 2173.42,
+  "end": 2177.7,
+  "text": "The case itself is plastic. That's how far we've got. What else do we have to add to"
+ },
+ {
+  "id": 436,
+  "start": 2177.7,
+  "end": 2185.06,
+  "text": "our decisions here? Fine, we're talking of voice recognition also, because we have not"
+ },
+ {
+  "id": 437,
+  "start": 2185.06,
+  "end": 2192.22,
+  "text": "addressed the issue of how to locate remote control if it's lost. Yeah, it was just a"
+ },
+ {
+  "id": 438,
+  "start": 2192.22,
+  "end": 2196.06,
+  "text": "cost issue with that, but it's a good idea. We just need to check on the cost. Or maybe"
+ },
+ {
+  "id": 439,
+  "start": 2196.06,
+  "end": 2201.06,
+  "text": "be like, William was suggesting in the last thing, some devices you put on keychains."
+ },
+ {
+  "id": 440,
+  "start": 2201.06,
+  "end": 2206.06,
+  "text": "Oh yeah, yeah, the whistle ones. The whistle. So we can, financially voice recognition is"
+ },
+ {
+  "id": 441,
+  "start": 2206.06,
+  "end": 2219.25,
+  "text": "not feasible, we could go for a whistle. And incorporating the company logo?"
+ },
+ {
+  "id": 442,
+  "start": 2219.25,
+  "end": 2224.25,
+  "text": "Yep. Have you? Sorry, I mentioned, but we'll be incorporating"
+ },
+ {
+  "id": 443,
+  "start": 2224.25,
+  "end": 2228.25,
+  "text": "in the design. Because I took it from the feedback you gave"
+ },
+ {
+  "id": 444,
+  "start": 2228.25,
+  "end": 2232.25,
+  "text": "in the last meeting, from your report. It's not just a case of having a little RR hidden"
+ },
+ {
+  "id": 445,
+  "start": 2232.25,
+  "end": 2234.49,
+  "text": "are hidden somewhere, they do want it to be obvious"
+ },
+ {
+  "id": 446,
+  "start": 2234.49,
+  "end": 2235.61,
+  "text": "that it's our product."
+ },
+ {
+  "id": 447,
+  "start": 2235.61,
+  "end": 2238.37,
+  "text": "Well, they do, but I think we can..."
+ },
+ {
+  "id": 448,
+  "start": 2238.37,
+  "end": 2240.09,
+  "text": "Since it's the only one of its kind on the market,"
+ },
+ {
+  "id": 449,
+  "start": 2240.09,
+  "end": 2241.25,
+  "text": "it's obviously gonna be ours. Well, it is, it is."
+ },
+ {
+  "id": 450,
+  "start": 2241.25,
+  "end": 2244.29,
+  "text": "I think you just addressed that with advertising."
+ },
+ {
+  "id": 451,
+  "start": 2245.45,
+  "end": 2247.89,
+  "text": "You associate the name with the individual product"
+ },
+ {
+  "id": 452,
+  "start": 2247.89,
+  "end": 2250.37,
+  "text": "that it is, and that does the work for you."
+ },
+ {
+  "id": 453,
+  "start": 2250.37,
+  "end": 2252.71,
+  "text": "Obviously, you'll have a logo on it, just like everything,"
+ },
+ {
+  "id": 454,
+  "start": 2252.71,
+  "end": 2254.25,
+  "text": "but everything else has a logo on it."
+ },
+ {
+  "id": 455,
+  "start": 2254.25,
+  "end": 2257.33,
+  "text": "The point is that it's got to stand out somehow differently,"
+ },
+ {
+  "id": 456,
+  "start": 2257.33,
+  "end": 2259.97,
+  "text": "but I think it does without that, so I'm not worried"
+ },
+ {
+  "id": 457,
+  "start": 2259.97,
+  "end": 2261.53,
+  "text": "about that. Okay."
+ },
+ {
+  "id": 458,
+  "start": 2261.53,
+  "end": 2268.53,
+  "text": "Did we, I know at the last meeting we spoke about a beeper, I think that was you talked about a beeper for a location, have we just rejected that in favour of voice recognition?"
+ },
+ {
+  "id": 459,
+  "start": 2268.53,
+  "end": 2271.53,
+  "text": "Depending on how, yeah, depending on the expense of it."
+ },
+ {
+  "id": 460,
+  "start": 2271.53,
+  "end": 2277.53,
+  "text": "I mean we've got this memo saying that it's something that the company's looking into so, and I've got it in stock so."
+ },
+ {
+  "id": 461,
+  "start": 2277.53,
+  "end": 2286.53,
+  "text": "That seems to make sense but if it turns out that it's hugely expensive and we'd have to cut down somewhere else, then it's worth thinking about."
+ },
+ {
+  "id": 462,
+  "start": 2286.53,
+  "end": 2290.53,
+  "text": "But I think we'll find out more about cost afterwards."
+ },
+ {
+  "id": 463,
+  "start": 2290.53,
+  "end": 2299.1,
+  "text": "Right, I'm going to wrap it up today. I've got an end meeting now ready to move."
+ },
+ {
+  "id": 464,
+  "start": 2299.1,
+  "end": 2300.1,
+  "text": "Did it?"
+ },
+ {
+  "id": 465,
+  "start": 2300.1,
+  "end": 2301.1,
+  "text": "Yeah."
+ },
+ {
+  "id": 466,
+  "start": 2301.1,
+  "end": 2304.1,
+  "text": "So, are we in a pushing hour?"
+ },
+ {
+  "id": 467,
+  "start": 2304.1,
+  "end": 2310.1,
+  "text": "So I think we've probably got, it says supposing we have 40 minutes, so I think we've probably"
+ },
+ {
+  "id": 468,
+  "start": 2310.1,
+  "end": 2317.54,
+  "text": "got about that time before we come back. It's either that or we only had 40 minutes to discuss"
+ },
+ {
+  "id": 469,
+  "start": 2317.54,
+  "end": 2321.54,
+  "text": "what we've discussed. I don't know how long that took you."
+ },
+ {
+  "id": 470,
+  "start": 2321.54,
+  "end": 2323.54,
+  "text": "I think we are pretty going in a clear direction now."
+ },
+ {
+  "id": 471,
+  "start": 2323.54,
+  "end": 2327.01,
+  "text": "Is everyone happy?"
+ },
+ {
+  "id": 472,
+  "start": 2327.01,
+  "end": 2329.01,
+  "text": "Life is good."
+ },
+ {
+  "id": 473,
+  "start": 2329.01,
+  "end": 2332.35,
+  "text": "Okay."
+ }
+]

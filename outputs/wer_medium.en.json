@@ -1,0 +1,128 @@
+[
+ {
+  "meeting": "EN2002b",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 1787,
+  "transcribe_seconds": 891,
+  "strict": {
+   "wer": 0.406,
+   "words": 6035,
+   "wrong": 539,
+   "missed": 1763,
+   "added": 148
+  },
+  "no_fillers": {
+   "wer": 0.388,
+   "words": 5781,
+   "wrong": 536,
+   "missed": 1545,
+   "added": 164
+  }
+ },
+ {
+  "meeting": "TS3003a",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 1506,
+  "transcribe_seconds": 434,
+  "strict": {
+   "wer": 0.243,
+   "words": 2525,
+   "wrong": 133,
+   "missed": 456,
+   "added": 24
+  },
+  "no_fillers": {
+   "wer": 0.197,
+   "words": 2366,
+   "wrong": 132,
+   "missed": 307,
+   "added": 27
+  }
+ },
+ {
+  "meeting": "ES2004c",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 2334,
+  "transcribe_seconds": 1007,
+  "strict": {
+   "wer": 0.253,
+   "words": 7023,
+   "wrong": 365,
+   "missed": 1309,
+   "added": 106
+  },
+  "no_fillers": {
+   "wer": 0.227,
+   "words": 6735,
+   "wrong": 356,
+   "missed": 1053,
+   "added": 119
+  }
+ },
+ {
+  "meeting": "ES2004b",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 2345,
+  "transcribe_seconds": 980,
+  "strict": {
+   "wer": 0.264,
+   "words": 6831,
+   "wrong": 408,
+   "missed": 1264,
+   "added": 128
+  },
+  "no_fillers": {
+   "wer": 0.229,
+   "words": 6462,
+   "wrong": 387,
+   "missed": 947,
+   "added": 147
+  }
+ },
+ {
+  "meeting": "TS3003b",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 2210,
+  "transcribe_seconds": 805,
+  "strict": {
+   "wer": 0.272,
+   "words": 4852,
+   "wrong": 270,
+   "missed": 963,
+   "added": 88
+  },
+  "no_fillers": {
+   "wer": 0.214,
+   "words": 4444,
+   "wrong": 268,
+   "missed": 579,
+   "added": 106
+  }
+ },
+ {
+  "meeting": "IS1009a",
+  "model": "medium.en",
+  "device": "cuda float16",
+  "audio_seconds": 839,
+  "transcribe_seconds": 307,
+  "strict": {
+   "wer": 0.293,
+   "words": 2015,
+   "wrong": 107,
+   "missed": 463,
+   "added": 20
+  },
+  "no_fillers": {
+   "wer": 0.251,
+   "words": 1884,
+   "wrong": 101,
+   "missed": 344,
+   "added": 28
+  }
+ }
+]

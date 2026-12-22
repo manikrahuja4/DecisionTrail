@@ -1,0 +1,214 @@
+L001 | Tanisha | Good afternoon. Welcome back, Amisha. How was the wedding?
+L002 | Amisha | It went well, thank you. I'm a bit tired, but I'm back to work properly from today.
+L003 | Anisha | Welcome back. I have a lot to tell you about the import.
+L004 | Amisha | I saw the messages. I'm looking forward to it.
+L005 | Tanisha | We'll come to that. First, we have a situation. The Johar Town principal called me an hour ago.
+L006 | Amisha | What happened?
+L007 | Tanisha | The end-of-term exams have been moved up. They start on the seventh of May now, not the fourteenth.
+L008 | Anisha | The seventh? That's next week. That's exactly what I was worried about in the first meeting.
+L009 | Tanisha | Yes, you did raise it.
+L010 | Amisha | And go-live is the eleventh. That's in the middle of exams.
+L011 | Tanisha | It is. I asked her directly if she wants to move the pilot, and she said no.
+L012 | Anisha | Really? Why not?
+L013 | Tanisha | Her point is that parents pay more attention during exams, and the May fee vouchers go out that week anyway. She'd rather have it live. So the eleventh of May stays.
+L014 | Amisha | Okay. But the teachers will be busy with papers.
+L015 | Tanisha | They still mark attendance every morning, exams or not. If the page really takes one minute, it should be fine.
+L016 | Amisha | If things look bad next week, we might have to go live with fees only and switch attendance on later.
+L017 | Tanisha | Maybe. I don't want to go there yet. Let's see how the testing goes.
+L018 | Anisha | But what about the training? That was the sixth of May, the day before exams start.
+L019 | Tanisha | That's the real problem. I'd asked for two hours. Now she's offering me thirty minutes, on the sixth, after school.
+L020 | Amisha | Thirty minutes for twenty-six teachers?
+L021 | Tanisha | Yes, and some of them may be setting up exam rooms at that time. So I'd say the training is at risk. The date is the same, but I can't promise it'll happen properly.
+L022 | Amisha | And I'm afraid I have to add to that. The attendance page isn't finished.
+L023 | Tanisha | Today was the date for that, no?
+L024 | Amisha | Yes, today was the date. I lost three days to my leave, and the late-arrival option took longer than I thought. I'm at about eighty-five percent.
+L025 | Anisha | What's missing?
+L026 | Amisha | The submit confirmation, and the layout breaks on small screens. I need three more days. Thursday, the thirtieth.
+L027 | Tanisha | Thursday the thirtieth. That's the day before the freeze, Amisha.
+L028 | Amisha | I know. It's my first priority this week, before everything else.
+L029 | Anisha | If you give me a version on Wednesday, I can test the small screens while you finish the confirmation.
+L030 | Amisha | That would help, thank you.
+L031 | Tanisha | Which small screens are the problem?
+L032 | Amisha | Anything under about five and a half inches. The submit button ends up below the keyboard, so the teacher can't see it.
+L033 | Anisha | That's important, because a few of the teachers do have older phones. I saw them when I went to the campus on Thursday.
+L034 | Amisha | Yes, that's why I don't want to release it like this. A teacher would think she'd submitted the attendance, and nothing would be saved.
+L035 | Tanisha | And then no alerts would go out, and we'd only find out when a parent complains.
+L036 | Tanisha | Okay, so the attendance page moves to the thirtieth. And that squeezes the training even more, because I can't prepare on a page that's changing.
+L037 | Anisha | So what's the backup? If the training is too short, how will the teachers know what to do on Monday morning?
+L038 | Amisha | We could write a PDF guide.
+L039 | Anisha | I don't think they'd read it. They're marking papers that week.
+L040 | Tanisha | I agree. A PDF won't work.
+L041 | Anisha | What about a video? A short one, three minutes, a screen recording with somebody explaining it. They can watch it on WhatsApp, as many times as they want.
+L042 | Amisha | In Urdu. If it's in English, some of them will skip it.
+L043 | Tanisha | In Urdu, definitely. I can do that. I've talked to these teachers, and I know what confuses them.
+L044 | Anisha | And then, even if the training gets cut short, they have something.
+L045 | Tanisha | Yes. Okay, I'll make a short video tutorial in Urdu, as a backup for the training. By next Monday, the fourth of May.
+L046 | Amisha | Can you record it after Thursday, so you have the final page?
+L047 | Tanisha | That's the plan. I'll record it over the weekend.
+L048 | Anisha | Show the mistakes as well, please. Like what to do if you mark the wrong child absent.
+L049 | Tanisha | Good idea. That's probably the first question they'll ask.
+L050 | Tanisha | Okay, let's move to the import. Anisha, go ahead.
+L051 | Anisha | The Johar Town data is in. I finished it on Friday afternoon.
+L052 | Amisha | All of it?
+L053 | Anisha | All six hundred and forty-eight students. Zero errors on the last run. Sections, teachers, parents, everything.
+L054 | Amisha | That's great. How many runs did it take?
+L055 | Anisha | Nine. The first day I had ninety errors. Then Tanisha got the mapping sheet from the coordinator, and it dropped to eleven.
+L056 | Amisha | And what were the last eleven?
+L057 | Anisha | Mostly wrong sections. And one pair of twins had been given the same roll number, so the office had to issue a new one.
+L058 | Amisha | I should add that to the checks, so the report says "possible twins" and not just "duplicate".
+L059 | Tanisha | It might be useful for the other campuses. Let's see.
+L060 | Tanisha | How did the office find the process? Was the error report clear enough for them?
+L061 | Anisha | Mostly, yes. They understood the row numbers. What confused them was getting a new report each time, because they weren't sure which one was the latest.
+L062 | Amisha | That's easy to understand. The file name is the same every time.
+L063 | Anisha | I started writing the date and the run number in the email subject, and after that there was no confusion.
+L064 | Tanisha | So the data import is complete. That was the part I was most worried about. Well done, Anisha.
+L065 | Anisha | Thank you. Your notes were very clear, Amisha, that made it easy.
+L066 | Tanisha | And the login?
+L067 | Amisha | Once the real data was in, I tested it yesterday. OTP works with the real numbers.
+L068 | Anisha | And I checked the siblings. There's a family with three children, and all three come up under the father's number. I also added a test child in Model Town, and it linked across campuses.
+L069 | Tanisha | So can I call the login finished?
+L070 | Amisha | Yes, finished. Login and sibling linking, both done on staging.
+L071 | Tanisha | Excellent. That's two big things closed.
+L072 | Anisha | There's something I need to bring up now, and it's about my own feature. The homework photos.
+L073 | Amisha | Is this about the API? I was planning to start it today.
+L074 | Anisha | Please don't start it yet, that's why I'm bringing it up. I asked a teacher for a few real photos of her board, so I could test the compression.
+L075 | Anisha | In almost every one, there are children in the front row. In one of them a child's notebook is open, and you can read her full name and class.
+L076 | Tanisha | Oh. That's not good.
+L077 | Anisha | So I thought about our privacy rule. We said no student photos are stored. And this feature would store photos of students every single day.
+L078 | Amisha | And every parent in the section would see them, not only the child's own parent.
+L079 | Tanisha | The trustees would object immediately, and they'd be right.
+L080 | Amisha | Could we blur the faces automatically? There are libraries for that.
+L081 | Anisha | It'll miss some, and one miss is already a problem. And blurring faces doesn't fix the names in the notebooks.
+L082 | Amisha | Yeah. Okay, no.
+L083 | Tanisha | Could we just tell the teachers not to include children in the photo?
+L084 | Anisha | With twenty-six teachers, at the end of a busy day? I don't think we can rely on that.
+L085 | Amisha | And I was never comfortable with the storage either. Even compressed, it keeps growing every month, and this is a fixed price.
+L086 | Tanisha | So what are you suggesting, Anisha?
+L087 | Anisha | That we cancel it. The homework photos. The diary stays text only.
+L088 | Amisha | I agree. The risk isn't worth it.
+L089 | Tanisha | Okay, I agree as well. The photo feature is cancelled. The diary is text only.
+L090 | Anisha | I'd only written a small test, so we're not losing any real work.
+L091 | Amisha | What about the teachers who don't want to type?
+L092 | Anisha | The phone keyboard has voice typing, even in Urdu. I could ask a teacher to try it and see if it's good enough.
+L093 | Tanisha | Interesting. Let us know what she says.
+L094 | Tanisha | Thank you for raising that, Anisha. It's better we found it now than after go-live.
+L095 | Anisha | Yes, I'd rather remove it than explain it to a parent.
+L096 | Tanisha | Let's take a short break here. Two minutes.
+L097 | Amisha | Okay.
+L098 | Tanisha | Alright, we're back. The challan. Amisha?
+L099 | Amisha | Good progress. The challan PDF is done. It has the barcode, and three copies on one page, one for the bank, one for the school and one for the parent.
+L100 | Tanisha | Did you test the barcode?
+L101 | Amisha | With my phone and with a proper shop scanner. Both read it, even from a photocopy.
+L102 | Anisha | And the download button works in the app. I tested it this morning.
+L103 | Amisha | The reconciliation upload is still in progress. It reads the file, but I haven't done the mismatches yet, like when somebody pays the wrong amount.
+L104 | Tanisha | Did the sample file help?
+L105 | Amisha | A lot. It has an extra header row, and the date format is unusual, but everything we need is there.
+L106 | Tanisha | Good. The accounts office gave it to me on Thursday.
+L107 | Anisha | What does the accounts office see after they upload the file?
+L108 | Amisha | A summary. How many vouchers were marked paid, how many were skipped because they were already paid, and a list of the rows that didn't match anything.
+L109 | Tanisha | And can they correct a row themselves?
+L110 | Amisha | They can search for the right voucher and link the payment to it. The system keeps a record of who did it and when, so there's a history if somebody asks.
+L111 | Tanisha | Mrs. Malik will definitely ask about that. She was very particular about who can change a payment.
+L112 | Anisha | Is the first of May still okay for the upload?
+L113 | Amisha | Yes, I think so. The attendance page by Thursday, then the rest of the upload by Friday. It's a full week, but it's possible.
+L114 | Tanisha | If it starts slipping, tell me on Wednesday, not on Friday.
+L115 | Amisha | I will.
+L116 | Amisha | One question on the fees. What happens when a parent pays only half the voucher? Does the school allow that?
+L117 | Tanisha | I don't know. I'll have to check with accounts.
+L118 | Tanisha | And the bank letter for 1Link hasn't moved. Mrs. Malik is back tomorrow, so it's still blocked until I can get her signature.
+L119 | Amisha | That's for August, so it's not holding me up right now.
+L120 | Tanisha | She did read my email about the SMS budget, though. I sent her the cost estimate for the fallback, using Amisha's monthly number.
+L121 | Anisha | And what did she say?
+L122 | Tanisha | She said she'll discuss it when she's back. So it's not approved yet.
+L123 | Amisha | I think she'll approve it. It's less than what they spend on printing.
+L124 | Tanisha | I think so too, but let's wait for it.
+L125 | Tanisha | Anisha, how is the UAT preparation going?
+L126 | Anisha | The test cases are written, thirty-four of them. For the parents, I have seven confirmed out of ten.
+L127 | Tanisha | And the other three?
+L128 | Anisha | One said yes and then stopped answering, and two are still thinking about it. I expect to have all ten by Thursday.
+L129 | Amisha | Did you find some who aren't comfortable with technology?
+L130 | Anisha | Yes, four of them. And two of the seven have more than one child at the school.
+L131 | Tanisha | That's a good mix. What about the office staff?
+L132 | Anisha | Both of the accounts people will join, and one person from the front desk. They'll do the vouchers and the payment file.
+L133 | Tanisha | What are the thirty-four test cases about, roughly?
+L134 | Anisha | About a third are fees, because that's where a mistake costs money. Then the login, attendance, the diary, and a few for bad internet, like what happens when the connection drops in the middle of something.
+L135 | Amisha | Do you have one for a parent changing their number? That will happen a lot.
+L136 | Anisha | Yes. At the moment the office has to update the number in the portal, and then the parent logs in again with the new one.
+L137 | Tanisha | And the old number stops working?
+L138 | Amisha | Immediately. The old phone is logged out the next time it opens the app.
+L139 | Tanisha | Good. Now, since we're on privacy, I was thinking about something. We're showing children's data, and we never actually ask the parents for permission.
+L140 | Amisha | Doesn't the school have that in the admission form?
+L141 | Tanisha | I checked. The form is from two thousand and nine. It says nothing about an app.
+L142 | Anisha | Most apps ask for it. There should be a screen the first time you log in. A short privacy notice, what we store and who can see it, and a button that says "I agree".
+L143 | Amisha | And if they don't agree?
+L144 | Anisha | Then I suppose they stay on paper vouchers? I'm not sure. The school would have to say.
+L145 | Tanisha | Let me ask her that. But the screen itself makes sense. I want it there from day one.
+L146 | Amisha | But the freeze is Friday. Isn't this a new feature?
+L147 | Anisha | It's one screen. I'll have the screen in before Friday, with placeholder text. After that it's only changing the words.
+L148 | Amisha | Okay, that I can accept.
+L149 | Tanisha | The wording has to be approved by Mrs. Malik, though. It's her school's name on it.
+L150 | Anisha | Then I'll draft the text, you take it to her, and the whole thing is ready by Monday the fourth. Privacy notice and consent at the first parent login.
+L151 | Tanisha | The fourth of May, with her approval on the text. Anisha has it. Good.
+L152 | Amisha | The screen should also save the date they agreed, so the school has a record.
+L153 | Anisha | Yes, that's part of the screen.
+L154 | Tanisha | Now, a quick one on August, because Mrs. Malik asked about results.
+L155 | Amisha | What does she want to know?
+L156 | Tanisha | How teachers will enter them. The DHA principal asked her. They have about nine subjects per student.
+L157 | Amisha | Not by hand on the portal. Nine subjects, two thousand six hundred students. There'll be mistakes everywhere.
+L158 | Anisha | And they already don't like typing one line of homework.
+L159 | Amisha | We do it the same way as the student data. A fixed Excel template. The teacher fills it in and uploads it, and we check it and show the errors.
+L160 | Tanisha | That did work in the end, after a few rounds.
+L161 | Amisha | It worked because the template was strict. And I already have the checking code, so I can reuse it.
+L162 | Tanisha | The teachers do keep their marks in Excel already. Okay, I'm convinced. In August, results come in through a fixed Excel template, no entry by hand. Amisha, it's yours.
+L163 | Amisha | Yes, mine, but after the pilot, please. I'll draft the template once this is live. I don't want to put a date on it now.
+L164 | Tanisha | No date is fine. Just keep it on your list.
+L165 | Anisha | Could we show a graph of the child's results over the years? Parents would like that.
+L166 | Amisha | Do we even have results from earlier years?
+L167 | Tanisha | I don't know. Let's talk about graphs in July.
+L168 | Amisha | Also, a quick note on staging. It went down twice on Saturday. I think it's the small machine.
+L169 | Anisha | I noticed. It was back in five minutes both times.
+L170 | Tanisha | Is production on the same kind of machine?
+L171 | Amisha | No, production is on a bigger one. I set it up before my leave. It's only staging that has this problem.
+L172 | Tanisha | Okay, good.
+L173 | Tanisha | The last big topic. With the exams, the attendance page and the testing all so close together, I don't want to reach the eleventh and just hope it works.
+L174 | Anisha | You want a checkpoint.
+L175 | Tanisha | Yes. A go or no-go meeting, with Mrs. Malik in the room, where we look at a list and say yes or no.
+L176 | Amisha | When? It has to be after the UAT, otherwise we have nothing to look at.
+L177 | Tanisha | The UAT finishes on Tuesday the fifth. So Friday the eighth of May. That gives you two days after the UAT to fix things.
+L178 | Anisha | And what's on the list? If it's just a feeling, we'll always say go.
+L179 | Tanisha | Right, so, real criteria. One, the UAT has passed.
+L180 | Amisha | Two, no critical bugs open. Small ones are okay.
+L181 | Anisha | And three, the reconciliation is tested with a real file from the bank. Not the sample, a real one.
+L182 | Amisha | That's fair. I'd want that too.
+L183 | Tanisha | Good. Go or no-go on Friday the eighth, with those three conditions, and I'll set it up with Mrs. Malik.
+L184 | Amisha | Who decides if a bug is critical?
+L185 | Anisha | For me it's simple. If a parent can't log in, can't pay, or sees another family's data, it's critical.
+L186 | Tanisha | That's how I'd explain it to her as well.
+L187 | Tanisha | What about something like a wrong spelling, or a slow screen?
+L188 | Anisha | That goes on the list, but it doesn't stop us. Otherwise we'd never go live.
+L189 | Amisha | And the bugs in between, like an alert that arrives an hour late?
+L190 | Anisha | Those are the difficult ones. I'd show them in the meeting with a short note on how many parents it affects, so Mrs. Malik can see the whole picture.
+L191 | Tanisha | Yes, she'll want the number of parents, not the technical details.
+L192 | Anisha | And if the answer is no?
+L193 | Tanisha | Then we'd probably go live after the exams, a week or two later. But I'm not planning that today.
+L194 | Tanisha | I'll write the checklist for it and share it by Wednesday the sixth, so there are no surprises.
+L195 | Anisha | The sixth is also your training day.
+L196 | Tanisha | I know. I'll have most of it ready before that.
+L197 | Amisha | Should we tell the other campuses about the pilot date? The Model Town principal keeps asking the office.
+L198 | Tanisha | Not yet. I'd rather show them something that works. Let's decide that after the eighth.
+L199 | Tanisha | Okay, recap. Exams start on the seventh. Go-live stays on the eleventh of May.
+L200 | Tanisha | The attendance page is Thursday the thirtieth. The teacher training is still the sixth, but it's at risk, so I'm making the Urdu video by the fourth.
+L201 | Amisha | Yes. Attendance page Thursday, reconciliation Friday.
+L202 | Tanisha | Homework photos are cancelled. Text only.
+L203 | Anisha | Yes. And I have the consent screen, by the fourth, and you get the text approved.
+L204 | Tanisha | I do. Go or no-go is Friday the eighth, and I share the checklist by the sixth.
+L205 | Amisha | And results by Excel template, in August, not now.
+L206 | Tanisha | Correct.
+L207 | Anisha | And three more parents for me, by Thursday.
+L208 | Tanisha | Perfect. Is there anything else?
+L209 | Amisha | Not from me. I'll send you the Wednesday version of the attendance page, Anisha.
+L210 | Anisha | Great, I'll keep Wednesday afternoon free for it.
+L211 | Tanisha | Good. It's a heavy week, so please message me early if something is stuck. Don't wait for Monday.
+L212 | Amisha | Will do. Thanks, both of you. Bye.
+L213 | Anisha | Thanks. Bye.
+L214 | Tanisha | Bye. See you next Monday.

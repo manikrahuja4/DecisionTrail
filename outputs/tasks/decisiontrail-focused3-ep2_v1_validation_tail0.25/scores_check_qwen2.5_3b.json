@@ -1,0 +1,53 @@
+{
+  "args": {
+    "model": "decisiontrail-focused3-ep2",
+    "split": "validation",
+    "series": "",
+    "tail": 0.25,
+    "window": 20,
+    "tolerance": 2,
+    "check": true,
+    "check_model": "qwen2.5:3b",
+    "tag": "v1"
+  },
+  "meetings": 20,
+  "windows": 194,
+  "failed": 0,
+  "seconds_per_window": 1.7,
+  "strict": {
+    "precision": 0.413,
+    "recall": 0.643,
+    "predicted": 46,
+    "correct": 19,
+    "gold": 28,
+    "found": 18,
+    "assignee_accuracy_on_found": "3/15"
+  },
+  "near": {
+    "precision": 0.522,
+    "recall": 0.857,
+    "predicted": 46,
+    "correct": 24,
+    "gold": 28,
+    "found": 24,
+    "assignee_accuracy_on_found": "5/21"
+  },
+  "checked_strict": {
+    "precision": 0.433,
+    "recall": 0.464,
+    "predicted": 30,
+    "correct": 13,
+    "gold": 28,
+    "found": 13,
+    "assignee_accuracy_on_found": "3/11"
+  },
+  "checked_near": {
+    "precision": 0.567,
+    "recall": 0.679,
+    "predicted": 30,
+    "correct": 17,
+    "gold": 28,
+    "found": 19,
+    "assignee_accuracy_on_found": "5/17"
+  }
+}

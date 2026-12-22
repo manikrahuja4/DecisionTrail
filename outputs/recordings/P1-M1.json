@@ -1,0 +1,332 @@
+{
+ "meeting": "f8f46145-b698-4726-82a6-29cf757f7d51",
+ "answer_file": "recordings\\P1\\P1-M1.answer.json",
+ "summary": {
+  "decisions": 14,
+  "tasks": 10,
+  "dependencies": 1,
+  "review_items": 17,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 250,
+   "lines_yes": 66,
+   "unreadable": 0,
+   "spans": 17,
+   "review_spans": 7
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 17,
+   "kept": 9,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 0,
+   "candidates": 0,
+   "applied": 0,
+   "review_items": 0,
+   "task_links": 0,
+   "verifier": null,
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": null,
+ "decisions": {
+  "saved": 14,
+  "right": 3,
+  "repeats": 2,
+  "precision": 0.214,
+  "answer_items": 7,
+  "found": 3,
+  "recall": 0.429,
+  "person_right": "2 of 3",
+  "missed": [
+   "P1-D2: Host the backend on AWS in the Mumbai region with hosting capped at PKR 60,000 a month, and have staging live by the 13th.",
+   "P1-D4: Run the pilot with five restaurants in Clifton and DHA instead of all twelve, with Ayesha getting the client to confirm which five by next Monday.",
+   "P1-D6: Hold a weekly Friday demo call with Qureshi sahab, which Ayesha sets up and runs.",
+   "P1-D7: Ship the pilot bilingual in English and Urdu, with Sana managing a freelance translator and the Urdu strings back by the 20th."
+  ],
+  "items": [
+   {
+    "line": 8,
+    "text": "Welcome to the kickoff for the Karachi Bites project.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 26,
+    "text": "we'll go with native Android",
+    "person": "Bilal Qureshi",
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   },
+   {
+    "line": 38,
+    "text": "we're moving to Ayesha Siddiqui",
+    "person": "Hamza Sheikh",
+    "answer": "P1-D1",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 45,
+    "text": "We'll not be doing a rider app.",
+    "person": "Sana Javed",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 56,
+    "text": "we're moving to Firebase for everything",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 63,
+    "text": "AWS Mumbai, capped at sixty thousand rupees a month",
+    "person": "Bilal Qureshi",
+    "result": "wrong"
+   },
+   {
+    "line": 96,
+    "text": "Let's decide on Easypaisa once JazzCash is working.",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 105,
+    "text": "get the merchant account application submitted by Friday",
+    "person": "Bilal Qureshi",
+    "answer": "P1-D3",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 112,
+    "text": "I'll put that on the plan",
+    "person": "Ayesha Siddiqui",
+    "answer": "P1-D3",
+    "result": "repeat"
+   },
+   {
+    "line": 155,
+    "text": "we'll go with Google Maps",
+    "person": "Unassigned",
+    "answer": "P1-D5",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 178,
+    "text": "language. The client wants the app in Urdu as well as English.",
+    "person": "Ayesha Siddiqui",
+    "result": "wrong"
+   },
+   {
+    "line": 184,
+    "text": "We'll do Roman Urdu instead of the default font.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 229,
+    "text": "Hamza Sheikh: Okay, that's fair. Surprises in week five are the worst.",
+    "person": "Hamza Sheikh",
+    "result": "wrong"
+   },
+   {
+    "line": 250,
+    "text": "Hamza Sheikh: the Flutter skeleton with the Android build by Wednesday the eleventh",
+    "person": "Unassigned",
+    "answer": "P1-D1",
+    "result": "repeat"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 10,
+  "right": 4,
+  "repeats": 2,
+  "precision": 0.4,
+  "answer_items": 5,
+  "found": 4,
+  "recall": 0.8,
+  "person_right": "2 of 4",
+  "missed": [
+   "P1-T5: Set up the Flutter project skeleton, navigation and Android CI build"
+  ],
+  "items": [
+   {
+    "line": 5,
+    "text": "Send the notes by this evening",
+    "person": "Ayesha Siddiqui",
+    "answer": "P1-T3",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 45,
+    "text": "Build the Flutter skeleton with Android build",
+    "person": "Hamza Sheikh",
+    "answer": "P1-T4",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 53,
+    "text": "Put the design folder on the shared drive",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 55,
+    "text": "Work on payments",
+    "person": "Unassigned",
+    "answer": "P1-T2",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 71,
+    "text": "Bilal Qureshi will set up the staging environment by Friday",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 108,
+    "text": "Send the list of documents for integration",
+    "person": "Bilal Qureshi",
+    "answer": "P1-T1",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 113,
+    "text": "Build payment screens using the sandbox keys",
+    "person": "Hamza Sheikh",
+    "result": "wrong"
+   },
+   {
+    "line": 148,
+    "text": "Shortlist and call the candidate branches",
+    "person": "Unassigned",
+    "answer": "P1-T3",
+    "result": "repeat"
+   },
+   {
+    "line": 213,
+    "text": "Ask for quotes about which technology to use for the login screen",
+    "person": "Unassigned",
+    "answer": "P1-T4",
+    "result": "repeat"
+   },
+   {
+    "line": 223,
+    "text": "Present the prototype on Fridays",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 10,
+  "right": 4,
+  "repeats": 1,
+  "precision": 0.4,
+  "answer_items": 7,
+  "found": 4,
+  "recall": 0.571,
+  "person_right": "0 of 4",
+  "missed": [
+   "P1-D1: Build the app in Flutter as a single codebase, releasing the pilot on Android only and iOS later, with Hamza owning the app side.",
+   "P1-D3: Use JazzCash for online payments alongside cash on delivery, with Bilal completing the integration by the 20th.",
+   "P1-D6: Hold a weekly Friday demo call with Qureshi sahab, which Ayesha sets up and runs."
+  ],
+  "items": [
+   {
+    "line": 13,
+    "text": "Nice, that was fast. Usually clients sit on the advance for a month. Yeah, Qureshi sahab is quite organised, I'll give him that. The total budget is four point five million rupees, fixed price. Fixed price. So every extra feature they think of comes out of our pocket.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   },
+   {
+    "line": 34,
+    "text": "Just raising it. Native's off the table, I'm fine with Flutter. But we're not doing both app stores on day one, right? That's double the testing for me. No, no. Android first for the pilot. iOS after, once things are stable.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   },
+   {
+    "line": 78,
+    "text": "Wait, so who's actually setting up the database and the CI and all that? Me. The VPC, the Postgres database and the CI pipeline. Same date, the thirteenth. Okay, noted. That's your first task.",
+    "person": null,
+    "answer": "P1-D2",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 134,
+    "text": "Right. So my proposal is we pilot with five, all in Clifton and DHA. They're close together, easier to support, and that's where the online-ordering crowd is. Five sounds right. We can drive to any of them in fifteen minutes if a tablet dies. Are they even using tablets? Or printers? Tablets, he said. They already have some from their old till system.",
+    "person": null,
+    "answer": "P1-D4",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 141,
+    "text": "And if the pilot goes well, we'd just add the other seven after Eid, right?",
+    "person": null,
+    "answer": "P1-D4",
+    "result": "repeat"
+   },
+   {
+    "line": 167,
+    "text": "Yeah, go with Google Maps. I'll just keep an eye on the bill.",
+    "person": null,
+    "answer": "P1-D5",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 194,
+    "text": "When do we need the Urdu strings back? If I send her the string list next week, she can return it by the twentieth. Same as the payments date. Okay, the twentieth for the Urdu translations. Sana, you own that.",
+    "person": null,
+    "answer": "P1-D7",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 200,
+    "text": "Let's leave dark mode as a maybe. It's not a priority. Speaking of design, quick update from my side. I've already done a mood board and a draft colour palette based on their logo, the orange and the dark green. The orange is quite strong. It's their brand orange, so we should keep it. Can you put it on the shared drive? I want to set up the theme in Flutter.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "tentative"
+   },
+   {
+    "line": 219,
+    "text": "I need to get a couple of quotes first. Let's decide that next week.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 259,
+    "text": "Just one, honestly. Ramadan starts around the eighteenth or nineteenth, right? Our hours get shorter right when things get busy. Yes, and everyone's energy drops in the afternoon. I know. I'm thinking about it, but we'll deal with Ramadan hours closer to the time. Let's get the basics moving first.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "6 of 7"
+}

@@ -16,7 +16,7 @@ Then run the checker (see README.md) before recording.
 Write the script and answer key for MEETING 1 of series P1, following the plan above.
 
 LENGTH AND SPEAKERS
-- The meeting must take 20 to 40 minutes to speak: 2,800 to 5,600 words, about 250 to 450 lines.
+- The meeting must take 20 to 40 minutes to speak: 2,800 to 5,600 words, about 200 to 400 lines.
 - Only the 3 or 4 speakers in the plan talk. Every speaker talks regularly; the Project Manager
   leads but does not dominate.
 
@@ -26,9 +26,16 @@ L002 | Bilal | Hamza's joining in a minute, he's parking.
 - No stage directions, no narration, no headings inside the script, no blank lines.
 - A turn is one to four sentences. Long explanations are split over several turns.
 
-MAKE IT SOUND LIKE A REAL MEETING
-- Small talk at the start and once in the middle, off-topic remarks, jokes, a phone call
-  interruption, someone arriving late or leaving early.
+MAKE IT SOUND LIKE A REAL, PROFESSIONAL MEETING
+- Friendly colleagues at work. Keep small talk short: 3 to 6 lines at the start, at most 2 or 3
+  lines around a break in the middle, and a brief goodbye.
+- Keep small talk light and not too personal: "how was your weekend?", the weather, traffic, a
+  short "welcome back". No long stories, and nothing about family matters, health, money or
+  relationships. Leave for a personal reason is mentioned in one line, with its dates.
+- At most one or two light jokes in the whole meeting, and no teasing or slang.
+- Someone may arrive late, leave early or take a short call, in one or two lines.
+- If the meeting is too short, add more project discussion (questions, details, problems,
+  trade-offs), never more small talk.
 - Fillers and self-corrections ("um", "I mean", "sorry, no, Thursday"), people interrupting and
   agreeing with "yeah", "okay", "makes sense".
 - Decisions are reached through discussion: someone proposes, others question or push back, then

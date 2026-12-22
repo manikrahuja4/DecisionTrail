@@ -1,0 +1,262 @@
+{
+  "series_id": "P3",
+  "meeting_id": "P3-M3",
+  "meeting_number": 3,
+  "title": "Bank challan replaces 1Link, bill payer rule, code freeze and testing cover",
+  "meeting_date": "2026-04-20",
+  "participants": [
+    {
+      "name": "Iqbal",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Saad",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Ali",
+      "role": "Flutter Developer"
+    },
+    {
+      "name": "Bilal",
+      "role": "QA and Data Migration"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P3-D13",
+      "text": "For the pilot, residents download a bank challan with a QR code from the app, the society's accounts staff upload the bank statement to reconcile payments, and 1Link moves to September.",
+      "evidence_lines": ["L016", "L021", "L030", "L031", "L032", "L033", "L034", "L035", "L036", "L203"],
+      "owner": "Saad",
+      "deadline": "2026-05-08",
+      "deadline_text": "by Friday the 8th of May",
+      "reason": "The bank can't finish the 1Link onboarding before the pilot, while the challan has no fee and needs no approval.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D14",
+      "text": "Each unit has one bill payer, the owner or the tenant, chosen by the owner, and only that person sees and pays the bill, with Iqbal getting Mr. Tariq's sign-off.",
+      "evidence_lines": ["L054", "L055", "L063", "L064", "L065", "L067", "L205"],
+      "owner": "Iqbal",
+      "deadline": "2026-04-24",
+      "deadline_text": "by this Friday, the 24th",
+      "reason": "The Block C committee is split over whether owners or tenants should see the bill, and showing it to both would cause confusion.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D15",
+      "text": "Residents without the app receive society notices by SMS, and the society pays the SMS cost.",
+      "evidence_lines": ["L141", "L144", "L145", "L146", "L148", "L149", "L150", "L204"],
+      "owner": "Saad",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Any phone can receive an SMS, and the project is fixed price so the team can't pay for the messages.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D16",
+      "text": "The pilot code freezes on 13 May, and the Block C committee does the acceptance testing from 14 to 18 May, run by Bilal.",
+      "evidence_lines": ["L164", "L168", "L172", "L173", "L174", "L175", "L176", "L206"],
+      "owner": "Bilal",
+      "deadline": "2026-05-13",
+      "deadline_text": "Wednesday the 13th of May",
+      "reason": "Testing needs code that isn't changing, and the committee will support the app if its members have tested it.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D17",
+      "text": "Ali covers the regression testing while Bilal is on leave from 4 to 8 May.",
+      "evidence_lines": ["L186", "L190", "L191", "L192", "L193", "L194", "L207"],
+      "owner": "Ali",
+      "deadline": "2026-05-08",
+      "deadline_text": "from the 4th to the 8th of May",
+      "reason": "Bilal is away for a family wedding, Saad has the challan deadline that week, and Ali can follow Bilal's checklist.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P3-D2",
+      "new_status": "Superseded",
+      "evidence_lines": ["L008", "L034", "L203"],
+      "new_deadline": null,
+      "superseded_by": "P3-D13",
+      "explanation": "The bank hasn't started the 1Link onboarding, so the challan replaces it for the pilot."
+    },
+    {
+      "decision_id": "P3-D3",
+      "new_status": "Blocked",
+      "evidence_lines": ["L071", "L072", "L206"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The master list can't go further until the society office answers on the 140 conflicting units."
+    },
+    {
+      "decision_id": "P3-D7",
+      "new_status": "Active",
+      "evidence_lines": ["L115", "L116", "L118", "L207"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Offline checking works in the prototype, and the gate test shows the back gate has no signal at all."
+    },
+    {
+      "decision_id": "P3-D9",
+      "new_status": "Completed",
+      "evidence_lines": ["L089", "L092"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The designer missed 17 April, so Ali moved to the wireframes with the default theme."
+    },
+    {
+      "decision_id": "P3-D10",
+      "new_status": "Active",
+      "evidence_lines": ["L075", "L077"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The list was sent, and the office promised a full reply by Friday."
+    },
+    {
+      "decision_id": "P3-D12",
+      "new_status": "Cancelled",
+      "evidence_lines": ["L102", "L105", "L110", "L111", "L112", "L208"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Local data centre quotes are far over budget and Mr. Tariq has no requirement, so hosting stays on Saad's current cloud plan."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P3-T10",
+      "title": "Build the challan PDF with a QR code and the bank statement reconciliation upload",
+      "assignee": "Saad",
+      "due": "2026-05-08",
+      "decision_id": "P3-D13",
+      "evidence_lines": ["L037", "L203"]
+    },
+    {
+      "id": "P3-T11",
+      "title": "Write simple acceptance test cases for the Block C committee",
+      "assignee": "Bilal",
+      "due": "2026-05-06",
+      "decision_id": "P3-D16",
+      "evidence_lines": ["L196", "L198", "L199", "L200", "L206"]
+    },
+    {
+      "id": "P3-T12",
+      "title": "Get quotes from two SMS gateways",
+      "assignee": "Iqbal",
+      "due": "2026-04-24",
+      "decision_id": "P3-D15",
+      "evidence_lines": ["L156", "L157", "L158", "L205"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P3-T1",
+      "new_status": "Blocked",
+      "evidence_lines": ["L071", "L073"]
+    },
+    {
+      "task_id": "P3-T2",
+      "new_status": "Cancelled",
+      "evidence_lines": ["L041", "L042"]
+    },
+    {
+      "task_id": "P3-T3",
+      "new_status": "Completed",
+      "evidence_lines": ["L131"]
+    },
+    {
+      "task_id": "P3-T5",
+      "new_status": "Completed",
+      "evidence_lines": ["L093", "L095"]
+    },
+    {
+      "task_id": "P3-T6",
+      "new_status": "In Progress",
+      "evidence_lines": ["L118", "L120"]
+    },
+    {
+      "task_id": "P3-T7",
+      "new_status": "Completed",
+      "evidence_lines": ["L075"]
+    },
+    {
+      "task_id": "P3-T8",
+      "new_status": "To Do",
+      "evidence_lines": ["L179"]
+    },
+    {
+      "task_id": "P3-T9",
+      "new_status": "Completed",
+      "evidence_lines": ["L114", "L115"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L012", "L013", "L014", "L015"],
+      "type": "rejected",
+      "note": "Bank transfers with a typed transaction number are considered and dropped because they need manual checks."
+    },
+    {
+      "lines": ["L043", "L044"],
+      "type": "opinion",
+      "note": "Ali expects complaints about not paying in the app. Nothing is decided."
+    },
+    {
+      "lines": ["L047", "L049"],
+      "type": "status_report",
+      "note": "Iqbal reports the committee's argument about who sees the bill, which ended without agreement."
+    },
+    {
+      "lines": ["L050", "L051", "L052", "L053"],
+      "type": "rejected",
+      "note": "Showing the bill to both owner and tenant is suggested and turned down."
+    },
+    {
+      "lines": ["L068", "L069"],
+      "type": "hypothetical",
+      "note": "What would happen if Mr. Tariq refuses the rule is only discussed."
+    },
+    {
+      "lines": ["L079"],
+      "type": "postponed",
+      "note": "A new date for the master list is left until next Monday."
+    },
+    {
+      "lines": ["L096", "L097"],
+      "type": "tentative",
+      "note": "Ali may apply the designer's colours and icons if they arrive."
+    },
+    {
+      "lines": ["L108", "L109"],
+      "type": "opinion",
+      "note": "Bilal and Saad would have liked local hosting in principle."
+    },
+    {
+      "lines": ["L127", "L128", "L129"],
+      "type": "tentative",
+      "note": "A SIM router at the back gate is floated and not taken up."
+    },
+    {
+      "lines": ["L133"],
+      "type": "status_report",
+      "note": "Ali reports how a guard did with the prototype."
+    },
+    {
+      "lines": ["L159", "L160"],
+      "type": "rejected",
+      "note": "Letting residents reply to the SMS is raised and turned down."
+    },
+    {
+      "lines": ["L177", "L180", "L181"],
+      "type": "postponed",
+      "note": "The clash between the assisted mode date and the freeze is left until next Monday."
+    },
+    {
+      "lines": ["L201", "L202"],
+      "type": "tentative",
+      "note": "Running the committee test in Urdu is a maybe until Bilal asks them."
+    }
+  ]
+}

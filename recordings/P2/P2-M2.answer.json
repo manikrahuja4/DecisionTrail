@@ -1,0 +1,268 @@
+{
+  "series_id": "P2",
+  "meeting_id": "P2-M2",
+  "meeting_number": 2,
+  "title": "Bank paperwork, messy student data, parent login and teacher attendance",
+  "meeting_date": "2026-04-13",
+  "participants": [
+    {
+      "name": "Tanisha",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Amisha",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Anisha",
+      "role": "Flutter Mobile Developer and QA"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P2-D8",
+      "text": "Parents log in with their mobile number and an OTP, and one account links all their children, even across campuses.",
+      "evidence_lines": ["L086", "L087", "L089", "L093", "L094", "L095", "L206"],
+      "owner": "Amisha",
+      "deadline": "2026-04-24",
+      "deadline_text": "Friday the twenty-fourth",
+      "reason": "Parents already know OTP from bank apps, few of them check email, passwords would create support calls, and the number can be used to match siblings.",
+      "depends_on": ["P2-D9"]
+    },
+    {
+      "id": "P2-D9",
+      "text": "The Johar Town office verifies every parent's mobile number and puts the correct one in the template, arranged by Tanisha through Mrs. Malik.",
+      "evidence_lines": ["L100", "L101", "L103", "L104", "L105", "L106", "L208"],
+      "owner": "Tanisha",
+      "deadline": "2026-04-20",
+      "deadline_text": "by next Monday, the twentieth",
+      "reason": "OTP login only works if the numbers are right, and a wrong number would show a child's records to someone else.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D10",
+      "text": "The portal's attendance page is made mobile-friendly so teachers can mark attendance on their own phones by 8:30 am.",
+      "evidence_lines": ["L125", "L126", "L127", "L129", "L130", "L131", "L132", "L133", "L209"],
+      "owner": "Amisha",
+      "deadline": "2026-04-27",
+      "deadline_text": "by Monday the twenty-seventh",
+      "reason": "Teachers refuse to use the slow lab computers, and alerts are only useful if attendance is marked early.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D11",
+      "text": "Tanisha runs a teacher training session on the portal at Johar Town before the exams, by 6 May.",
+      "evidence_lines": ["L139", "L140", "L141", "L142", "L143", "L144", "L209"],
+      "owner": "Tanisha",
+      "deadline": "2026-05-06",
+      "deadline_text": "Wednesday the sixth of May at the latest",
+      "reason": "Teachers need to be shown how to use the portal, and they will not be available once exams start.",
+      "depends_on": ["P2-D10"]
+    },
+    {
+      "id": "P2-D12",
+      "text": "Teachers can attach a photo of the board or the book page to a homework diary entry.",
+      "evidence_lines": ["L154", "L157", "L158", "L159", "L210"],
+      "owner": "Anisha",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Teachers do not want to type the homework and already share photos of the board on WhatsApp.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D13",
+      "text": "The pilot app is Android only and goes on the Play Store by 4 May, with iOS coming in August.",
+      "evidence_lines": ["L169", "L172", "L173", "L174", "L210"],
+      "owner": "Anisha",
+      "deadline": "2026-05-04",
+      "deadline_text": "by Monday the fourth of May",
+      "reason": "Apple's organisation account needs paperwork that can take two weeks, and only about one in ten parents has an iPhone.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P2-D1",
+      "new_status": "Active",
+      "evidence_lines": ["L006", "L007", "L008", "L201"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The Johar Town principal has agreed to be the pilot campus, and 11 May stands."
+    },
+    {
+      "decision_id": "P2-D3",
+      "new_status": "Blocked",
+      "evidence_lines": ["L021", "L023", "L025", "L030", "L031", "L202"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The bank must sponsor the school as a 1Link biller, which needs a signed authorization letter and then three to four weeks, with no test credentials before approval."
+    },
+    {
+      "decision_id": "P2-D5",
+      "new_status": "At Risk",
+      "evidence_lines": ["L063", "L067", "L069", "L074", "L204"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The returned file has merged cells, duplicate roll numbers, mixed phone formats and about 15% missing numbers, so the 17 April target is shaky."
+    },
+    {
+      "decision_id": "P2-D7",
+      "new_status": "Delayed",
+      "evidence_lines": ["L044", "L046", "L048", "L050", "L204"],
+      "new_deadline": "2026-04-17",
+      "superseded_by": null,
+      "explanation": "Hamza delivered only the parent app screens, and the portal screens move to Friday 17 April."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P2-T6",
+      "title": "Write the import script with a validation error report",
+      "assignee": "Amisha",
+      "due": "2026-04-16",
+      "decision_id": "P2-D5",
+      "evidence_lines": ["L071", "L073", "L204"]
+    },
+    {
+      "id": "P2-T7",
+      "title": "Get the bank authorization letter signed by Mrs. Malik and drop it at the branch",
+      "assignee": "Tanisha",
+      "due": "2026-04-15",
+      "decision_id": "P2-D3",
+      "evidence_lines": ["L033", "L034", "L035", "L202"]
+    },
+    {
+      "id": "P2-T8",
+      "title": "Pick an SMS gateway for the OTP codes and open an account",
+      "assignee": "Amisha",
+      "due": "2026-04-17",
+      "decision_id": "P2-D8",
+      "evidence_lines": ["L096", "L097", "L206"]
+    },
+    {
+      "id": "P2-T9",
+      "title": "Build the mobile-friendly attendance page",
+      "assignee": "Amisha",
+      "due": "2026-04-27",
+      "decision_id": "P2-D10",
+      "evidence_lines": ["L132", "L209"]
+    },
+    {
+      "id": "P2-T10",
+      "title": "Build the homework photo upload with compression",
+      "assignee": "Anisha",
+      "due": "2026-04-30",
+      "decision_id": "P2-D12",
+      "evidence_lines": ["L159", "L210"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P2-T1",
+      "new_status": "Completed",
+      "evidence_lines": ["L017"]
+    },
+    {
+      "task_id": "P2-T2",
+      "new_status": "In Progress",
+      "evidence_lines": ["L044", "L046", "L050"]
+    },
+    {
+      "task_id": "P2-T3",
+      "new_status": "Completed",
+      "evidence_lines": ["L020"]
+    },
+    {
+      "task_id": "P2-T4",
+      "new_status": "Completed",
+      "evidence_lines": ["L011"]
+    },
+    {
+      "task_id": "P2-T5",
+      "new_status": "Completed",
+      "evidence_lines": ["L013"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L015"],
+      "type": "opinion",
+      "note": "Amisha jokes that the cheap staging server can stay slow. Nothing is decided."
+    },
+    {
+      "lines": ["L036", "L037", "L038"],
+      "type": "hypothetical",
+      "note": "Paper challans are mentioned only as what might happen if the bank takes the full four weeks."
+    },
+    {
+      "lines": ["L039", "L040", "L041"],
+      "type": "rejected",
+      "note": "A fintech payment aggregator is suggested and rejected because it holds the money and charges 1.5%."
+    },
+    {
+      "lines": ["L042"],
+      "type": "opinion",
+      "note": "Anisha complains about how slow banks are."
+    },
+    {
+      "lines": ["L053", "L054"],
+      "type": "rejected",
+      "note": "Hiring a second designer for the portal is suggested and turned down."
+    },
+    {
+      "lines": ["L075", "L076"],
+      "type": "tentative",
+      "note": "A data entry person is floated, but they wait to see how many errors there are."
+    },
+    {
+      "lines": ["L080", "L081", "L082"],
+      "type": "rejected",
+      "note": "Email and password login is considered and ruled out."
+    },
+    {
+      "lines": ["L083", "L084", "L085"],
+      "type": "rejected",
+      "note": "Login by roll number and date of birth is suggested and withdrawn as insecure."
+    },
+    {
+      "lines": ["L120", "L121", "L122"],
+      "type": "rejected",
+      "note": "A separate teacher app is proposed and withdrawn because nobody has time to build it."
+    },
+    {
+      "lines": ["L134", "L135", "L136"],
+      "type": "question",
+      "note": "Whether classrooms have Wi-Fi is asked but nobody knows."
+    },
+    {
+      "lines": ["L146", "L147"],
+      "type": "tentative",
+      "note": "Anisha joining the training is only a maybe."
+    },
+    {
+      "lines": ["L170", "L171"],
+      "type": "question",
+      "note": "What iPhone parents do during the pilot is asked and explained as the existing paper voucher, with nothing new agreed."
+    },
+    {
+      "lines": ["L176", "L177", "L178"],
+      "type": "postponed",
+      "note": "The app name waits until Mrs. Malik and the trustees respond."
+    },
+    {
+      "lines": ["L179", "L180"],
+      "type": "opinion",
+      "note": "Both developers dislike the graduation cap icon, and no change is agreed."
+    },
+    {
+      "lines": ["L183", "L184"],
+      "type": "rejected",
+      "note": "The daily standup idea from the first meeting is dropped."
+    },
+    {
+      "lines": ["L186"],
+      "type": "status_report",
+      "note": "Anisha reports which app screens are built so far. Nothing is decided."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "ami": {
+    "utterance_precision": 1.0,
+    "utterance_recall": 0.041,
+    "utterance_f1": 0.079,
+    "decision_recall": 0.077,
+    "decision_precision": 0.077,
+    "owner_accuracy": 0.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 26,
+    "predicted_decisions": 26,
+    "chunks": 187,
+    "failed_chunks": 4,
+    "seconds_per_chunk": 3.235
+  },
+  "ami/validation": {
+    "utterance_precision": 1.0,
+    "utterance_recall": 0.041,
+    "utterance_f1": 0.079,
+    "decision_recall": 0.077,
+    "decision_precision": 0.077,
+    "owner_accuracy": 0.0,
+    "deadline_accuracy": 1.0,
+    "gold_decisions": 26,
+    "predicted_decisions": 26,
+    "chunks": 187,
+    "failed_chunks": 4,
+    "seconds_per_chunk": 3.235
+  }
+}

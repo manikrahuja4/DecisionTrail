@@ -1,0 +1,2636 @@
+[
+ {
+  "id": 0,
+  "start": 5.58,
+  "end": 7.58,
+  "text": "Hey, good afternoon."
+ },
+ {
+  "id": 1,
+  "start": 7.58,
+  "end": 24.82,
+  "text": "Good afternoon."
+ },
+ {
+  "id": 2,
+  "start": 24.82,
+  "end": 29.82,
+  "text": "Now my laptop does it again."
+ },
+ {
+  "id": 3,
+  "start": 29.82,
+  "end": 42.38,
+  "text": "Okay, good afternoon."
+ },
+ {
+  "id": 4,
+  "start": 42.38,
+  "end": 59.55,
+  "text": "Okay, everybody found this place again."
+ },
+ {
+  "id": 5,
+  "start": 59.55,
+  "end": 63.55,
+  "text": "Yeah, that's nice."
+ },
+ {
+  "id": 6,
+  "start": 63.55,
+  "end": 67.55,
+  "text": "Okay, so this is our second meeting."
+ },
+ {
+  "id": 7,
+  "start": 67.55,
+  "end": 71.55,
+  "text": "And still failing."
+ },
+ {
+  "id": 8,
+  "start": 71.55,
+  "end": 77.11,
+  "text": "Now we're going into the functional design."
+ },
+ {
+  "id": 9,
+  "start": 77.11,
+  "end": 86.79,
+  "text": "The important thing of this phase is that we're going to try to get an agreement about"
+ },
+ {
+  "id": 10,
+  "start": 86.79,
+  "end": 93.79,
+  "text": "the user requirements, technical function design and the working design so that we can"
+ },
+ {
+  "id": 11,
+  "start": 93.79,
+  "end": 97.31,
+  "text": "move on to the second phase."
+ },
+ {
+  "id": 12,
+  "start": 97.31,
+  "end": 105.11,
+  "text": "first this phase. First announcement, there's a little adaptation in the air"
+ },
+ {
+  "id": 13,
+  "start": 105.11,
+  "end": 114.35,
+  "text": "conditioning system, so there's our ghost mouse again, but that means that you can"
+ },
+ {
+  "id": 14,
+  "start": 114.35,
+  "end": 119.03,
+  "text": "have a little trouble with the air conditioning, that's because of"
+ },
+ {
+  "id": 15,
+  "start": 119.03,
+  "end": 126.63,
+  "text": "this okay it's in wing C and E so it should be over in in a while a couple of"
+ },
+ {
+  "id": 16,
+  "start": 126.63,
+  "end": 134.55,
+  "text": "days it's going to be cold anyway so I don't think you're gonna need it then"
+ },
+ {
+  "id": 17,
+  "start": 134.55,
+  "end": 140.83,
+  "text": "our agenda now first the opening this time I will take the minutes you're"
+ },
+ {
+  "id": 18,
+  "start": 140.83,
+  "end": 148.51,
+  "text": "going to have a presentation all of you and we've got 40 minutes for the whole"
+ },
+ {
+  "id": 19,
+  "start": 148.51,
+  "end": 157.69,
+  "text": "for the whole presentation. So I suggest we take about seven minutes per presentation"
+ },
+ {
+  "id": 20,
+  "start": 157.69,
+  "end": 162.91,
+  "text": "and then we can have a little discussion about the new project requirements which have been"
+ },
+ {
+  "id": 21,
+  "start": 162.91,
+  "end": 170.95,
+  "text": "sent to me. And then the decision on the control functions which we want to include and those"
+ },
+ {
+  "id": 22,
+  "start": 170.95,
+  "end": 176.83,
+  "text": "which we don't want to include. So we've got 40 minutes for all of it. So I suggest let's"
+ },
+ {
+  "id": 23,
+  "start": 176.83,
+  "end": 181.83,
+  "text": "start of the first presentation. Who wants to be first?"
+ },
+ {
+  "id": 24,
+  "start": 181.83,
+  "end": 191.31,
+  "text": "I think I'll go first. Okay. So, maybe it's easy if you, yeah, I think"
+ },
+ {
+  "id": 25,
+  "start": 191.31,
+  "end": 196.99,
+  "text": "you will tell them your presentation as well, which function you have and what are you going"
+ },
+ {
+  "id": 26,
+  "start": 196.99,
+  "end": 208.35,
+  "text": "to talk about? Okay, my name is Frank van Polen. I'm the"
+ },
+ {
+  "id": 27,
+  "start": 208.35,
+  "end": 213.07,
+  "text": "market expert, but you already knew that."
+ },
+ {
+  "id": 28,
+  "start": 213.07,
+  "end": 214.27,
+  "text": "I've done some research."
+ },
+ {
+  "id": 29,
+  "start": 214.27,
+  "end": 217.87,
+  "text": "We have been doing research in a usability lab where we"
+ },
+ {
+  "id": 30,
+  "start": 217.87,
+  "end": 223.39,
+  "text": "observe users operating remote controls."
+ },
+ {
+  "id": 31,
+  "start": 223.39,
+  "end": 225.55,
+  "text": "We let them fill out a questionnaire."
+ },
+ {
+  "id": 32,
+  "start": 225.55,
+  "end": 229.59,
+  "text": "We had 100 of these test subjects."
+ },
+ {
+  "id": 33,
+  "start": 229.59,
+  "end": 233.71,
+  "text": "In addition, we did some market research, see what the"
+ },
+ {
+  "id": 34,
+  "start": 233.71,
+  "end": 238.9,
+  "text": "market consists of, what ages are involved."
+ },
+ {
+  "id": 35,
+  "start": 238.9,
+  "end": 244.94,
+  "text": "Well, these are three quite astonishing results, I thought."
+ },
+ {
+  "id": 36,
+  "start": 244.94,
+  "end": 247.94,
+  "text": "Remotes are being considered ugly."
+ },
+ {
+  "id": 37,
+  "start": 247.94,
+  "end": 254.34,
+  "text": "75% of the people questioned, indicated that they thought"
+ },
+ {
+  "id": 38,
+  "start": 254.34,
+  "end": 256.66,
+  "text": "their remote was ugly."
+ },
+ {
+  "id": 39,
+  "start": 256.66,
+  "end": 260.38,
+  "text": "And an additional 80% indicated that it would spend more"
+ },
+ {
+  "id": 40,
+  "start": 260.38,
+  "end": 264.78,
+  "text": "money on a fancy looking remote control."
+ },
+ {
+  "id": 41,
+  "start": 264.78,
+  "end": 267.38,
+  "text": "In addition, remotes were not very functional."
+ },
+ {
+  "id": 42,
+  "start": 267.38,
+  "end": 271.24,
+  "text": "50% of the people indicated they only used about 10%"
+ },
+ {
+  "id": 43,
+  "start": 271.24,
+  "end": 273.5,
+  "text": "of the buttons on a remote control."
+ },
+ {
+  "id": 44,
+  "start": 275.12,
+  "end": 278.24,
+  "text": "And 50% of the people indicated that the remote tended"
+ },
+ {
+  "id": 45,
+  "start": 278.24,
+  "end": 279.58,
+  "text": "to get lost in their room."
+ },
+ {
+  "id": 46,
+  "start": 280.52,
+  "end": 285.34,
+  "text": "So, some things."
+ },
+ {
+  "id": 47,
+  "start": 285.34,
+  "end": 288.94,
+  "text": "Then we did some research to do most relevant functions."
+ },
+ {
+  "id": 48,
+  "start": 288.94,
+  "end": 290.86,
+  "text": "Channel selection and volume selection"
+ },
+ {
+  "id": 49,
+  "start": 292.3,
+  "end": 296.66,
+  "text": "both got a 10 on a scale of one to 10 for relevancy."
+ },
+ {
+  "id": 50,
+  "start": 296.66,
+  "end": 298.7,
+  "text": "The power button got a nine."
+ },
+ {
+  "id": 51,
+  "start": 298.7,
+  "end": 301.18,
+  "text": "and teletext got a six and a half."
+ },
+ {
+  "id": 52,
+  "start": 301.18,
+  "end": 305.5,
+  "text": "So these are the most important functions"
+ },
+ {
+  "id": 53,
+  "start": 305.5,
+  "end": 307.02,
+  "text": "of a remote control."
+ },
+ {
+  "id": 54,
+  "start": 307.02,
+  "end": 309.3,
+  "text": "Then there are some one-time use function."
+ },
+ {
+  "id": 55,
+  "start": 309.3,
+  "end": 310.9,
+  "text": "That's what I like to call them."
+ },
+ {
+  "id": 56,
+  "start": 310.9,
+  "end": 313.38,
+  "text": "They're the audio settings, video settings,"
+ },
+ {
+  "id": 57,
+  "start": 313.38,
+  "end": 315.5,
+  "text": "and channel settings buttons,"
+ },
+ {
+  "id": 58,
+  "start": 315.5,
+  "end": 318.62,
+  "text": "which are not really used very frequently,"
+ },
+ {
+  "id": 59,
+  "start": 318.62,
+  "end": 321.22,
+  "text": "but are still considered to be of some importance."
+ },
+ {
+  "id": 60,
+  "start": 323.14,
+  "end": 324.78,
+  "text": "Channel selection was also indicated"
+ },
+ {
+  "id": 61,
+  "start": 324.78,
+  "end": 327.06,
+  "text": "to be used very frequently."
+ },
+ {
+  "id": 62,
+  "start": 327.06,
+  "end": 332.14,
+  "text": "168 times per hour."
+ },
+ {
+  "id": 63,
+  "start": 332.14,
+  "end": 336.3,
+  "text": "Then this is the market."
+ },
+ {
+  "id": 64,
+  "start": 336.3,
+  "end": 340.14,
+  "text": "60% of the market consists of users between the ages 16 and"
+ },
+ {
+  "id": 65,
+  "start": 340.14,
+  "end": 341.38,
+  "text": "46."
+ },
+ {
+  "id": 66,
+  "start": 344.18,
+  "end": 346.22,
+  "text": "The main characteristic of this group is that they're very"
+ },
+ {
+  "id": 67,
+  "start": 346.22,
+  "end": 349.86,
+  "text": "critical under remote control."
+ },
+ {
+  "id": 68,
+  "start": 349.86,
+  "end": 353.78,
+  "text": "They like to use new functions, but they also are very"
+ },
+ {
+  "id": 69,
+  "start": 353.78,
+  "end": 354.38,
+  "text": "critical."
+ },
+ {
+  "id": 70,
+  "start": 354.38,
+  "end": 356.38,
+  "text": "They won't spend their money very easily."
+ },
+ {
+  "id": 71,
+  "start": 356.38,
+  "end": 362.74,
+  "text": "So the users of 46 to 65 years, they"
+ },
+ {
+  "id": 72,
+  "start": 362.74,
+  "end": 365.26,
+  "text": "make up 40% of the market."
+ },
+ {
+  "id": 73,
+  "start": 365.26,
+  "end": 367.3,
+  "text": "They're not really very interested in features,"
+ },
+ {
+  "id": 74,
+  "start": 367.3,
+  "end": 375.36,
+  "text": "but they do tend to spend their money a lot easier."
+ },
+ {
+  "id": 75,
+  "start": 375.36,
+  "end": 380.72,
+  "text": "What I think this indicates for our design,"
+ },
+ {
+  "id": 76,
+  "start": 380.72,
+  "end": 383.38,
+  "text": "I think we should make a remote for the future."
+ },
+ {
+  "id": 77,
+  "start": 383.38,
+  "end": 387.08,
+  "text": "And this means we would have to focus"
+ },
+ {
+  "id": 78,
+  "start": 387.08,
+  "end": 391.08,
+  "text": "on the ages 16 to 45."
+ },
+ {
+  "id": 79,
+  "start": 391.08,
+  "end": 394.2,
+  "text": "This also makes the biggest part of the market."
+ },
+ {
+  "id": 80,
+  "start": 394.2,
+  "end": 401.36,
+  "text": "So that would also be where our main profit would be gettable."
+ },
+ {
+  "id": 81,
+  "start": 401.36,
+  "end": 403.44,
+  "text": "This would mean we would have to make a fancy design."
+ },
+ {
+  "id": 82,
+  "start": 406.64,
+  "end": 409.92,
+  "text": "The results also indicated that about one quarter"
+ },
+ {
+  "id": 83,
+  "start": 409.92,
+  "end": 414.6,
+  "text": "of the people questioned thought that remote control caused"
+ },
+ {
+  "id": 84,
+  "start": 414.6,
+  "end": 424.84,
+  "text": "RSI. This is certainly something to take into account. And 34% thought that it was hard"
+ },
+ {
+  "id": 85,
+  "start": 424.84,
+  "end": 431.52,
+  "text": "to learn how to operate a new remote control. So these are two factors that I think should"
+ },
+ {
+  "id": 86,
+  "start": 431.52,
+  "end": 438.96,
+  "text": "be included in the design. Besides, of course, that the remote must look very nice."
+ },
+ {
+  "id": 87,
+  "start": 438.96,
+  "end": 444.08,
+  "text": "Functionality. As a lot of people indicated, they only use about 10% of the buttons. I"
+ },
+ {
+  "id": 88,
+  "start": 444.08,
+  "end": 447.56,
+  "text": "I think we should make very few buttons."
+ },
+ {
+  "id": 89,
+  "start": 447.56,
+  "end": 453.32,
+  "text": "This will also be beneficial to the design of the remote."
+ },
+ {
+  "id": 90,
+  "start": 453.32,
+  "end": 456.72,
+  "text": "I think the most frequently used buttons should be emphasized,"
+ },
+ {
+  "id": 91,
+  "start": 456.72,
+  "end": 460.84,
+  "text": "especially the channel selection and audio selection"
+ },
+ {
+  "id": 92,
+  "start": 460.84,
+  "end": 463.48,
+  "text": "buttons, because they're used most."
+ },
+ {
+  "id": 93,
+  "start": 463.48,
+  "end": 465.44,
+  "text": "So they should be robust."
+ },
+ {
+  "id": 94,
+  "start": 465.44,
+  "end": 466.96,
+  "text": "They shouldn't break down easily."
+ },
+ {
+  "id": 95,
+  "start": 466.96,
+  "end": 479.72,
+  "text": "Then, as a lot of people indicated that their remote got lost in the room, it might be,"
+ },
+ {
+  "id": 96,
+  "start": 479.72,
+  "end": 487.12,
+  "text": "and I say it might be because it would certainly boost the production costs a lot, but it might"
+ },
+ {
+  "id": 97,
+  "start": 487.12,
+  "end": 490.36,
+  "text": "be a good idea to make a docking station."
+ },
+ {
+  "id": 98,
+  "start": 490.36,
+  "end": 496.0,
+  "text": "This could get a button in it which would send a signal to the remote which would then"
+ },
+ {
+  "id": 99,
+  "start": 496.0,
+  "end": 498.92,
+  "text": "beep, so you know where it is in the room."
+ },
+ {
+  "id": 100,
+  "start": 498.92,
+  "end": 502.12,
+  "text": "And in addition to this, it could recharge the batteries"
+ },
+ {
+  "id": 101,
+  "start": 502.12,
+  "end": 505.72,
+  "text": "in the remote if you put it in."
+ },
+ {
+  "id": 102,
+  "start": 505.72,
+  "end": 510.0,
+  "text": "Then a surprisingly great deal of people"
+ },
+ {
+  "id": 103,
+  "start": 510.0,
+  "end": 515.32,
+  "text": "would indicate that an LCD screen in the remote control"
+ },
+ {
+  "id": 104,
+  "start": 515.32,
+  "end": 517.12,
+  "text": "would be preferred."
+ },
+ {
+  "id": 105,
+  "start": 517.12,
+  "end": 524.36,
+  "text": "This was mostly people in the age of 16 to 25."
+ },
+ {
+  "id": 106,
+  "start": 524.36,
+  "end": 528.06,
+  "text": "but up till 45 it remains feasible."
+ },
+ {
+  "id": 107,
+  "start": 528.06,
+  "end": 530.9,
+  "text": "This would also greatly increase the production cost,"
+ },
+ {
+  "id": 108,
+  "start": 530.9,
+  "end": 534.3,
+  "text": "but I think these are just some small factors"
+ },
+ {
+  "id": 109,
+  "start": 534.3,
+  "end": 538.07,
+  "text": "we could consider."
+ },
+ {
+  "id": 110,
+  "start": 538.07,
+  "end": 538.91,
+  "text": "Okay."
+ },
+ {
+  "id": 111,
+  "start": 538.91,
+  "end": 540.07,
+  "text": "That would be all."
+ },
+ {
+  "id": 112,
+  "start": 540.07,
+  "end": 540.91,
+  "text": "Thank you."
+ },
+ {
+  "id": 113,
+  "start": 542.07,
+  "end": 545.31,
+  "text": "Anybody have any questions until now?"
+ },
+ {
+  "id": 114,
+  "start": 546.21,
+  "end": 548.35,
+  "text": "About functional requirements."
+ },
+ {
+  "id": 115,
+  "start": 548.35,
+  "end": 549.25,
+  "text": "Okay, that's clear."
+ },
+ {
+  "id": 116,
+  "start": 550.19,
+  "end": 560.91,
+  "text": "Yeah, to the second."
+ },
+ {
+  "id": 117,
+  "start": 560.91,
+  "end": 561.75,
+  "text": "Okay."
+ },
+ {
+  "id": 118,
+  "start": 561.75,
+  "end": 589.26,
+  "text": "Yeah, you can take your time, we've got plenty of time, so, yeah, I think we must use the"
+ },
+ {
+  "id": 119,
+  "start": 589.26,
+  "end": 596.26,
+  "text": "general functions of remote control. I've done a little research on the internet, not"
+ },
+ {
+  "id": 120,
+  "start": 602.42,
+  "end": 609.42,
+  "text": "much information about it, about the interface. I've been thinking about simple manner to"
+ },
+ {
+  "id": 121,
+  "start": 609.42,
+  "end": 621.54,
+  "text": "I've been thinking about a simple manner to put a lot of functions in one remote control,"
+ },
+ {
+  "id": 122,
+  "start": 621.54,
+  "end": 635.06,
+  "text": "so you've got a lot of device like DVD, television, stereo, but it must be user friendly, so you"
+ },
+ {
+  "id": 123,
+  "start": 635.06,
+  "end": 657.21,
+  "text": "You can put a lot of functions in one remote control, but yeah, got many functions in one"
+ },
+ {
+  "id": 124,
+  "start": 657.21,
+  "end": 666.13,
+  "text": "remote control, but you can see this is quite simple remote control, a few buttons, but"
+ },
+ {
+  "id": 125,
+  "start": 666.13,
+  "end": 677.25,
+  "text": "remote control got a lot of buttons. People don't like it so what I was"
+ },
+ {
+  "id": 126,
+  "start": 677.25,
+  "end": 685.45,
+  "text": "thinking about was keep the general functions like the RS, like the on-off"
+ },
+ {
+  "id": 127,
+  "start": 685.45,
+  "end": 693.13,
+  "text": "button, keep it like a red button, everybody knows it so you"
+ },
+ {
+  "id": 128,
+  "start": 693.13,
+  "end": 699.07,
+  "text": "You don't have to change that."
+ },
+ {
+  "id": 129,
+  "start": 699.07,
+  "end": 701.91,
+  "text": "My personal preferences."
+ },
+ {
+  "id": 130,
+  "start": 701.91,
+  "end": 705.15,
+  "text": "Use a display for specific functions"
+ },
+ {
+  "id": 131,
+  "start": 705.15,
+  "end": 707.11,
+  "text": "of the different device."
+ },
+ {
+  "id": 132,
+  "start": 707.11,
+  "end": 730.09,
+  "text": "So what I was thinking about was you got just a remote control."
+ },
+ {
+  "id": 133,
+  "start": 730.09,
+  "end": 732.37,
+  "text": "You got here the general functions,"
+ },
+ {
+  "id": 134,
+  "start": 732.37,
+  "end": 737.37,
+  "text": "like the on-off button, sound, I don't know."
+ },
+ {
+  "id": 135,
+  "start": 737.97,
+  "end": 741.73,
+  "text": "And here you've got kind of a display."
+ },
+ {
+  "id": 136,
+  "start": 742.85,
+  "end": 744.45,
+  "text": "It's a touch screen."
+ },
+ {
+  "id": 137,
+  "start": 744.45,
+  "end": 748.61,
+  "text": "So yeah, you've got a general of the functions"
+ },
+ {
+  "id": 138,
+  "start": 748.61,
+  "end": 751.45,
+  "text": "of the device for a DVD player."
+ },
+ {
+  "id": 139,
+  "start": 751.45,
+  "end": 756.45,
+  "text": "So for playing reverse, et cetera."
+ },
+ {
+  "id": 140,
+  "start": 756.45,
+  "end": 766.01,
+  "text": "reverse data and you got here real buttons for selecting a device and so"
+ },
+ {
+  "id": 141,
+  "start": 766.01,
+  "end": 780.17,
+  "text": "this button is for a DVD or so for every device you got a part display of buttons"
+ },
+ {
+  "id": 142,
+  "start": 780.17,
+  "end": 785.17,
+  "text": "so you never got all the buttons on one device."
+ },
+ {
+  "id": 143,
+  "start": 786.21,
+  "end": 789.23,
+  "text": "So that's my idea about it."
+ },
+ {
+  "id": 144,
+  "start": 796.61,
+  "end": 799.49,
+  "text": "Let's see, yeah, so touch screen."
+ },
+ {
+  "id": 145,
+  "start": 799.49,
+  "end": 803.97,
+  "text": "And the buttons, the real buttons we have to use,"
+ },
+ {
+  "id": 146,
+  "start": 803.97,
+  "end": 808.97,
+  "text": "we better use quite large buttons"
+ },
+ {
+  "id": 147,
+  "start": 808.97,
+  "end": 818.33,
+  "text": "for everybody after you see it, so even of all people, young people, so we must keep"
+ },
+ {
+  "id": 148,
+  "start": 818.33,
+  "end": 832.57,
+  "text": "the buttons quite simple and quite large, so yeah, yeah, that was my part of it."
+ },
+ {
+  "id": 149,
+  "start": 832.57,
+  "end": 836.49,
+  "text": "Anybody has questions about the technical functions?"
+ },
+ {
+  "id": 150,
+  "start": 836.49,
+  "end": 841.93,
+  "text": "I think if we're going to use a touch screen, we're going to go way above the 12 and a half"
+ },
+ {
+  "id": 151,
+  "start": 841.93,
+  "end": 842.93,
+  "text": "euros."
+ },
+ {
+  "id": 152,
+  "start": 842.93,
+  "end": 843.93,
+  "text": "Yeah."
+ },
+ {
+  "id": 153,
+  "start": 843.93,
+  "end": 844.93,
+  "text": "I don't think so."
+ },
+ {
+  "id": 154,
+  "start": 844.93,
+  "end": 847.93,
+  "text": "You've got quite a cheap touch screen."
+ },
+ {
+  "id": 155,
+  "start": 847.93,
+  "end": 855.77,
+  "text": "It's not a color or something, it's just one color."
+ },
+ {
+  "id": 156,
+  "start": 855.77,
+  "end": 856.77,
+  "text": "Yeah."
+ },
+ {
+  "id": 157,
+  "start": 856.77,
+  "end": 866.37,
+  "text": "I've seen something on the internet not today, but a few weeks ago."
+ },
+ {
+  "id": 158,
+  "start": 866.37,
+  "end": 885.37,
+  "text": "You've got quite a kind of touch screen for 20 euros or less, so it's possible."
+ },
+ {
+  "id": 159,
+  "start": 885.37,
+  "end": 889.37,
+  "text": "Well, we certainly make a fancy design."
+ },
+ {
+  "id": 160,
+  "start": 889.37,
+  "end": 895.37,
+  "text": "But it wouldn't be very robust, it's very fragile and you can get scratches on it."
+ },
+ {
+  "id": 161,
+  "start": 895.37,
+  "end": 920.42,
+  "text": "Maybe you can first listen to your presentation, and then we will have a little discussion about the requirements and design."
+ },
+ {
+  "id": 162,
+  "start": 920.42,
+  "end": 923.42,
+  "text": "I think it's going to..."
+ },
+ {
+  "id": 163,
+  "start": 923.42,
+  "end": 928.42,
+  "text": "Okay, I've got a presentation about the working design."
+ },
+ {
+  "id": 164,
+  "start": 928.42,
+  "end": 932.42,
+  "text": "First about how it works. It's really simple, of course, everybody knows how a remote works."
+ },
+ {
+  "id": 165,
+  "start": 932.42,
+  "end": 936.42,
+  "text": "The user presses a button. The remote determines what button it is."
+ },
+ {
+  "id": 166,
+  "start": 936.42,
+  "end": 942.22,
+  "text": "It uses the infrared to send the signal to the TV, the TV switches to the frequency or"
+ },
+ {
+  "id": 167,
+  "start": 942.22,
+  "end": 944.34,
+  "text": "what function it is."
+ },
+ {
+  "id": 168,
+  "start": 944.34,
+  "end": 951.58,
+  "text": "So we've got the plate, it's got conductive disks for every button."
+ },
+ {
+  "id": 169,
+  "start": 951.58,
+  "end": 959.7,
+  "text": "When the user presses a button, a signal goes to the LED and transmits it to the TV."
+ },
+ {
+  "id": 170,
+  "start": 959.7,
+  "end": 963.5,
+  "text": "It's a very simple device, technically speaking."
+ },
+ {
+  "id": 171,
+  "start": 963.5,
+  "end": 966.26,
+  "text": "So this is a schematic overview."
+ },
+ {
+  "id": 172,
+  "start": 966.26,
+  "end": 973.58,
+  "text": "You've got the buttons, the power source, and when a button gets pressed, it goes to"
+ },
+ {
+  "id": 173,
+  "start": 973.58,
+  "end": 974.74,
+  "text": "the chip."
+ },
+ {
+  "id": 174,
+  "start": 974.74,
+  "end": 981.38,
+  "text": "The chip controls the infrared bulb, and perhaps a normal bulb, when you press a button you"
+ },
+ {
+  "id": 175,
+  "start": 981.38,
+  "end": 985.53,
+  "text": "can actually see your pressed button."
+ },
+ {
+  "id": 176,
+  "start": 985.53,
+  "end": 992.17,
+  "text": "Well, I think we should use default materials, simple plastics, keep the inner workings simple"
+ },
+ {
+  "id": 177,
+  "start": 992.17,
+  "end": 995.09,
+  "text": "so it's robust."
+ },
+ {
+  "id": 178,
+  "start": 995.09,
+  "end": 999.37,
+  "text": "I think we should focus on aesthetics, the design and the user interface, because if"
+ },
+ {
+  "id": 179,
+  "start": 999.37,
+  "end": 1005.93,
+  "text": "you're going to use high-tech materials, the price is going to go sky-high."
+ },
+ {
+  "id": 180,
+  "start": 1005.93,
+  "end": 1010.25,
+  "text": "You only have to design remote ones, and if you use high-tech materials, it comes back"
+ },
+ {
+  "id": 181,
+  "start": 1010.25,
+  "end": 1013.37,
+  "text": "in every product."
+ },
+ {
+  "id": 182,
+  "start": 1013.37,
+  "end": 1022.17,
+  "text": "In my idea, it's going to be smart to invest in design and not in the product itself."
+ },
+ {
+  "id": 183,
+  "start": 1022.17,
+  "end": 1023.17,
+  "text": "That's it."
+ },
+ {
+  "id": 184,
+  "start": 1023.17,
+  "end": 1031.14,
+  "text": "Okay, thank you."
+ },
+ {
+  "id": 185,
+  "start": 1031.14,
+  "end": 1045.56,
+  "text": "Okay, now I hope everybody has a little bit more insight"
+ },
+ {
+  "id": 186,
+  "start": 1045.56,
+  "end": 1046.84,
+  "text": "in the functions we all have"
+ },
+ {
+  "id": 187,
+  "start": 1046.84,
+  "end": 1048.44,
+  "text": "and what we are doing right now."
+ },
+ {
+  "id": 188,
+  "start": 1050.36,
+  "end": 1053.44,
+  "text": "I'm the project manager, so I'm here to mess things up"
+ },
+ {
+  "id": 189,
+  "start": 1053.44,
+  "end": 1057.36,
+  "text": "and tell you some new requirements."
+ },
+ {
+  "id": 190,
+  "start": 1061.2,
+  "end": 1064.64,
+  "text": "We've got to design a remote"
+ },
+ {
+  "id": 191,
+  "start": 1064.64,
+  "end": 1066.44,
+  "text": "which is only suitable for TV."
+ },
+ {
+  "id": 192,
+  "start": 1066.44,
+  "end": 1075.96,
+  "text": "That's because it will be too complex and the time to market will be too big if we want"
+ },
+ {
+  "id": 193,
+  "start": 1075.96,
+  "end": 1078.92,
+  "text": "to have it for more functions."
+ },
+ {
+  "id": 194,
+  "start": 1078.92,
+  "end": 1081.6,
+  "text": "So it has to be simple."
+ },
+ {
+  "id": 195,
+  "start": 1081.6,
+  "end": 1090.4,
+  "text": "Another point is we have to skip the data text because in the world of upcoming internet"
+ },
+ {
+  "id": 196,
+  "start": 1090.4,
+  "end": 1098.92,
+  "text": "think data text is going to be a thing of the past and it's a function we don't"
+ },
+ {
+  "id": 197,
+  "start": 1098.92,
+  "end": 1106.3,
+  "text": "need in our remote control. Internet is also mentioned just to go in a function"
+ },
+ {
+  "id": 198,
+  "start": 1106.3,
+  "end": 1112.48,
+  "text": "we can use maybe also on televisions it will be available as well. Another one is"
+ },
+ {
+  "id": 199,
+  "start": 1112.48,
+  "end": 1120.58,
+  "text": "the customer is 40 plus that's the the market we have to target because we are"
+ },
+ {
+  "id": 200,
+  "start": 1120.58,
+  "end": 1125.08,
+  "text": "going to develop a new product which is specially designed for the younger"
+ },
+ {
+  "id": 201,
+  "start": 1125.08,
+  "end": 1134.62,
+  "text": "customers this is a bit pity for the marketing expert because he was aiming"
+ },
+ {
+  "id": 202,
+  "start": 1134.62,
+  "end": 1140.68,
+  "text": "on the younger persons so we have to find a market which is above 40 plus but"
+ },
+ {
+  "id": 203,
+  "start": 1140.68,
+  "end": 1147.44,
+  "text": "which will suit our remote control and the other way around and we have to be"
+ },
+ {
+  "id": 204,
+  "start": 1147.44,
+  "end": 1155.12,
+  "text": "very attentive putting the corporate image in our product so it has to be"
+ },
+ {
+  "id": 205,
+  "start": 1155.12,
+  "end": 1163.72,
+  "text": "visible in our design in the way our device works and we have to be very clear"
+ },
+ {
+  "id": 206,
+  "start": 1163.72,
+  "end": 1165.76,
+  "text": "on this point as well."
+ },
+ {
+  "id": 207,
+  "start": 1165.76,
+  "end": 1170.88,
+  "text": "So I suggest let's have a discussion"
+ },
+ {
+  "id": 208,
+  "start": 1170.88,
+  "end": 1172.12,
+  "text": "on the control functions."
+ },
+ {
+  "id": 209,
+  "start": 1174.96,
+  "end": 1179.2,
+  "text": "So is there any discussion possible about the requirements?"
+ },
+ {
+  "id": 210,
+  "start": 1179.2,
+  "end": 1183.44,
+  "text": "We can see if we can find a way between the functions"
+ },
+ {
+  "id": 211,
+  "start": 1183.44,
+  "end": 1187.04,
+  "text": "we want to use and the market we want"
+ },
+ {
+  "id": 212,
+  "start": 1187.04,
+  "end": 1190.56,
+  "text": "to reach with our product."
+ },
+ {
+  "id": 213,
+  "start": 1190.56,
+  "end": 1195.0,
+  "text": "You're saying that teletext is going to be an old feature,"
+ },
+ {
+  "id": 214,
+  "start": 1195.0,
+  "end": 1199.0,
+  "text": "and it's not going to be used anymore anyway pretty soon,"
+ },
+ {
+  "id": 215,
+  "start": 1199.0,
+  "end": 1201.96,
+  "text": "and new TVs will have internet access on them."
+ },
+ {
+  "id": 216,
+  "start": 1201.96,
+  "end": 1205.56,
+  "text": "But I think if you're targeting people of 40 plus,"
+ },
+ {
+  "id": 217,
+  "start": 1205.56,
+  "end": 1209.78,
+  "text": "the chance that they will have a TV with internet access"
+ },
+ {
+  "id": 218,
+  "start": 1209.78,
+  "end": 1214.16,
+  "text": "within the next 20 years is very slim."
+ },
+ {
+  "id": 219,
+  "start": 1214.16,
+  "end": 1218.12,
+  "text": "In addition, people indicated that teletext simply"
+ },
+ {
+  "id": 220,
+  "start": 1218.12,
+  "end": 1221.36,
+  "text": "was an important feature for the remote control."
+ },
+ {
+  "id": 221,
+  "start": 1221.36,
+  "end": 1227.41,
+  "text": "So I think it's pretty dumb to put no data text feature on it."
+ },
+ {
+  "id": 222,
+  "start": 1227.41,
+  "end": 1229.57,
+  "text": "I'm pretty much against it."
+ },
+ {
+  "id": 223,
+  "start": 1229.57,
+  "end": 1230.97,
+  "text": "Against the no data text."
+ },
+ {
+  "id": 224,
+  "start": 1230.97,
+  "end": 1231.47,
+  "text": "Yes."
+ },
+ {
+  "id": 225,
+  "start": 1235.37,
+  "end": 1238.25,
+  "text": "Besides that, I think the market for 40 plus"
+ },
+ {
+  "id": 226,
+  "start": 1238.25,
+  "end": 1243.21,
+  "text": "is pretty small."
+ },
+ {
+  "id": 227,
+  "start": 1243.21,
+  "end": 1247.57,
+  "text": "But if I see this, I think we're just"
+ },
+ {
+  "id": 228,
+  "start": 1247.57,
+  "end": 1256.25,
+  "text": "gonna go for another step pretty I think we can not innovative I think we can do"
+ },
+ {
+  "id": 229,
+  "start": 1256.25,
+  "end": 1263.09,
+  "text": "a lot with the design and the simple buttons which are also mentioned if we"
+ },
+ {
+  "id": 230,
+  "start": 1263.09,
+  "end": 1268.97,
+  "text": "put a lot of effort in those we can make a remote control with the just two or"
+ },
+ {
+  "id": 231,
+  "start": 1268.97,
+  "end": 1273.01,
+  "text": "three buttons or just remote which is suitable for the market you want to"
+ },
+ {
+  "id": 232,
+  "start": 1273.01,
+  "end": 1280.89,
+  "text": "reach because it is 40% of the market and if you look in Holland at the whole"
+ },
+ {
+  "id": 233,
+  "start": 1280.89,
+  "end": 1288.81,
+  "text": "generation of 40 plus 50 plus it's the the biggest share of the of the whole"
+ },
+ {
+  "id": 234,
+  "start": 1288.81,
+  "end": 1296.09,
+  "text": "population now yes but it's not the biggest part of the market now besides"
+ },
+ {
+  "id": 235,
+  "start": 1296.09,
+  "end": 1301.89,
+  "text": "that they're not very critical so I mean they don't really care what the remote"
+ },
+ {
+  "id": 236,
+  "start": 1301.89,
+  "end": 1305.37,
+  "text": "controllers like they'll just pretty much take the first thing they see and"
+ },
+ {
+  "id": 237,
+  "start": 1305.37,
+  "end": 1312.77,
+  "text": "which looks acceptable but don't you think that if we make a remote which is"
+ },
+ {
+  "id": 238,
+  "start": 1312.77,
+  "end": 1319.49,
+  "text": "typically made for this market that people think from the people think"
+ },
+ {
+  "id": 239,
+  "start": 1319.49,
+  "end": 1325.41,
+  "text": "that's the the device I've looked for although I didn't realize it so let's"
+ },
+ {
+  "id": 240,
+  "start": 1325.41,
+  "end": 1336.69,
+  "text": "try it. No. I think that would be the case in the 16 to 45 age category because they"
+ },
+ {
+  "id": 241,
+  "start": 1336.69,
+  "end": 1342.75,
+  "text": "are critical and they they want to have a fancy remote control. People of 40 plus"
+ },
+ {
+  "id": 242,
+  "start": 1342.75,
+  "end": 1352.15,
+  "text": "I mean they want it to work but as soon as it works it's okay with them. Yeah. I"
+ },
+ {
+  "id": 243,
+  "start": 1352.15,
+  "end": 1359.51,
+  "text": "I think that if we put our marketing right, we can sell this just like, I don't know if"
+ },
+ {
+  "id": 244,
+  "start": 1359.51,
+  "end": 1362.79,
+  "text": "you've heard about it in the news, the elderly mobile phone."
+ },
+ {
+  "id": 245,
+  "start": 1362.79,
+  "end": 1365.31,
+  "text": "Yeah, it's a big success."
+ },
+ {
+  "id": 246,
+  "start": 1365.31,
+  "end": 1371.15,
+  "text": "If we make a remote control, just with that idea in mind, we could make tons of money,"
+ },
+ {
+  "id": 247,
+  "start": 1371.15,
+  "end": 1372.15,
+  "text": "I think."
+ },
+ {
+  "id": 248,
+  "start": 1372.15,
+  "end": 1378.75,
+  "text": "We don't have to focus on the design then, but on functionality."
+ },
+ {
+  "id": 249,
+  "start": 1378.75,
+  "end": 1383.03,
+  "text": "We just change our focus on the project."
+ },
+ {
+  "id": 250,
+  "start": 1383.03,
+  "end": 1387.75,
+  "text": "And I think we can sell this."
+ },
+ {
+  "id": 251,
+  "start": 1387.75,
+  "end": 1394.5,
+  "text": "I simply think that the new products we're"
+ },
+ {
+  "id": 252,
+  "start": 1394.5,
+  "end": 1403.46,
+  "text": "going to make are designed for younger people."
+ },
+ {
+  "id": 253,
+  "start": 1403.46,
+  "end": 1408.66,
+  "text": "So maybe we can focus ourselves on the elderly people."
+ },
+ {
+  "id": 254,
+  "start": 1408.66,
+  "end": 1413.86,
+  "text": "And I think we have to see what requirements we"
+ },
+ {
+  "id": 255,
+  "start": 1413.86,
+  "end": 1419.22,
+  "text": "need for those remote controls."
+ },
+ {
+  "id": 256,
+  "start": 1419.22,
+  "end": 1422.66,
+  "text": "Because what you told us, the channel selection"
+ },
+ {
+  "id": 257,
+  "start": 1422.66,
+  "end": 1427.5,
+  "text": "is important, volume selection, power, and data text."
+ },
+ {
+  "id": 258,
+  "start": 1427.5,
+  "end": 1428.02,
+  "text": "Yes."
+ },
+ {
+  "id": 259,
+  "start": 1428.02,
+  "end": 1430.38,
+  "text": "OK."
+ },
+ {
+  "id": 260,
+  "start": 1430.38,
+  "end": 1433.3,
+  "text": "But obviously, the board tends to disagree."
+ },
+ {
+  "id": 261,
+  "start": 1433.3,
+  "end": 1435.22,
+  "text": "No, we haven't voted yet."
+ },
+ {
+  "id": 262,
+  "start": 1435.22,
+  "end": 1445.9,
+  "text": "So I think that a text can be a function as well."
+ },
+ {
+  "id": 263,
+  "start": 1445.9,
+  "end": 1451.38,
+  "text": "But only if it don't hire the cost."
+ },
+ {
+  "id": 264,
+  "start": 1451.38,
+  "end": 1453.7,
+  "text": "Because I don't know if it will be a lot more money to"
+ },
+ {
+  "id": 265,
+  "start": 1453.7,
+  "end": 1455.46,
+  "text": "implement data text as well."
+ },
+ {
+  "id": 266,
+  "start": 1455.46,
+  "end": 1458.7,
+  "text": "But I don't think that will be a problem."
+ },
+ {
+  "id": 267,
+  "start": 1458.7,
+  "end": 1460.26,
+  "text": "Or is data text?"
+ },
+ {
+  "id": 268,
+  "start": 1460.26,
+  "end": 1463.94,
+  "text": "that we will need a data text for subtitles."
+ },
+ {
+  "id": 269,
+  "start": 1463.94,
+  "end": 1465.5,
+  "text": "So it's, yeah."
+ },
+ {
+  "id": 270,
+  "start": 1465.5,
+  "end": 1466.34,
+  "text": "Yeah."
+ },
+ {
+  "id": 271,
+  "start": 1466.34,
+  "end": 1467.16,
+  "text": "So I suggest."
+ },
+ {
+  "id": 272,
+  "start": 1467.16,
+  "end": 1468.54,
+  "text": "I think it would definitely be a bad idea"
+ },
+ {
+  "id": 273,
+  "start": 1468.54,
+  "end": 1470.58,
+  "text": "not to include data text."
+ },
+ {
+  "id": 274,
+  "start": 1470.58,
+  "end": 1474.42,
+  "text": "Is anybody really against data text?"
+ },
+ {
+  "id": 275,
+  "start": 1474.42,
+  "end": 1475.26,
+  "text": "No."
+ },
+ {
+  "id": 276,
+  "start": 1475.26,
+  "end": 1476.1,
+  "text": "No."
+ },
+ {
+  "id": 277,
+  "start": 1476.1,
+  "end": 1479.82,
+  "text": "Just keep the data text."
+ },
+ {
+  "id": 278,
+  "start": 1479.82,
+  "end": 1483.15,
+  "text": "I think that's a good idea as well,"
+ },
+ {
+  "id": 279,
+  "start": 1483.15,
+  "end": 1486.82,
+  "text": "especially for the subtitles."
+ },
+ {
+  "id": 280,
+  "start": 1486.82,
+  "end": 1493.33,
+  "text": "Maybe we can make that another point of advantage"
+ },
+ {
+  "id": 281,
+  "start": 1493.33,
+  "end": 1497.17,
+  "text": "Another point of advantage in our remote control,"
+ },
+ {
+  "id": 282,
+  "start": 1497.17,
+  "end": 1503.81,
+  "text": "if we make a button, for example, for big subtitles,"
+ },
+ {
+  "id": 283,
+  "start": 1503.81,
+  "end": 1506.85,
+  "text": "which is instantly on the remote control for elderly people,"
+ },
+ {
+  "id": 284,
+  "start": 1506.85,
+  "end": 1508.61,
+  "text": "that they can think, oh, I want to have subtitles,"
+ },
+ {
+  "id": 285,
+  "start": 1508.61,
+  "end": 1512.29,
+  "text": "and push the button, and they get the big subtitles."
+ },
+ {
+  "id": 286,
+  "start": 1512.29,
+  "end": 1515.49,
+  "text": "That's a good idea."
+ },
+ {
+  "id": 287,
+  "start": 1515.49,
+  "end": 1523.17,
+  "text": "So I think that this can be very useful in our advantage."
+ },
+ {
+  "id": 288,
+  "start": 1523.17,
+  "end": 1526.17,
+  "text": "Functionality should be a few buttons, you said?"
+ },
+ {
+  "id": 289,
+  "start": 1527.17,
+  "end": 1528.17,
+  "text": "Yes."
+ },
+ {
+  "id": 290,
+  "start": 1528.17,
+  "end": 1532.17,
+  "text": "I think that's very important. We have a few buttons."
+ },
+ {
+  "id": 291,
+  "start": 1535.17,
+  "end": 1537.17,
+  "text": "So to keep it simple."
+ },
+ {
+  "id": 292,
+  "start": 1537.17,
+  "end": 1540.17,
+  "text": "I don't think that's really an issue anymore, because..."
+ },
+ {
+  "id": 293,
+  "start": 1541.17,
+  "end": 1543.17,
+  "text": "Well, it might be."
+ },
+ {
+  "id": 294,
+  "start": 1544.17,
+  "end": 1548.17,
+  "text": "But I mean, if it's only for TV, you're not going to need a lot of buttons anyway."
+ },
+ {
+  "id": 295,
+  "start": 1548.17,
+  "end": 1549.17,
+  "text": "No."
+ },
+ {
+  "id": 296,
+  "start": 1549.17,
+  "end": 1556.73,
+  "text": "one to zero button next channel previous channel volume up volume down and some"
+ },
+ {
+  "id": 297,
+  "start": 1556.73,
+  "end": 1572.7,
+  "text": "teletext buttons but yeah but do you need buttons for one to zero maybe we"
+ },
+ {
+  "id": 298,
+  "start": 1572.7,
+  "end": 1577.66,
+  "text": "can include teletext you do I think many people like to use that maybe you can"
+ },
+ {
+  "id": 299,
+  "start": 1577.66,
+  "end": 1583.7,
+  "text": "If you want to switch from channel 1 to like 35, you don't want to push the next channel"
+ },
+ {
+  "id": 300,
+  "start": 1583.7,
+  "end": 1585.42,
+  "text": "button 35 times."
+ },
+ {
+  "id": 301,
+  "start": 1585.42,
+  "end": 1593.18,
+  "text": "Maybe you can implement the scroll button or joystick."
+ },
+ {
+  "id": 302,
+  "start": 1593.18,
+  "end": 1595.06,
+  "text": "There are other ways too."
+ },
+ {
+  "id": 303,
+  "start": 1595.06,
+  "end": 1599.1,
+  "text": "If you look at telephones, the Sony telephone and the scroll button, which is very useful"
+ },
+ {
+  "id": 304,
+  "start": 1599.1,
+  "end": 1603.5,
+  "text": "in searching names or..."
+ },
+ {
+  "id": 305,
+  "start": 1603.5,
+  "end": 1611.66,
+  "text": "true, but I don't think there are many TVs that can switch channels that fast, and so"
+ },
+ {
+  "id": 306,
+  "start": 1611.66,
+  "end": 1618.3,
+  "text": "you would need like, the TV would need a function where you can actually view all channels and"
+ },
+ {
+  "id": 307,
+  "start": 1618.3,
+  "end": 1627.06,
+  "text": "scroll through it. I don't know if many channels would do have that, if many TVs have that."
+ },
+ {
+  "id": 308,
+  "start": 1627.06,
+  "end": 1632.86,
+  "text": "And besides that, if we're going to focus on elderly people, they'll have to adapt."
+ },
+ {
+  "id": 309,
+  "start": 1632.86,
+  "end": 1638.86,
+  "text": "not used to using scroll buttons. So perhaps we should stick to the basic layout."
+ },
+ {
+  "id": 310,
+  "start": 1638.86,
+  "end": 1645.86,
+  "text": "This is the numbers, yeah. Yeah, we can see how much buttons there are going to be on"
+ },
+ {
+  "id": 311,
+  "start": 1645.86,
+  "end": 1653.3,
+  "text": "the display and if it's too much, we can reconsider it. But I think there won't be very much buttons"
+ },
+ {
+  "id": 312,
+  "start": 1653.3,
+  "end": 1654.9,
+  "text": "or there don't have to be."
+ },
+ {
+  "id": 313,
+  "start": 1654.9,
+  "end": 1659.9,
+  "text": "I think if you're going to make a remote control only to operate a TV, there's not much you"
+ },
+ {
+  "id": 314,
+  "start": 1659.9,
+  "end": 1665.82,
+  "text": "can gain on having as few buttons as possible because I think there are pretty"
+ },
+ {
+  "id": 315,
+  "start": 1665.82,
+  "end": 1670.58,
+  "text": "many remote controls that can only operate a TV which already only have the"
+ },
+ {
+  "id": 316,
+  "start": 1670.58,
+  "end": 1675.26,
+  "text": "minimum number of buttons. I don't think there's much to be gained in that area."
+ },
+ {
+  "id": 317,
+  "start": 1675.26,
+  "end": 1682.14,
+  "text": "The number of buttons? Yeah. I think it's very important in the design. You can"
+ },
+ {
+  "id": 318,
+  "start": 1682.14,
+  "end": 1687.94,
+  "text": "make a very fancy design with putting the buttons on the right places. If you"
+ },
+ {
+  "id": 319,
+  "start": 1687.94,
+  "end": 1691.66,
+  "text": "If you have less buttons, you can do a lot more of it."
+ },
+ {
+  "id": 320,
+  "start": 1691.66,
+  "end": 1693.78,
+  "text": "That is true, but I think there's simply"
+ },
+ {
+  "id": 321,
+  "start": 1693.78,
+  "end": 1696.38,
+  "text": "not much to gain on the competition"
+ },
+ {
+  "id": 322,
+  "start": 1696.38,
+  "end": 1698.86,
+  "text": "when you're making a remote control only"
+ },
+ {
+  "id": 323,
+  "start": 1698.86,
+  "end": 1701.7,
+  "text": "to operate only the TV."
+ },
+ {
+  "id": 324,
+  "start": 1701.7,
+  "end": 1702.82,
+  "text": "To operate only the TV."
+ },
+ {
+  "id": 325,
+  "start": 1702.82,
+  "end": 1706.18,
+  "text": "If you have a remote control only to operate a TV,"
+ },
+ {
+  "id": 326,
+  "start": 1706.18,
+  "end": 1709.9,
+  "text": "there's simply not a lot of buttons required."
+ },
+ {
+  "id": 327,
+  "start": 1709.9,
+  "end": 1711.52,
+  "text": "There's not a lot of functions required."
+ },
+ {
+  "id": 328,
+  "start": 1711.52,
+  "end": 1714.34,
+  "text": "So most existing remote controls simply"
+ },
+ {
+  "id": 329,
+  "start": 1714.34,
+  "end": 1717.34,
+  "text": "don't have a lot of buttons either."
+ },
+ {
+  "id": 330,
+  "start": 1717.34,
+  "end": 1722.34,
+  "text": "So I think it would be very hard to actually gain on the competition here."
+ },
+ {
+  "id": 331,
+  "start": 1722.34,
+  "end": 1723.34,
+  "text": "OK, so we can..."
+ },
+ {
+  "id": 332,
+  "start": 1723.34,
+  "end": 1729.66,
+  "text": "That would cost a big marketing expedition."
+ },
+ {
+  "id": 333,
+  "start": 1729.66,
+  "end": 1730.66,
+  "text": "That's right."
+ },
+ {
+  "id": 334,
+  "start": 1730.66,
+  "end": 1733.66,
+  "text": "Which was one of the arguments to make it only for the TV,"
+ },
+ {
+  "id": 335,
+  "start": 1733.66,
+  "end": 1736.66,
+  "text": "because we didn't have the time to market a lot."
+ },
+ {
+  "id": 336,
+  "start": 1736.66,
+  "end": 1737.66,
+  "text": "Yeah."
+ },
+ {
+  "id": 337,
+  "start": 1737.66,
+  "end": 1738.66,
+  "text": "So you should just..."
+ },
+ {
+  "id": 338,
+  "start": 1738.66,
+  "end": 1745.66,
+  "text": "We could better focus on, for example, the docking station,"
+ },
+ {
+  "id": 339,
+  "start": 1745.66,
+  "end": 1752.29,
+  "text": "like other functions, instead of less buttons."
+ },
+ {
+  "id": 340,
+  "start": 1752.85,
+  "end": 1755.77,
+  "text": "Well, yeah, I think, I mean,"
+ },
+ {
+  "id": 341,
+  "start": 1755.77,
+  "end": 1758.25,
+  "text": "we obviously need a good way to position all the buttons,"
+ },
+ {
+  "id": 342,
+  "start": 1758.25,
+  "end": 1760.53,
+  "text": "and, but I don't think we should spend"
+ },
+ {
+  "id": 343,
+  "start": 1760.53,
+  "end": 1761.69,
+  "text": "very much time in that."
+ },
+ {
+  "id": 344,
+  "start": 1763.09,
+  "end": 1764.57,
+  "text": "No."
+ },
+ {
+  "id": 345,
+  "start": 1764.57,
+  "end": 1766.87,
+  "text": "Do you think the docking station will,"
+ },
+ {
+  "id": 346,
+  "start": 1768.61,
+  "end": 1771.27,
+  "text": "is allowed in the budget we have?"
+ },
+ {
+  "id": 347,
+  "start": 1772.61,
+  "end": 1774.09,
+  "text": "It should be possible, yes."
+ },
+ {
+  "id": 348,
+  "start": 1774.09,
+  "end": 1776.09,
+  "text": "Because if it's not too fancy,"
+ },
+ {
+  "id": 349,
+  "start": 1776.09,
+  "end": 1779.05,
+  "text": "And if the remote stays rather small, it should be possible."
+ },
+ {
+  "id": 350,
+  "start": 1779.05,
+  "end": 1780.01,
+  "text": "Yeah."
+ },
+ {
+  "id": 351,
+  "start": 1780.01,
+  "end": 1784.57,
+  "text": "Because I think that's a good advantage point as well,"
+ },
+ {
+  "id": 352,
+  "start": 1784.57,
+  "end": 1790.05,
+  "text": "if we have a fancy looking docking station or ferrying."
+ },
+ {
+  "id": 353,
+  "start": 1790.05,
+  "end": 1797.05,
+  "text": "So that's a nice requirement, docking station."
+ },
+ {
+  "id": 354,
+  "start": 1797.05,
+  "end": 1800.57,
+  "text": "So we're just going to focus on the extras."
+ },
+ {
+  "id": 355,
+  "start": 1800.57,
+  "end": 1801.97,
+  "text": "I think so."
+ },
+ {
+  "id": 356,
+  "start": 1801.97,
+  "end": 1803.97,
+  "text": "Yeah, I think maybe we should do some research"
+ },
+ {
+  "id": 357,
+  "start": 1803.97,
+  "end": 1810.81,
+  "text": "to what other people like to have extra in the remote control."
+ },
+ {
+  "id": 358,
+  "start": 1810.81,
+  "end": 1813.13,
+  "text": "That's a good point."
+ },
+ {
+  "id": 359,
+  "start": 1813.45,
+  "end": 1819.38,
+  "text": "You said they easily get lost as well?"
+ },
+ {
+  "id": 360,
+  "start": 1819.38,
+  "end": 1822.06,
+  "text": "Yes. Well, 50 percent of the people indicated"
+ },
+ {
+  "id": 361,
+  "start": 1822.06,
+  "end": 1824.5,
+  "text": "that remote control tend to get lost."
+ },
+ {
+  "id": 362,
+  "start": 1824.5,
+  "end": 1829.54,
+  "text": "So maybe we should implement the audio side or something?"
+ },
+ {
+  "id": 363,
+  "start": 1829.54,
+  "end": 1830.98,
+  "text": "Yeah. That was what I suggested."
+ },
+ {
+  "id": 364,
+  "start": 1830.98,
+  "end": 1832.74,
+  "text": "Yeah. Like with your key chain,"
+ },
+ {
+  "id": 365,
+  "start": 1832.74,
+  "end": 1834.94,
+  "text": "if you want to show it goes, it makes a sound."
+ },
+ {
+  "id": 366,
+  "start": 1834.94,
+  "end": 1839.1,
+  "text": "And some phones too, which have a docking station."
+ },
+ {
+  "id": 367,
+  "start": 1839.1,
+  "end": 1842.7,
+  "text": "And you just press a button and the phone goes ringing."
+ },
+ {
+  "id": 368,
+  "start": 1842.7,
+  "end": 1843.22,
+  "text": "Yeah."
+ },
+ {
+  "id": 369,
+  "start": 1843.22,
+  "end": 1847.06,
+  "text": "So audio signal should be possible as well."
+ },
+ {
+  "id": 370,
+  "start": 1847.06,
+  "end": 1848.5,
+  "text": "I think it's not too expensive."
+ },
+ {
+  "id": 371,
+  "start": 1852.14,
+  "end": 1860.09,
+  "text": "Another point is the LCD screen."
+ },
+ {
+  "id": 372,
+  "start": 1860.09,
+  "end": 1865.01,
+  "text": "I don't know if that will rise the cost too much."
+ },
+ {
+  "id": 373,
+  "start": 1866.45,
+  "end": 1869.61,
+  "text": "Think we'll have to choose between the docking station or the screen cuz"
+ },
+ {
+  "id": 374,
+  "start": 1870.45,
+  "end": 1872.29,
+  "text": "Yeah, it's a little bit too much"
+ },
+ {
+  "id": 375,
+  "start": 1872.29,
+  "end": 1879.05,
+  "text": "I think since a lot of people indicated that a new remote control is hard to learn and we're focusing on elderly people here"
+ },
+ {
+  "id": 376,
+  "start": 1879.05,
+  "end": 1882.91,
+  "text": "Which tend to have a hard time understanding new devices"
+ },
+ {
+  "id": 377,
+  "start": 1883.11,
+  "end": 1888.31,
+  "text": "It might be a good idea to have just a little screen on it, which would explain a button if you press it"
+ },
+ {
+  "id": 378,
+  "start": 1888.85,
+  "end": 1890.85,
+  "text": "Which would tell you what it does"
+ },
+ {
+  "id": 379,
+  "start": 1891.85,
+  "end": 1894.55,
+  "text": "Yeah, and it wouldn't have to be touchscreen"
+ },
+ {
+  "id": 380,
+  "start": 1894.55,
+  "end": 1908.55,
+  "text": "or a very expensive screen, but just the LCD or just a normal screen, some extra info, feedback."
+ },
+ {
+  "id": 381,
+  "start": 1908.55,
+  "end": 1911.55,
+  "text": "Yeah, I think that's a good idea as well."
+ },
+ {
+  "id": 382,
+  "start": 1911.55,
+  "end": 1920.3,
+  "text": "But I don't know if that would fit into the cost."
+ },
+ {
+  "id": 383,
+  "start": 1920.3,
+  "end": 1935.93,
+  "text": "button info. I think that should be possible as well. Let's see what did we"
+ },
+ {
+  "id": 384,
+  "start": 1935.93,
+  "end": 1943.69,
+  "text": "say more should be fancy to fancy design easy to learn few buttons we talked"
+ },
+ {
+  "id": 385,
+  "start": 1943.69,
+  "end": 1956.43,
+  "text": "about that docking station LCD general functions yeah okay"
+ },
+ {
+  "id": 386,
+  "start": 1956.43,
+  "end": 1968.77,
+  "text": "default materials I think that's a good idea as well because all the people"
+ },
+ {
+  "id": 387,
+  "start": 1968.77,
+  "end": 1976.45,
+  "text": "don't mind if it's titanium cover or just a plastic one so doesn't really"
+ },
+ {
+  "id": 388,
+  "start": 1976.45,
+  "end": 1982.69,
+  "text": "matter so I think probably elderly people would be a little bit more careful with"
+ },
+ {
+  "id": 389,
+  "start": 1982.69,
+  "end": 1988.85,
+  "text": "with their remote controls and youngsters."
+ },
+ {
+  "id": 390,
+  "start": 1988.85,
+  "end": 1993.45,
+  "text": "And let's specify the target group."
+ },
+ {
+  "id": 391,
+  "start": 1993.45,
+  "end": 1997.53,
+  "text": "Are we talking about elderly, elderly people or people"
+ },
+ {
+  "id": 392,
+  "start": 1997.53,
+  "end": 1999.73,
+  "text": "from 40 to 80?"
+ },
+ {
+  "id": 393,
+  "start": 1999.73,
+  "end": 2004.13,
+  "text": "Because I think what we're going to design now"
+ },
+ {
+  "id": 394,
+  "start": 2004.13,
+  "end": 2010.67,
+  "text": "is for people above 60, maybe."
+ },
+ {
+  "id": 395,
+  "start": 2010.67,
+  "end": 2011.43,
+  "text": "What do we want?"
+ },
+ {
+  "id": 396,
+  "start": 2011.43,
+  "end": 2020.83,
+  "text": "If we want to proflate us with, for example, the telephone for elderly people, we can target"
+ },
+ {
+  "id": 397,
+  "start": 2020.83,
+  "end": 2024.25,
+  "text": "the real elderly people."
+ },
+ {
+  "id": 398,
+  "start": 2024.25,
+  "end": 2029.15,
+  "text": "I think there would be, if we should do something like that, I think it would be really good"
+ },
+ {
+  "id": 399,
+  "start": 2029.15,
+  "end": 2033.95,
+  "text": "for the image of the company."
+ },
+ {
+  "id": 400,
+  "start": 2033.95,
+  "end": 2038.11,
+  "text": "And I think there would be a good market for it."
+ },
+ {
+  "id": 401,
+  "start": 2038.11,
+  "end": 2040.11,
+  "text": "So that's the..."
+ },
+ {
+  "id": 402,
+  "start": 2040.11,
+  "end": 2042.11,
+  "text": "Really bring an innovative product."
+ },
+ {
+  "id": 403,
+  "start": 2042.11,
+  "end": 2045.11,
+  "text": "And you're talking about 60 to 80, for example."
+ },
+ {
+  "id": 404,
+  "start": 2045.11,
+  "end": 2047.11,
+  "text": "Yeah, to really..."
+ },
+ {
+  "id": 405,
+  "start": 2047.11,
+  "end": 2048.11,
+  "text": "Yeah."
+ },
+ {
+  "id": 406,
+  "start": 2048.11,
+  "end": 2049.11,
+  "text": "But..."
+ },
+ {
+  "id": 407,
+  "start": 2049.11,
+  "end": 2050.11,
+  "text": "60."
+ },
+ {
+  "id": 408,
+  "start": 2050.11,
+  "end": 2052.11,
+  "text": "I'd have to look into that a little more."
+ },
+ {
+  "id": 409,
+  "start": 2052.11,
+  "end": 2053.11,
+  "text": "Okay."
+ },
+ {
+  "id": 410,
+  "start": 2053.11,
+  "end": 2056.11,
+  "text": "And different cultures."
+ },
+ {
+  "id": 411,
+  "start": 2056.11,
+  "end": 2057.11,
+  "text": "How are we?"
+ },
+ {
+  "id": 412,
+  "start": 2057.11,
+  "end": 2064.11,
+  "text": "Well, I don't think they have different television sets in every country."
+ },
+ {
+  "id": 413,
+  "start": 2064.11,
+  "end": 2067.35,
+  "text": "No."
+ },
+ {
+  "id": 414,
+  "start": 2067.35,
+  "end": 2070.59,
+  "text": "We've got five minutes left, so it's just a small way."
+ },
+ {
+  "id": 415,
+  "start": 2070.59,
+  "end": 2075.91,
+  "text": "And with the little screen in it, which explains the buttons,"
+ },
+ {
+  "id": 416,
+  "start": 2075.91,
+  "end": 2079.35,
+  "text": "I think it would be a lot easier to adapt it"
+ },
+ {
+  "id": 417,
+  "start": 2079.35,
+  "end": 2081.63,
+  "text": "to different cultures."
+ },
+ {
+  "id": 418,
+  "start": 2081.63,
+  "end": 2085.19,
+  "text": "Yeah, in different languages."
+ },
+ {
+  "id": 419,
+  "start": 2085.19,
+  "end": 2087.91,
+  "text": "Or you have to put a language button in it,"
+ },
+ {
+  "id": 420,
+  "start": 2087.91,
+  "end": 2090.83,
+  "text": "but that would be a bit unnecessary, I think."
+ },
+ {
+  "id": 421,
+  "start": 2090.83,
+  "end": 2094.55,
+  "text": "It's better to put it on different markets with, you know."
+ },
+ {
+  "id": 422,
+  "start": 2094.55,
+  "end": 2095.99,
+  "text": "OK."
+ },
+ {
+  "id": 423,
+  "start": 2095.99,
+  "end": 2099.23,
+  "text": "So that's the target."
+ },
+ {
+  "id": 424,
+  "start": 2099.23,
+  "end": 2103.07,
+  "text": "Then a few small things."
+ },
+ {
+  "id": 425,
+  "start": 2108.31,
+  "end": 2111.15,
+  "text": "We'll put the minutes in the project document folder."
+ },
+ {
+  "id": 426,
+  "start": 2114.35,
+  "end": 2117.31,
+  "text": "What we're going to do for the next meeting"
+ },
+ {
+  "id": 427,
+  "start": 2117.31,
+  "end": 2121.03,
+  "text": "is the industrial designer will do the components concept,"
+ },
+ {
+  "id": 428,
+  "start": 2121.03,
+  "end": 2123.35,
+  "text": "user interface designer, the user interface concept,"
+ },
+ {
+  "id": 429,
+  "start": 2123.35,
+  "end": 2124.59,
+  "text": "and the trend watching."
+ },
+ {
+  "id": 430,
+  "start": 2124.59,
+  "end": 2129.59,
+  "text": "So just keep in mind the things we've said about the target group,"
+ },
+ {
+  "id": 431,
+  "start": 2129.59,
+  "end": 2133.83,
+  "text": "requirements, and the trends which are going on."
+ },
+ {
+  "id": 432,
+  "start": 2134.99,
+  "end": 2139.47,
+  "text": "And specific instructions will be sent to you by the personal coach."
+ },
+ {
+  "id": 433,
+  "start": 2140.83,
+  "end": 2143.87,
+  "text": "So I thank you for this meeting."
+ },
+ {
+  "id": 434,
+  "start": 2143.87,
+  "end": 2147.11,
+  "text": "And I think we have a lunch break now."
+ },
+ {
+  "id": 435,
+  "start": 2147.11,
+  "end": 2147.95,
+  "text": "That's good."
+ },
+ {
+  "id": 436,
+  "start": 2147.95,
+  "end": 2149.55,
+  "text": "So that's a good thing."
+ },
+ {
+  "id": 437,
+  "start": 2168.4,
+  "end": 2169.92,
+  "text": "We're not allowed to talk about it."
+ },
+ {
+  "id": 438,
+  "start": 2169.92,
+  "end": 2172.92,
+  "text": "Oh my God, that's going to be very hard."
+ }
+]

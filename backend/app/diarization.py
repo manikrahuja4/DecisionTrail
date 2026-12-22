@@ -104,7 +104,7 @@ class SherpaOnnxDiarizer:
 
     backend = "sherpa-onnx"
 
-    def __init__(self, model_dir, threshold=0.5, threads=2):
+    def __init__(self, model_dir, threshold=0.9, threads=2):
         try:
             import sherpa_onnx
         except ImportError as exc:
@@ -235,7 +235,7 @@ class PyannoteDiarizer:
 class DiarizationEngine:
     """Loads the configured local back end once and labels transcript segments."""
 
-    def __init__(self, model_dir, device="cpu", threshold=0.5):
+    def __init__(self, model_dir, device="cpu", threshold=0.9):
         self.model_dir = Path(model_dir)
         if not self.model_dir.is_dir():
             raise DiarizationError("The configured local diarization model directory does not exist.")

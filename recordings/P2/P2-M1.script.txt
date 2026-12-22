@@ -1,253 +1,237 @@
 L001 | Tanisha | Okay, let's start. Is everyone here?
-L002 | Amisha | Anisha's joining in a minute, she's on a call with the gym app people.
-L003 | Tanisha | Still? I thought that project closed last month.
-L004 | Amisha | It did close, but they found some bug on the payment screen and of course now it's urgent.
-L005 | Tanisha | Of course it is. Okay, we'll give her two minutes. How was your weekend, by the way?
-L006 | Amisha | Honestly, I spent most of it in traffic. Canal Road on Saturday evening was a parking lot, I'm not even joking.
-L007 | Tanisha | Because of the construction near the underpass?
-L008 | Amisha | Yeah, that, and a wedding baraat blocking a whole lane. Forty minutes for a fifteen-minute drive.
-L009 | Tanisha | And it's only April. Wait till the heat starts properly and the load shedding comes back.
-L010 | Amisha | Don't remind me. My UPS battery already died last week.
-L011 | Tanisha | Okay, I see Anisha's name popping up. Anisha, can you hear us?
-L012 | Anisha | Yes, yes, sorry, I'm here. That call just went on forever.
-L013 | Tanisha | No problem. Did you fix their bug?
-L014 | Anisha | Um, I found it. Fixing it is a tonight problem. Anyway, sorry, go ahead.
-L015 | Tanisha | Okay. So this is our first proper meeting for School Connect, the Bright Future Schools app.
-L016 | Tanisha | Some quick background for both of you. The contract is signed, and their accounts office paid the first installment on Thursday.
-L017 | Amisha | Oh nice, that was fast for a school.
-L018 | Tanisha | I was surprised too. Mrs. Malik pushed it through herself. She's the Director of Operations, and she'll be our main contact for everything.
-L019 | Anisha | Is she the one from the demo call, with the very long questions about fee defaulters?
-L020 | Tanisha | That's her. Very sharp, very detail-oriented. So be ready for long emails.
-L021 | Amisha | Great. I love long emails.
-L022 | Tanisha | So, the numbers. Four campuses in Lahore: Johar Town, Model Town, DHA and Township. About two thousand six hundred students in total.
-L023 | Tanisha | It's a fixed price, three point two million rupees. So scope creep is our problem, not theirs, please remember that.
-L024 | Anisha | Fixed price for four campuses, an app and a portal. Okay. No pressure.
-L025 | Tanisha | Parents get fee vouchers and online payment, attendance alerts, the homework diary and term results. Staff get the web portal.
-L026 | Amisha | And when do they want all of it live?
-L027 | Tanisha | So that's the first thing. They want one campus live as a pilot before the summer vacation, and then all four campuses for the new session in August.
-L028 | Anisha | When does their summer vacation start?
-L029 | Tanisha | First of June. They follow the same calendar as the government schools.
-L030 | Amisha | So we have, what, eight weeks? Less, actually, if we want parents using it before the schools close.
-L031 | Tanisha | Exactly. So let's talk about which campus goes first. Mrs. Malik suggested Johar Town.
-L032 | Amisha | Why Johar Town? I'd have guessed Model Town. Isn't that their biggest one?
-L033 | Tanisha | Model Town is the biggest, yes, around nine hundred students. Johar Town is about six fifty.
-L034 | Tanisha | But Johar Town has the most organised office, and the principal there actually asked for an app last year. Mrs. Malik says she's very supportive.
-L035 | Anisha | Honestly, for a pilot I'd want the smaller campus anyway. If something breaks, it breaks for fewer parents.
-L036 | Amisha | Okay, fair. And a principal who wants it is half the battle.
-L037 | Amisha | If the pilot goes well, though, I bet Mrs. Malik will want Model Town added in June itself.
-L038 | Tanisha | She might. But schools are closed in June, so I don't think anyone would even use it.
-L039 | Anisha | And we'll be busy getting the other three ready for August anyway.
-L040 | Tanisha | Right. Okay, so the pilot is at Johar Town. Are we all fine with that?
-L041 | Anisha | Yeah, Johar Town makes sense.
-L042 | Amisha | Yes, agreed.
-L043 | Tanisha | Good. Now the date. If the vacation starts on the first of June, when do we actually go live?
-L044 | Anisha | I'd say mid-May at the latest. Parents need at least two or three weeks to install it and actually get used to it.
-L045 | Amisha | Do we know when their exams are? Schools always have exams right before summer.
-L046 | Tanisha | Good question. I think the end-of-term exams at Johar Town start around the fourteenth of May. Mrs. Malik mentioned it in passing.
-L047 | Amisha | Then we can't go live in the middle of exams. Teachers won't touch anything new that week.
-L048 | Anisha | So before the fourteenth. What about the Monday before, the eleventh?
-L049 | Tanisha | Monday the eleventh of May. That's five weeks from today. Tight, but doable if we keep the scope small.
-L050 | Amisha | Tight is a kind word. But okay, the eleventh, let's go with it.
-L051 | Tanisha | Okay. The pilot is at Johar Town and goes live on Monday the eleventh of May. I'll own that date, and I'll confirm it with Mrs. Malik today.
-L052 | Anisha | Which brings us to scope, right? Because five weeks for everything isn't happening.
-L053 | Tanisha | Right. So what do we cut for the pilot?
-L054 | Anisha | Results, I think. Term results won't even exist until after the exams, so there's nothing to show parents in May.
-L055 | Amisha | Good point. And each campus has its own result card format, from what I saw in their sample files. That's a whole project on its own.
-L056 | Tanisha | Hmm. Mrs. Malik did say results are the feature parents ask about most.
-L057 | Anisha | In August, sure. But for a May pilot it's literally an empty screen.
-L058 | Amisha | Yeah, and I'd much rather do the result card import properly once than hack it now and redo it.
-L059 | Tanisha | Okay, that's fair. So the pilot is fee vouchers and payment, attendance alerts and the homework diary. Results come with the August release.
-L060 | Amisha | Yes. Three features, done properly.
-L061 | Anisha | Agreed.
-L062 | Anisha | Sorry, quick question before we move on. Do we know how many parents actually have smartphones?
-L063 | Anisha | Because if half of them are on basic phones, the whole app idea is a bit, you know.
-L064 | Tanisha | I don't have a number. It's a private school and the fees aren't small, so I'd guess most do. But I really don't know.
-L065 | Amisha | Mrs. Malik might know from the WhatsApp groups. Teachers run class groups on WhatsApp, right?
-L066 | Tanisha | Some do, some don't. Every campus does its own thing, honestly.
-L067 | Anisha | Okay. Just keep it in mind, it'll matter for the attendance alerts.
-L068 | Tanisha | Noted. We'll come to attendance in a bit. Fees first, because that's what Mrs. Malik cares about most.
-L069 | Amisha | The money. Of course.
-L070 | Tanisha | So how do they collect fees today?
-L071 | Amisha | From what I saw in the sample, the office prints a bank challan every month, the parent pays cash at the bank branch, and the bank sends the accounts office a list.
-L072 | Amisha | Then someone in accounts ticks off names in a register. By hand. For two thousand six hundred students.
-L073 | Anisha | By hand? Every month?
-L074 | Amisha | Every month. And then they chase defaulters by phone.
-L075 | Tanisha | Which is exactly why they want online payment. Mrs. Malik said the reconciliation alone takes two people a full week.
-L076 | Anisha | So what are the options? Just a card payment gateway in the app?
-L077 | Amisha | We could, but I really don't think cards are the way. Most parents here don't pay by card, and the gateway takes around two and a half percent per transaction.
-L078 | Amisha | On a fee of, say, twelve thousand rupees, that's three hundred rupees every month. The school won't want to absorb that, and parents definitely won't want to pay it.
-L079 | Tanisha | Yeah, Mrs. Malik already said no extra charges to parents. She was very clear about that in the demo.
-L080 | Anisha | Okay, so no cards. What then?
-L081 | Amisha | 1Link. The 1Bill thing. We put a consumer number on the voucher, and parents pay from any banking app or JazzCash or Easypaisa, same as an electricity bill.
-L082 | Amisha | And the payment confirmation comes back to us automatically, so the accounts office doesn't tick anything by hand anymore.
-L083 | Anisha | Oh, that's nice. My mother pays the gas bill like that, and she doesn't even know what 1Link is.
-L084 | Tanisha | That's the point. Parents already know how to do it.
-L085 | Amisha | The catch is the onboarding. The school has to be registered as a biller, and I think that goes through their own bank.
-L086 | Tanisha | How long does that take?
-L087 | Amisha | Honestly, no idea. When I did it for the housing society project it took two weeks, but that was a different bank.
-L088 | Tanisha | Okay. If the bank drags its feet, I suppose we'd have to fall back to printed challans for the pilot.
-L089 | Anisha | Let's not plan for failure in week one, please.
-L090 | Tanisha | I'm just saying. Anyway. Amisha, are you comfortable owning the 1Link integration?
-L091 | Amisha | Yes, I'll take it. I've done the API side before. It's really the paperwork that worries me.
-L092 | Tanisha | When can you have it working on staging?
-L093 | Amisha | If the bank gives us test credentials quickly... um, two and a half weeks? Let's say by the twenty-fourth.
-L094 | Tanisha | Friday the twenty-fourth. Okay, 1Link it is. Amisha owns it, working on staging by the twenty-fourth.
-L095 | Anisha | And the app just shows the voucher with the consumer number and the status, paid or unpaid?
-L096 | Amisha | Yes, I'll give you an API for the voucher and the status. You don't touch 1Link directly.
-L097 | Anisha | Perfect, I'm happy not to touch it.
-L098 | Tanisha | I'll call their bank's relationship manager and find out exactly what they need for the biller registration. I'll do that by Thursday.
-L099 | Amisha | Ask them about test credentials too. That's usually what takes the longest.
-L100 | Tanisha | Test credentials, noted. Okay.
-L101 | Anisha | Oh, one thing. We could maybe also send the voucher as a PDF on WhatsApp, for parents who don't install the app.
-L102 | Amisha | Hmm, maybe. That's the WhatsApp Business API again, though, which needs Meta approval and costs per message.
-L103 | Tanisha | Let's just park that thought. It's not for the pilot anyway.
-L104 | Amisha | Sorry, sorry, my phone. It's my mother, give me one second.
-L105 | Anisha | Go, go.
-L106 | Amisha | Ammi, I'm in a meeting, I'll call you back. Yes, yes, Saturday is fine. Okay, bye.
-L107 | Amisha | Sorry about that. My cousin's wedding is in a couple of weeks, and suddenly I'm in charge of the shopping list.
-L108 | Tanisha | Whose wedding? The one in Faisalabad?
-L109 | Amisha | No, this one's here in Lahore, thank God. I'll tell you the dates once the family decides them. They change every day.
-L110 | Anisha | Bring us mithai, that's all we ask.
-L111 | Amisha | Done, that's a promise.
-L112 | Tanisha | Okay, before we get to attendance, I need chai. Give me two minutes?
-L113 | Anisha | Please. And if there are any samosas left from Friday, I want one.
-L114 | Tanisha | Friday's samosas are not food anymore, Anisha.
-L115 | Anisha | Fair. Then just chai.
-L116 | Amisha | Did you see the match last night, by the way? I fell asleep before the last over.
-L117 | Anisha | I watched till the end. You didn't miss much, it was basically over by the eighteenth over.
-L118 | Tanisha | Okay, I'm back. Where were we? Attendance alerts.
-L119 | Anisha | Yes. So this one's mostly mine, the notifications.
-L120 | Tanisha | Go on then, what's your plan?
-L121 | Anisha | So the teacher marks attendance on the portal in the morning, and the moment a child is marked absent, the parent gets a push notification. Late arrivals too.
-L122 | Amisha | And the parents without smartphones? Your question from earlier.
-L123 | Anisha | For Johar Town, I'm guessing most have them. And push is free, SMS isn't.
-L124 | Tanisha | How much is SMS, roughly?
-L125 | Amisha | It depends on the gateway and the volume. Around a rupee a message, give or take.
-L126 | Amisha | That doesn't sound like much, but if every absence and every late arrival sends one, across four campuses, every day, it adds up. And somebody has to pay it.
-L127 | Tanisha | And it's a fixed price, so that somebody would be us.
-L128 | Anisha | Exactly. Also, a push opens the app, and the parent can see the whole month. An SMS is one line of text.
-L129 | Tanisha | What about WhatsApp messages? Every parent has WhatsApp.
-L130 | Amisha | Same problem as the voucher PDF. Business API, Meta template approval, per-message charges. And numbers getting blocked for spam is a real thing.
-L131 | Anisha | And the approval alone can take weeks. Not for a five-week pilot.
-L132 | Tanisha | Okay, WhatsApp is out then.
-L133 | Tanisha | But I can already hear the Model Town principal asking about SMS. She's very old-school.
-L134 | Amisha | That's an August problem. Model Town isn't in the pilot.
-L135 | Anisha | So my proposal is push notifications only for the pilot, no SMS. And I'll own the notifications on the app side.
-L136 | Tanisha | Fine by me. Push only.
-L137 | Amisha | Yes, agreed. Push only for the pilot.
-L138 | Tanisha | Anisha, where are you on the app setup?
-L139 | Anisha | Nothing yet, honestly, the gym app ate my week. I'll set up the Flutter project and Firebase for the push notifications this week.
-L140 | Tanisha | By next Monday's meeting?
-L141 | Anisha | Yes, by next Monday. The project, Firebase, and a test notification arriving on my own phone.
-L142 | Amisha | I'll say this now so nobody's surprised later. I think the portal is going to be much more work than the app.
-L143 | Anisha | Hey!
-L144 | Amisha | No, seriously. The app mostly shows things. The portal is where the office does fees, attendance, homework, accounts, everything.
-L145 | Tanisha | Maybe. Let's see once we have the screens. I'm not moving work around based on a feeling.
-L146 | Anisha | Thank you. The app has its own pain, trust me. Wait till we hit the Play Store review.
-L147 | Tanisha | Okay, data. Amisha, you've looked at the sample files they sent?
-L148 | Amisha | I have. And I need to complain for a minute.
-L149 | Tanisha | Go ahead, it's a safe space.
-L150 | Amisha | It's one Excel file per campus, but every campus uses different columns. Johar Town has "Father Name", Model Town has "Guardian", DHA has both, and Township sent a scanned PDF.
-L151 | Anisha | A scanned PDF? Of student records?
-L152 | Amisha | Of student records. And in the Excel files there are merged cells, the class written as "5-B", "Five B" and "V B", and mobile numbers with dashes, without dashes, sometimes two numbers in one cell.
-L153 | Tanisha | Okay, that's bad.
-L154 | Amisha | School data is always a mess, honestly. On every school project I've done, this was the worst part.
-L155 | Anisha | Can't you just write a smart script that cleans everything?
-L156 | Amisha | I can clean some of it, but I can't guess which mobile number belongs to which parent. The school has to fix it at the source.
-L157 | Amisha | What I'd suggest is a fixed template. One sheet, fixed columns, one row per student, class and section from a dropdown. Every campus fills in the same template.
-L158 | Tanisha | And we import only from the template, nothing else?
-L159 | Amisha | Only from the template. My script checks it and sends back a list of errors, they fix them and send it again.
-L160 | Anisha | That makes sense. Otherwise we'll be cleaning their data until August.
-L161 | Tanisha | Okay, let's do that. One fixed template for all campuses, and Johar Town's data comes first because it's the pilot. Amisha, it's yours.
-L162 | Amisha | Yes, mine.
-L163 | Tanisha | When do we need Johar Town imported? Everything depends on it: logins, vouchers, attendance.
-L164 | Amisha | As early as possible. Realistically by the seventeenth, if they send it back quickly. That's the Friday after this one.
-L165 | Tanisha | Okay, Johar Town data imported by Friday the seventeenth.
-L166 | Anisha | And until then I build screens with no students?
-L167 | Amisha | Until then you build with test data, like always. Please, no real names in screenshots.
-L168 | Tanisha | So the template has to reach the Johar Town office first. Amisha, can you send it by Wednesday?
-L169 | Amisha | Wednesday, yes. I'll email it to their office and copy you.
-L170 | Tanisha | Perfect.
-L171 | Anisha | Since we're on student data, can we talk about privacy for a minute? These are children's records.
-L172 | Tanisha | Yes, good. Mrs. Malik raised it too. One of their trustees asked who exactly can see the children's data.
-L173 | Anisha | So my first point is photos. The sample file has a photo column. Do we really need student photos in the app?
-L174 | Amisha | The parent knows what their own child looks like.
-L175 | Anisha | Exactly. And if the database ever leaks, photo plus name plus class plus father's number is the worst possible combination.
-L176 | Tanisha | Okay, no student photos. I agree.
-L177 | Amisha | And on the portal, teachers should see only their own sections. Not the whole school.
-L178 | Anisha | And in the app, a parent only ever sees their own children. Sounds obvious, but I've seen apps where you change one number in the link and see someone else's kid.
-L179 | Amisha | Not in my API, thank you. But yes, that's a rule.
-L180 | Tanisha | Okay, so that's our privacy rule for children's data: no student photos stored, teachers see only their own sections, parents see only their own children.
-L181 | Anisha | Yes. Everyone should keep it in mind, whatever they're building.
-L182 | Amisha | Agreed.
-L183 | Tanisha | What about where the data lives? Should the server be in Pakistan?
-L184 | Amisha | Maybe. There are a couple of local data centres, but I've never hosted with them. We could perhaps look at that for August.
-L185 | Anisha | Is there an actual law that says it has to be here?
-L186 | Amisha | Not for a school, as far as I know, but I'd have to check. Let's not decide it today.
-L187 | Tanisha | Okay. But we do need somewhere to put things right now.
-L188 | Amisha | Yes, staging. I'll set up the staging server and the database this week, on our usual hosting account, as a separate project.
-L189 | Tanisha | By Friday?
-L190 | Amisha | By Friday, yes. Then Anisha can point the app at it.
-L191 | Anisha | And then I finally have test data to build with.
-L192 | Tanisha | Okay, next. Hamza.
-L193 | Anisha | Oh, our designer. How's he doing?
-L194 | Tanisha | He sent the first drafts on Saturday night: the parent app home screen, the voucher screen and the attendance calendar.
-L195 | Anisha | I saw them. The voucher screen is actually nice. The attendance calendar is a bit cramped on small phones.
-L196 | Amisha | And there's nothing for the portal yet. Nothing at all.
-L197 | Tanisha | Right. So I want final screens from him for both, app and portal, by this Friday.
-L198 | Amisha | This Friday? For everything? He hasn't even started the portal.
-L199 | Tanisha | The portal screens are mostly tables and forms, so he can reuse the style. And without screens, you two are guessing.
-L200 | Anisha | She's right, I can't build the voucher flow on guesses. Okay, final screens by Friday.
-L201 | Amisha | Fine. But he goes quiet sometimes, so somebody has to keep chasing him.
-L202 | Tanisha | That's me. I'll chase him every day until Friday if I have to.
-L203 | Anisha | And the app name and icon? He put "School Connect" with a little graduation cap. It looks a bit generic to me.
-L204 | Tanisha | Should the name say Bright Future instead? Parents will search for the school's name.
-L205 | Amisha | Probably, but that's Mrs. Malik's call, not ours.
-L206 | Tanisha | Okay, let's decide the name and icon next week, once we see the final screens.
-L207 | Anisha | One more app thing. Flutter gives us iOS almost for free. Should we do both platforms for the pilot?
-L208 | Amisha | "Almost for free" is doing a lot of work in that sentence. Apple review, a developer account, testing on iPhones.
-L209 | Anisha | I know, I know. But some DHA parents will definitely have iPhones.
-L210 | Tanisha | DHA isn't in the pilot, though. Let's look at it next week, when we know how much time we really have.
-L211 | Amisha | By the way, who creates the teacher accounts? Us, or each campus office?
-L212 | Tanisha | Hmm. I assumed the office.
-L213 | Anisha | And do teachers even have email addresses? Half of them might not.
-L214 | Tanisha | I genuinely don't know. Let's just leave it as an open question for now.
-L215 | Anisha | Can I share one worry about the date?
-L216 | Tanisha | Go.
-L217 | Anisha | If the exam dates move earlier, and schools do that all the time, our go-live lands right in exam week, and no teacher will mark attendance on a new system.
-L218 | Amisha | That's a real risk. But we can't plan around dates that don't exist yet.
-L219 | Tanisha | Fair. If the datesheet changes, we'll deal with it then.
-L220 | Tanisha | Okay, process. Since the timeline is so tight, I was thinking of a quick standup every morning on a WhatsApp voice call, ten minutes.
-L221 | Amisha | Every morning? Honestly, I'd rather not. Mornings are my only focus time before the messages start.
-L222 | Anisha | Same. Could we just post updates in the group instead?
-L223 | Tanisha | Hmm. Written updates are easy to ignore, though. Let me think about it.
-L224 | Amisha | Think about it, but please, not at nine a.m.
-L225 | Amisha | Also, sorry, I have to leave at four sharp today. I have a dentist appointment I've already moved twice.
-L226 | Tanisha | That's ten minutes from now. Let's wrap up quickly then.
-L227 | Tanisha | Okay, a quick recap of who owns what, so nobody can say they didn't hear it.
-L228 | Tanisha | The pilot is Johar Town, live on Monday the eleventh of May. That's mine.
-L229 | Tanisha | The pilot scope is fees, attendance alerts and the homework diary. Results wait for August.
-L230 | Amisha | Yes.
-L231 | Tanisha | Amisha, 1Link working on staging by the twenty-fourth. And I'm calling the bank by Thursday about the biller registration and the test credentials.
-L232 | Amisha | Yes, and I'll chase you about those test credentials.
-L233 | Tanisha | Fair. Anisha, push notifications only for the pilot, that's yours. Flutter project and Firebase set up by next Monday.
-L234 | Anisha | Yes, with a test notification on my phone.
-L235 | Tanisha | Amisha, the data template to Johar Town by Wednesday, and their data imported by Friday the seventeenth.
-L236 | Amisha | Wednesday and the seventeenth. Yes.
-L237 | Tanisha | And the staging server and database by this Friday, also Amisha.
-L238 | Amisha | My Friday is getting very full. But yes.
-L239 | Tanisha | The privacy rule applies to everyone: no student photos, teachers see only their own sections, parents see only their own children.
-L240 | Anisha | Got it.
-L241 | Tanisha | And Hamza's final screens, app and portal, by this Friday. I'm chasing him.
-L242 | Anisha | Every day, you said.
-L243 | Tanisha | Every day. He'll start blocking my number.
-L244 | Amisha | Okay, I really have to run now, or the dentist will give my slot away again.
-L245 | Tanisha | Go, go. Good luck.
-L246 | Amisha | Thanks. Bye, both of you. And Anisha, fix the gym app bug before you start on ours.
-L247 | Anisha | Yes, ma'am. Bye.
-L248 | Tanisha | Okay, she's gone. Anything else from your side before we close?
-L249 | Anisha | No, I think that's everything. Tonight is the gym app, tomorrow I start on ours.
-L250 | Tanisha | Don't stay up all night. Five weeks is plenty of time to burn out properly.
-L251 | Anisha | That's very motivating, thank you.
-L252 | Tanisha | Okay. Same time next Monday. Thanks, Anisha.
-L253 | Anisha | Thanks, bye.
+L002 | Amisha | Anisha's joining in a minute, she's finishing a call with another client.
+L003 | Tanisha | Okay, we'll give her a minute.
+L004 | Tanisha | Okay, I see Anisha's joined. Anisha, can you hear us?
+L005 | Anisha | Yes, sorry, I'm here. That call ran over.
+L006 | Tanisha | No problem.
+L007 | Tanisha | Okay. So this is our first proper meeting for School Connect, the Bright Future Schools app.
+L008 | Tanisha | Some quick background for both of you. The contract is signed, and their accounts office paid the first installment on Thursday.
+L009 | Amisha | Oh nice, that was fast for a school.
+L010 | Tanisha | I was surprised too. Mrs. Malik pushed it through herself. She's the Director of Operations, and she'll be our main contact for everything.
+L011 | Anisha | Is she the one from the demo call, with the very long questions about fee defaulters?
+L012 | Tanisha | That's her. Very sharp, very detail-oriented. So be ready for long emails.
+L013 | Amisha | Okay, that's fine. At least we'll have things in writing.
+L014 | Tanisha | So, the numbers. Four campuses in Lahore: Johar Town, Model Town, DHA and Township. About two thousand six hundred students in total.
+L015 | Tanisha | It's a fixed price, three point two million rupees. So scope creep is our problem, not theirs, please remember that.
+L016 | Anisha | Fixed price for four campuses, an app and a portal. Okay. No pressure.
+L017 | Tanisha | Parents get fee vouchers and online payment, attendance alerts, the homework diary and term results. Staff get the web portal.
+L018 | Amisha | And when do they want all of it live?
+L019 | Tanisha | So that's the first thing. They want one campus live as a pilot before the summer vacation, and then all four campuses for the new session in August.
+L020 | Anisha | When does their summer vacation start?
+L021 | Tanisha | First of June. They follow the same calendar as the government schools.
+L022 | Amisha | So we have, what, eight weeks? Less, actually, if we want parents using it before the schools close.
+L023 | Tanisha | Exactly. So let's talk about which campus goes first. Mrs. Malik suggested Johar Town.
+L024 | Amisha | Why Johar Town? I'd have guessed Model Town. Isn't that their biggest one?
+L025 | Tanisha | Model Town is the biggest, yes, around nine hundred students. Johar Town is about six fifty.
+L026 | Tanisha | But Johar Town has the most organised office, and the principal there actually asked for an app last year. Mrs. Malik says she's very supportive.
+L027 | Anisha | Honestly, for a pilot I'd want the smaller campus anyway. If something breaks, it breaks for fewer parents.
+L028 | Amisha | Okay, fair. And a principal who wants it is half the battle.
+L029 | Amisha | If the pilot goes well, though, I bet Mrs. Malik will want Model Town added in June itself.
+L030 | Tanisha | She might. But schools are closed in June, so I don't think anyone would even use it.
+L031 | Anisha | And we'll be busy getting the other three ready for August anyway.
+L032 | Tanisha | Right. Okay, so the pilot is at Johar Town. Are we all fine with that?
+L033 | Anisha | Yeah, Johar Town makes sense.
+L034 | Amisha | Yes, agreed.
+L035 | Tanisha | Good. Now the date. If the vacation starts on the first of June, when do we actually go live?
+L036 | Anisha | I'd say mid-May at the latest. Parents need at least two or three weeks to install it and actually get used to it.
+L037 | Amisha | Do we know when their exams are? Schools always have exams right before summer.
+L038 | Tanisha | Good question. I think the end-of-term exams at Johar Town start around the fourteenth of May. Mrs. Malik mentioned it in passing.
+L039 | Amisha | Then we can't go live in the middle of exams. Teachers won't touch anything new that week.
+L040 | Anisha | So before the fourteenth. What about the Monday before, the eleventh?
+L041 | Tanisha | Monday the eleventh of May. That's five weeks from today. Tight, but doable if we keep the scope small.
+L042 | Amisha | Tight is a kind word. But okay, the eleventh, let's go with it.
+L043 | Tanisha | Okay. The pilot is at Johar Town and goes live on Monday the eleventh of May. I'll own that date, and I'll confirm it with Mrs. Malik today.
+L044 | Anisha | Which brings us to scope, right? Because five weeks for everything isn't happening.
+L045 | Tanisha | Right. So what do we cut for the pilot?
+L046 | Anisha | Results, I think. Term results won't even exist until after the exams, so there's nothing to show parents in May.
+L047 | Amisha | Good point. And each campus has its own result card format, from what I saw in their sample files. That's a whole project on its own.
+L048 | Tanisha | Hmm. Mrs. Malik did say results are the feature parents ask about most.
+L049 | Anisha | In August, sure. But for a May pilot it's literally an empty screen.
+L050 | Amisha | Yeah, and I'd much rather do the result card import properly once than hack it now and redo it.
+L051 | Tanisha | Okay, that's fair. So the pilot is fee vouchers and payment, attendance alerts and the homework diary. Results come with the August release.
+L052 | Amisha | Yes. Three features, done properly.
+L053 | Anisha | Agreed.
+L054 | Anisha | Sorry, quick question before we move on. Do we know how many parents actually have smartphones?
+L055 | Anisha | Because if half of them are on basic phones, the whole app idea is a bit, you know.
+L056 | Tanisha | I don't have a number. It's a private school and the fees aren't small, so I'd guess most do. But I really don't know.
+L057 | Amisha | Mrs. Malik might know from the WhatsApp groups. Teachers run class groups on WhatsApp, right?
+L058 | Tanisha | Some do, some don't. Every campus does its own thing, honestly.
+L059 | Anisha | Okay. Just keep it in mind, it'll matter for the attendance alerts.
+L060 | Tanisha | Noted. We'll come to attendance in a bit. Fees first, because that's what Mrs. Malik cares about most.
+L061 | Amisha | Makes sense.
+L062 | Tanisha | So how do they collect fees today?
+L063 | Amisha | From what I saw in the sample, the office prints a bank challan every month, the parent pays cash at the bank branch, and the bank sends the accounts office a list.
+L064 | Amisha | Then someone in accounts ticks off names in a register. By hand. For two thousand six hundred students.
+L065 | Anisha | By hand? Every month?
+L066 | Amisha | Every month. And then they chase defaulters by phone.
+L067 | Tanisha | Which is exactly why they want online payment. Mrs. Malik said the reconciliation alone takes two people a full week.
+L068 | Anisha | So what are the options? Just a card payment gateway in the app?
+L069 | Amisha | We could, but I really don't think cards are the way. Most parents here don't pay by card, and the gateway takes around two and a half percent per transaction.
+L070 | Amisha | On a fee of, say, twelve thousand rupees, that's three hundred rupees every month. The school won't want to absorb that, and parents definitely won't want to pay it.
+L071 | Tanisha | Yeah, Mrs. Malik already said no extra charges to parents. She was very clear about that in the demo.
+L072 | Anisha | Okay, so no cards. What then?
+L073 | Amisha | 1Link. The 1Bill thing. We put a consumer number on the voucher, and parents pay from any banking app or JazzCash or Easypaisa, same as an electricity bill.
+L074 | Amisha | And the payment confirmation comes back to us automatically, so the accounts office doesn't tick anything by hand anymore.
+L075 | Anisha | Oh, that's nice. My mother pays the gas bill like that, and she doesn't even know what 1Link is.
+L076 | Tanisha | That's the point. Parents already know how to do it.
+L077 | Amisha | The catch is the onboarding. The school has to be registered as a biller, and I think that goes through their own bank.
+L078 | Tanisha | How long does that take?
+L079 | Amisha | Honestly, no idea. When I did it for the housing society project it took two weeks, but that was a different bank.
+L080 | Tanisha | Okay. If the bank drags its feet, I suppose we'd have to fall back to printed challans for the pilot.
+L081 | Anisha | Let's not plan for failure in week one, please.
+L082 | Tanisha | I'm just saying. Anyway. Amisha, are you comfortable owning the 1Link integration?
+L083 | Amisha | Yes, I'll take it. I've done the API side before. It's really the paperwork that worries me.
+L084 | Tanisha | When can you have it working on staging?
+L085 | Amisha | If the bank gives us test credentials quickly... um, two and a half weeks? Let's say by the twenty-fourth.
+L086 | Tanisha | Friday the twenty-fourth. Okay, 1Link it is. Amisha owns it, working on staging by the twenty-fourth.
+L087 | Anisha | And the app just shows the voucher with the consumer number and the status, paid or unpaid?
+L088 | Amisha | Yes, I'll give you an API for the voucher and the status. You don't touch 1Link directly.
+L089 | Anisha | Perfect, I'm happy not to touch it.
+L090 | Tanisha | I'll call their bank's relationship manager and find out exactly what they need for the biller registration. I'll do that by Thursday.
+L091 | Amisha | Ask them about test credentials too. That's usually what takes the longest.
+L092 | Tanisha | Test credentials, noted. Okay.
+L093 | Anisha | Oh, one thing. We could maybe also send the voucher as a PDF on WhatsApp, for parents who don't install the app.
+L094 | Amisha | Hmm, maybe. That's the WhatsApp Business API again, though, which needs Meta approval and costs per message.
+L095 | Tanisha | Let's just park that thought. It's not for the pilot anyway.
+L096 | Amisha | Sorry, I have a call coming in. Give me one second.
+L097 | Anisha | Sure.
+L098 | Amisha | Sorry about that. Also, I have a family wedding later this month, so I may need a few days off. I'll tell you once the dates are confirmed.
+L099 | Tanisha | Okay, tell me as soon as you know, so we can plan around it.
+L100 | Tanisha | Before we get to attendance, let's take a two-minute break.
+L101 | Anisha | Sure.
+L102 | Tanisha | Okay, we're all back. Where were we? Attendance alerts.
+L103 | Anisha | Yes. So this one's mostly mine, the notifications.
+L104 | Tanisha | Go on then, what's your plan?
+L105 | Anisha | So the teacher marks attendance on the portal in the morning, and the moment a child is marked absent, the parent gets a push notification. Late arrivals too.
+L106 | Amisha | And the parents without smartphones? Your question from earlier.
+L107 | Anisha | For Johar Town, I'm guessing most have them. And push is free, SMS isn't.
+L108 | Tanisha | How much is SMS, roughly?
+L109 | Amisha | It depends on the gateway and the volume. Around a rupee a message, give or take.
+L110 | Amisha | That doesn't sound like much, but if every absence and every late arrival sends one, across four campuses, every day, it adds up. And somebody has to pay it.
+L111 | Tanisha | And it's a fixed price, so that somebody would be us.
+L112 | Anisha | Exactly. Also, a push opens the app, and the parent can see the whole month. An SMS is one line of text.
+L113 | Tanisha | What about WhatsApp messages? Every parent has WhatsApp.
+L114 | Amisha | Same problem as the voucher PDF. Business API, Meta template approval, per-message charges. And numbers getting blocked for spam is a real thing.
+L115 | Anisha | And the approval alone can take weeks. Not for a five-week pilot.
+L116 | Tanisha | Okay, WhatsApp is out then.
+L117 | Tanisha | But I can already hear the Model Town principal asking about SMS. She's very old-school.
+L118 | Amisha | That's an August problem. Model Town isn't in the pilot.
+L119 | Anisha | So my proposal is push notifications only for the pilot, no SMS. And I'll own the notifications on the app side.
+L120 | Tanisha | Fine by me. Push only.
+L121 | Amisha | Yes, agreed. Push only for the pilot.
+L122 | Tanisha | Anisha, where are you on the app setup?
+L123 | Anisha | Nothing yet, honestly, my other project took the whole week. I'll set up the Flutter project and Firebase for the push notifications this week.
+L124 | Tanisha | By next Monday's meeting?
+L125 | Anisha | Yes, by next Monday. The project, Firebase, and a test notification arriving on my own phone.
+L126 | Amisha | I'll say this now so nobody's surprised later. I think the portal is going to be much more work than the app.
+L127 | Anisha | Hey!
+L128 | Amisha | No, seriously. The app mostly shows things. The portal is where the office does fees, attendance, homework, accounts, everything.
+L129 | Tanisha | Maybe. Let's see once we have the screens. I'm not moving work around based on a feeling.
+L130 | Anisha | Thank you. The app has its own pain, trust me. Wait till we hit the Play Store review.
+L131 | Tanisha | Okay, data. Amisha, you've looked at the sample files they sent?
+L132 | Amisha | I have. And I need to complain for a minute.
+L133 | Tanisha | Go ahead.
+L134 | Amisha | It's one Excel file per campus, but every campus uses different columns. Johar Town has "Father Name", Model Town has "Guardian", DHA has both, and Township sent a scanned PDF.
+L135 | Anisha | A scanned PDF? Of student records?
+L136 | Amisha | Of student records. And in the Excel files there are merged cells, the class written as "5-B", "Five B" and "V B", and mobile numbers with dashes, without dashes, sometimes two numbers in one cell.
+L137 | Tanisha | Okay, that's bad.
+L138 | Amisha | School data is always a mess, honestly. On every school project I've done, this was the worst part.
+L139 | Anisha | Can't you just write a smart script that cleans everything?
+L140 | Amisha | I can clean some of it, but I can't guess which mobile number belongs to which parent. The school has to fix it at the source.
+L141 | Amisha | What I'd suggest is a fixed template. One sheet, fixed columns, one row per student, class and section from a dropdown. Every campus fills in the same template.
+L142 | Tanisha | And we import only from the template, nothing else?
+L143 | Amisha | Only from the template. My script checks it and sends back a list of errors, they fix them and send it again.
+L144 | Anisha | That makes sense. Otherwise we'll be cleaning their data until August.
+L145 | Tanisha | Okay, let's do that. One fixed template for all campuses, and Johar Town's data comes first because it's the pilot. Amisha, it's yours.
+L146 | Amisha | Yes, mine.
+L147 | Tanisha | When do we need Johar Town imported? Everything depends on it: logins, vouchers, attendance.
+L148 | Amisha | As early as possible. Realistically by the seventeenth, if they send it back quickly. That's the Friday after this one.
+L149 | Tanisha | Okay, Johar Town data imported by Friday the seventeenth.
+L150 | Anisha | And until then I build screens with no students?
+L151 | Amisha | Until then you build with test data, like always. Please, no real names in screenshots.
+L152 | Tanisha | So the template has to reach the Johar Town office first. Amisha, can you send it by Wednesday?
+L153 | Amisha | Wednesday, yes. I'll email it to their office and copy you.
+L154 | Tanisha | Perfect.
+L155 | Anisha | Since we're on student data, can we talk about privacy for a minute? These are children's records.
+L156 | Tanisha | Yes, good. Mrs. Malik raised it too. One of their trustees asked who exactly can see the children's data.
+L157 | Anisha | So my first point is photos. The sample file has a photo column. Do we really need student photos in the app?
+L158 | Amisha | The parent knows what their own child looks like.
+L159 | Anisha | Exactly. And if the database ever leaks, photo plus name plus class plus father's number is the worst possible combination.
+L160 | Tanisha | Okay, no student photos. I agree.
+L161 | Amisha | And on the portal, teachers should see only their own sections. Not the whole school.
+L162 | Anisha | And in the app, a parent only ever sees their own children. Sounds obvious, but I've seen apps where you change one number in the link and see someone else's kid.
+L163 | Amisha | Not in my API, thank you. But yes, that's a rule.
+L164 | Tanisha | Okay, so that's our privacy rule for children's data: no student photos stored, teachers see only their own sections, parents see only their own children.
+L165 | Anisha | Yes. Everyone should keep it in mind, whatever they're building.
+L166 | Amisha | Agreed.
+L167 | Tanisha | What about where the data lives? Should the server be in Pakistan?
+L168 | Amisha | Maybe. There are a couple of local data centres, but I've never hosted with them. We could perhaps look at that for August.
+L169 | Anisha | Is there an actual law that says it has to be here?
+L170 | Amisha | Not for a school, as far as I know, but I'd have to check. Let's not decide it today.
+L171 | Tanisha | Okay. But we do need somewhere to put things right now.
+L172 | Amisha | Yes, staging. I'll set up the staging server and the database this week, on our usual hosting account, as a separate project.
+L173 | Tanisha | By Friday?
+L174 | Amisha | By Friday, yes. Then Anisha can point the app at it.
+L175 | Anisha | And then I finally have test data to build with.
+L176 | Tanisha | Okay, next. Hamza.
+L177 | Anisha | Oh, our designer. How's he doing?
+L178 | Tanisha | He sent the first drafts on Saturday night: the parent app home screen, the voucher screen and the attendance calendar.
+L179 | Anisha | I saw them. The voucher screen is actually nice. The attendance calendar is a bit cramped on small phones.
+L180 | Amisha | And there's nothing for the portal yet. Nothing at all.
+L181 | Tanisha | Right. So I want final screens from him for both, app and portal, by this Friday.
+L182 | Amisha | This Friday? For everything? He hasn't even started the portal.
+L183 | Tanisha | The portal screens are mostly tables and forms, so he can reuse the style. And without screens, you two are guessing.
+L184 | Anisha | She's right, I can't build the voucher flow on guesses. Okay, final screens by Friday.
+L185 | Amisha | Fine. But he goes quiet sometimes, so somebody has to keep chasing him.
+L186 | Tanisha | That's me. I'll chase him every day until Friday if I have to.
+L187 | Anisha | And the app name and icon? He put "School Connect" with a little graduation cap. It looks a bit generic to me.
+L188 | Tanisha | Should the name say Bright Future instead? Parents will search for the school's name.
+L189 | Amisha | Probably, but that's Mrs. Malik's call, not ours.
+L190 | Tanisha | Okay, let's decide the name and icon next week, once we see the final screens.
+L191 | Anisha | One more app thing. Flutter gives us iOS almost for free. Should we do both platforms for the pilot?
+L192 | Amisha | "Almost for free" is doing a lot of work in that sentence. Apple review, a developer account, testing on iPhones.
+L193 | Anisha | I know, I know. But some DHA parents will definitely have iPhones.
+L194 | Tanisha | DHA isn't in the pilot, though. Let's look at it next week, when we know how much time we really have.
+L195 | Amisha | By the way, who creates the teacher accounts? Us, or each campus office?
+L196 | Tanisha | Hmm. I assumed the office.
+L197 | Anisha | And do teachers even have email addresses? Half of them might not.
+L198 | Tanisha | I genuinely don't know. Let's just leave it as an open question for now.
+L199 | Anisha | Can I share one worry about the date?
+L200 | Tanisha | Go.
+L201 | Anisha | If the exam dates move earlier, and schools do that all the time, our go-live lands right in exam week, and no teacher will mark attendance on a new system.
+L202 | Amisha | That's a real risk. But we can't plan around dates that don't exist yet.
+L203 | Tanisha | Fair. If the datesheet changes, we'll deal with it then.
+L204 | Tanisha | Okay, process. Since the timeline is so tight, I was thinking of a quick standup every morning on a WhatsApp voice call, ten minutes.
+L205 | Amisha | Every morning? Honestly, I'd rather not. Mornings are my only focus time before the messages start.
+L206 | Anisha | Same. Could we just post updates in the group instead?
+L207 | Tanisha | Hmm. Written updates are easy to ignore, though. Let me think about it.
+L208 | Amisha | Think about it, but please, not at nine a.m.
+L209 | Amisha | Also, sorry, I have to leave at four sharp today. I have an appointment.
+L210 | Tanisha | That's ten minutes from now. Let's wrap up quickly then.
+L211 | Tanisha | Okay, a quick recap of who owns what, so nobody can say they didn't hear it.
+L212 | Tanisha | The pilot is Johar Town, live on Monday the eleventh of May. That's mine.
+L213 | Tanisha | The pilot scope is fees, attendance alerts and the homework diary. Results wait for August.
+L214 | Amisha | Yes.
+L215 | Tanisha | Amisha, 1Link working on staging by the twenty-fourth. And I'm calling the bank by Thursday about the biller registration and the test credentials.
+L216 | Amisha | Yes, and I'll chase you about those test credentials.
+L217 | Tanisha | Fair. Anisha, push notifications only for the pilot, that's yours. Flutter project and Firebase set up by next Monday.
+L218 | Anisha | Yes, with a test notification on my phone.
+L219 | Tanisha | Amisha, the data template to Johar Town by Wednesday, and their data imported by Friday the seventeenth.
+L220 | Amisha | Wednesday and the seventeenth. Yes.
+L221 | Tanisha | And the staging server and database by this Friday, also Amisha.
+L222 | Amisha | My Friday is getting very full. But yes.
+L223 | Tanisha | The privacy rule applies to everyone: no student photos, teachers see only their own sections, parents see only their own children.
+L224 | Anisha | Got it.
+L225 | Tanisha | And Hamza's final screens, app and portal, by this Friday. I'm chasing him.
+L226 | Anisha | Every day, you said.
+L227 | Tanisha | Every day, until we have them.
+L228 | Amisha | Okay, I have to leave for my appointment now.
+L229 | Tanisha | No problem, go ahead.
+L230 | Amisha | Thanks. Bye, both of you.
+L231 | Anisha | Bye.
+L232 | Tanisha | Anything else from your side before we close, Anisha?
+L233 | Anisha | No, I think that's everything. I'll start on the project setup tomorrow.
+L234 | Tanisha | Good. Message me if anything blocks you.
+L235 | Anisha | I will.
+L236 | Tanisha | Okay. Same time next Monday. Thanks, Anisha.
+L237 | Anisha | Thanks, bye.

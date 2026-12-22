@@ -1,0 +1,187 @@
+{"meeting_id": "ES2002a", "chunk": 0, "segments": 20, "seconds": 9.01, "error": null, "decisions": [], "verify_seconds": 49.63}
+{"meeting_id": "ES2002a", "chunk": 1, "segments": 20, "seconds": 3.14, "error": null, "decisions": [], "verify_seconds": 31.48}
+{"meeting_id": "ES2002a", "chunk": 2, "segments": 20, "seconds": 3.03, "error": null, "decisions": [{"text": "Marketing expert will go first to draw their favorite animal and sum up its characteristics.", "evidence_segment_ids": [45], "owner": "Marketing Expert", "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 29.21}
+{"meeting_id": "ES2002a", "chunk": 3, "segments": 20, "seconds": 2.65, "error": null, "decisions": [], "verify_seconds": 33.97}
+{"meeting_id": "ES2002a", "chunk": 4, "segments": 20, "seconds": 2.87, "error": null, "decisions": [], "verify_seconds": 33.18}
+{"meeting_id": "ES2002a", "chunk": 5, "segments": 20, "seconds": 3.16, "error": null, "decisions": [], "verify_seconds": 30.71}
+{"meeting_id": "ES2002a", "chunk": 6, "segments": 20, "seconds": 3.31, "error": null, "decisions": [], "verify_seconds": 35.5}
+{"meeting_id": "ES2002a", "chunk": 7, "segments": 20, "seconds": 3.91, "error": null, "decisions": [], "verify_seconds": 53.06}
+{"meeting_id": "ES2002a", "chunk": 8, "segments": 20, "seconds": 3.03, "error": null, "decisions": [], "verify_seconds": 32.47}
+{"meeting_id": "ES2002a", "chunk": 9, "segments": 20, "seconds": 2.87, "error": null, "decisions": [], "verify_seconds": 36.43}
+{"meeting_id": "ES2002a", "chunk": 10, "segments": 20, "seconds": 3.41, "error": null, "decisions": [], "verify_seconds": 34.02}
+{"meeting_id": "ES2002a", "chunk": 11, "segments": 20, "seconds": 3.02, "error": null, "decisions": [], "verify_seconds": 35.56}
+{"meeting_id": "ES2002a", "chunk": 12, "segments": 20, "seconds": 3.07, "error": null, "decisions": [], "verify_seconds": 32.17}
+{"meeting_id": "ES2002a", "chunk": 13, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 47.06}
+{"meeting_id": "ES2002a", "chunk": 14, "segments": 20, "seconds": 3.55, "error": null, "decisions": [], "verify_seconds": 27.15}
+{"meeting_id": "ES2002a", "chunk": 15, "segments": 20, "seconds": 3.1, "error": null, "decisions": [], "verify_seconds": 26.79}
+{"meeting_id": "ES2002a", "chunk": 16, "segments": 20, "seconds": 2.54, "error": null, "decisions": [], "verify_seconds": 15.72}
+{"meeting_id": "ES2002a", "chunk": 17, "segments": 20, "seconds": 3.04, "error": null, "decisions": [], "verify_seconds": 26.71}
+{"meeting_id": "ES2002a", "chunk": 18, "segments": 20, "seconds": 3.07, "error": null, "decisions": [], "verify_seconds": 29.45}
+{"meeting_id": "ES2002a", "chunk": 19, "segments": 20, "seconds": 3.14, "error": null, "decisions": [], "verify_seconds": 24.54}
+{"meeting_id": "ES2002a", "chunk": 20, "segments": 20, "seconds": 3.14, "error": null, "decisions": [], "verify_seconds": 23.75}
+{"meeting_id": "ES2002a", "chunk": 21, "segments": 14, "seconds": 2.64, "error": null, "decisions": [], "verify_seconds": 25.13}
+{"meeting_id": "ES2002b", "chunk": 0, "segments": 20, "seconds": 2.15, "error": null, "decisions": [], "verify_seconds": 16.27}
+{"meeting_id": "ES2002b", "chunk": 1, "segments": 20, "seconds": 3.31, "error": null, "decisions": [], "verify_seconds": 32.02}
+{"meeting_id": "ES2002b", "chunk": 2, "segments": 20, "seconds": 3.15, "error": null, "decisions": [], "verify_seconds": 27.35}
+{"meeting_id": "ES2002b", "chunk": 3, "segments": 20, "seconds": 3.2, "error": null, "decisions": [], "verify_seconds": 30.07}
+{"meeting_id": "ES2002b", "chunk": 4, "segments": 20, "seconds": 3.64, "error": null, "decisions": [], "verify_seconds": 25.47}
+{"meeting_id": "ES2002b", "chunk": 5, "segments": 20, "seconds": 3.3, "error": null, "decisions": [], "verify_seconds": 28.61}
+{"meeting_id": "ES2002b", "chunk": 6, "segments": 20, "seconds": 3.5, "error": null, "decisions": [], "verify_seconds": 32.42}
+{"meeting_id": "ES2002b", "chunk": 7, "segments": 20, "seconds": 3.08, "error": null, "decisions": [], "verify_seconds": 22.83}
+{"meeting_id": "ES2002b", "chunk": 8, "segments": 20, "seconds": 3.47, "error": null, "decisions": [], "verify_seconds": 33.37}
+{"meeting_id": "ES2002b", "chunk": 9, "segments": 20, "seconds": 2.65, "error": null, "decisions": [], "verify_seconds": 13.72}
+{"meeting_id": "ES2002b", "chunk": 10, "segments": 20, "seconds": 3.35, "error": null, "decisions": [], "verify_seconds": 26.92}
+{"meeting_id": "ES2002b", "chunk": 11, "segments": 20, "seconds": 2.9, "error": null, "decisions": [], "verify_seconds": 29.6}
+{"meeting_id": "ES2002b", "chunk": 12, "segments": 20, "seconds": 3.42, "error": null, "decisions": [], "verify_seconds": 27.52}
+{"meeting_id": "ES2002b", "chunk": 13, "segments": 20, "seconds": 2.83, "error": null, "decisions": [], "verify_seconds": 27.91}
+{"meeting_id": "ES2002b", "chunk": 14, "segments": 20, "seconds": 3.59, "error": null, "decisions": [], "verify_seconds": 27.36}
+{"meeting_id": "ES2002b", "chunk": 15, "segments": 20, "seconds": 3.03, "error": null, "decisions": [], "verify_seconds": 25.79}
+{"meeting_id": "ES2002b", "chunk": 16, "segments": 20, "seconds": 3.68, "error": null, "decisions": [], "verify_seconds": 23.49}
+{"meeting_id": "ES2002b", "chunk": 17, "segments": 20, "seconds": 3.54, "error": null, "decisions": [], "verify_seconds": 27.06}
+{"meeting_id": "ES2002b", "chunk": 18, "segments": 20, "seconds": 3.77, "error": null, "decisions": [], "verify_seconds": 28.74}
+{"meeting_id": "ES2002b", "chunk": 19, "segments": 20, "seconds": 2.19, "error": null, "decisions": [], "verify_seconds": 15.14}
+{"meeting_id": "ES2002b", "chunk": 20, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 25.31}
+{"meeting_id": "ES2002b", "chunk": 21, "segments": 20, "seconds": 3.22, "error": null, "decisions": [], "verify_seconds": 28.83}
+{"meeting_id": "ES2002b", "chunk": 22, "segments": 20, "seconds": 3.11, "error": null, "decisions": [], "verify_seconds": 27.17}
+{"meeting_id": "ES2002b", "chunk": 23, "segments": 20, "seconds": 3.47, "error": null, "decisions": [], "verify_seconds": 32.03}
+{"meeting_id": "ES2002b", "chunk": 24, "segments": 20, "seconds": 3.23, "error": null, "decisions": [], "verify_seconds": 26.71}
+{"meeting_id": "ES2002b", "chunk": 25, "segments": 20, "seconds": 2.1, "error": null, "decisions": [], "verify_seconds": 12.79}
+{"meeting_id": "ES2002b", "chunk": 26, "segments": 20, "seconds": 3.22, "error": null, "decisions": [{"text": "Instead of focusing on specific features, the team should focus on usability and basic functionality.", "evidence_segment_ids": [534], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 24.37}
+{"meeting_id": "ES2002b", "chunk": 27, "segments": 20, "seconds": 3.33, "error": null, "decisions": [{"text": "The team will focus on the function of the product rather than its technology.", "evidence_segment_ids": [544], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 29.6}
+{"meeting_id": "ES2002b", "chunk": 28, "segments": 20, "seconds": 3.22, "error": null, "decisions": [], "verify_seconds": 23.56}
+{"meeting_id": "ES2002b", "chunk": 29, "segments": 20, "seconds": 3.11, "error": null, "decisions": [], "verify_seconds": 31.27}
+{"meeting_id": "ES2002b", "chunk": 30, "segments": 20, "seconds": 3.58, "error": null, "decisions": [], "verify_seconds": 30.83}
+{"meeting_id": "ES2002b", "chunk": 31, "segments": 20, "seconds": 3.23, "error": null, "decisions": [], "verify_seconds": 31.77}
+{"meeting_id": "ES2002b", "chunk": 32, "segments": 20, "seconds": 3.74, "error": null, "decisions": [], "verify_seconds": 31.46}
+{"meeting_id": "ES2002b", "chunk": 33, "segments": 20, "seconds": 3.02, "error": null, "decisions": [], "verify_seconds": 27.7}
+{"meeting_id": "ES2002b", "chunk": 34, "segments": 20, "seconds": 3.49, "error": null, "decisions": [], "verify_seconds": 27.85}
+{"meeting_id": "ES2002b", "chunk": 35, "segments": 20, "seconds": 3.07, "error": null, "decisions": [], "verify_seconds": 28.13}
+{"meeting_id": "ES2002b", "chunk": 36, "segments": 20, "seconds": 3.41, "error": null, "decisions": [], "verify_seconds": 29.62}
+{"meeting_id": "ES2002b", "chunk": 37, "segments": 20, "seconds": 2.29, "error": null, "decisions": [], "verify_seconds": 17.55}
+{"meeting_id": "ES2002b", "chunk": 38, "segments": 20, "seconds": 3.2, "error": "The local model cited transcript segments that do not exist.", "decisions": [], "verify_seconds": 0.0}
+{"meeting_id": "ES2002b", "chunk": 39, "segments": 20, "seconds": 3.43, "error": null, "decisions": [], "verify_seconds": 31.16}
+{"meeting_id": "ES2002b", "chunk": 40, "segments": 20, "seconds": 3.85, "error": null, "decisions": [{"text": "The remote will be aimed at the 15-35 age bracket.", "evidence_segment_ids": [817], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 29.24}
+{"meeting_id": "ES2002b", "chunk": 41, "segments": 20, "seconds": 3.35, "error": null, "decisions": [], "verify_seconds": 28.06}
+{"meeting_id": "ES2002b", "chunk": 42, "segments": 20, "seconds": 3.48, "error": null, "decisions": [], "verify_seconds": 31.08}
+{"meeting_id": "ES2002b", "chunk": 43, "segments": 20, "seconds": 3.5, "error": null, "decisions": [], "verify_seconds": 28.12}
+{"meeting_id": "ES2002b", "chunk": 44, "segments": 20, "seconds": 3.54, "error": null, "decisions": [{"text": "The product will be divided into three main categories: device functions, user interface design, and marketing.", "evidence_segment_ids": [892], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}, {"text": "Anything not covered in the three buckets can be discussed separately.", "evidence_segment_ids": [892], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 17.12}
+{"meeting_id": "ES2002b", "chunk": 45, "segments": 20, "seconds": 3.35, "error": null, "decisions": [], "verify_seconds": 25.63}
+{"meeting_id": "ES2002b", "chunk": 46, "segments": 20, "seconds": 3.1, "error": null, "decisions": [], "verify_seconds": 27.74}
+{"meeting_id": "ES2002b", "chunk": 47, "segments": 20, "seconds": 3.23, "error": null, "decisions": [], "verify_seconds": 28.97}
+{"meeting_id": "ES2002b", "chunk": 48, "segments": 16, "seconds": 2.98, "error": null, "decisions": [], "verify_seconds": 24.92}
+{"meeting_id": "ES2002c", "chunk": 0, "segments": 20, "seconds": 2.04, "error": null, "decisions": [{"text": "The target group is 15-35.", "evidence_segment_ids": [17], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 8.69}
+{"meeting_id": "ES2002c", "chunk": 1, "segments": 20, "seconds": 3.59, "error": null, "decisions": [{"text": "The remote will be non-rechargeable battery-powered.", "evidence_segment_ids": [20], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 24.1}
+{"meeting_id": "ES2002c", "chunk": 2, "segments": 20, "seconds": 2.96, "error": null, "decisions": [], "verify_seconds": 27.18}
+{"meeting_id": "ES2002c", "chunk": 3, "segments": 20, "seconds": 3.06, "error": null, "decisions": [], "verify_seconds": 30.85}
+{"meeting_id": "ES2002c", "chunk": 4, "segments": 20, "seconds": 4.08, "error": null, "decisions": [], "verify_seconds": 26.61}
+{"meeting_id": "ES2002c", "chunk": 5, "segments": 20, "seconds": 4.0, "error": null, "decisions": [], "verify_seconds": 27.83}
+{"meeting_id": "ES2002c", "chunk": 6, "segments": 20, "seconds": 3.8, "error": null, "decisions": [], "verify_seconds": 31.43}
+{"meeting_id": "ES2002c", "chunk": 7, "segments": 20, "seconds": 3.51, "error": null, "decisions": [], "verify_seconds": 24.99}
+{"meeting_id": "ES2002c", "chunk": 8, "segments": 20, "seconds": 3.6, "error": null, "decisions": [], "verify_seconds": 23.95}
+{"meeting_id": "ES2002c", "chunk": 9, "segments": 20, "seconds": 3.14, "error": null, "decisions": [], "verify_seconds": 24.22}
+{"meeting_id": "ES2002c", "chunk": 10, "segments": 20, "seconds": 3.41, "error": null, "decisions": [], "verify_seconds": 26.5}
+{"meeting_id": "ES2002c", "chunk": 11, "segments": 20, "seconds": 3.51, "error": null, "decisions": [], "verify_seconds": 27.86}
+{"meeting_id": "ES2002c", "chunk": 12, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 24.52}
+{"meeting_id": "ES2002c", "chunk": 13, "segments": 20, "seconds": 3.58, "error": null, "decisions": [], "verify_seconds": 31.99}
+{"meeting_id": "ES2002c", "chunk": 14, "segments": 20, "seconds": 3.02, "error": null, "decisions": [], "verify_seconds": 30.68}
+{"meeting_id": "ES2002c", "chunk": 15, "segments": 20, "seconds": 3.5, "error": null, "decisions": [], "verify_seconds": 26.54}
+{"meeting_id": "ES2002c", "chunk": 16, "segments": 20, "seconds": 3.82, "error": null, "decisions": [], "verify_seconds": 28.18}
+{"meeting_id": "ES2002c", "chunk": 17, "segments": 20, "seconds": 3.23, "error": null, "decisions": [], "verify_seconds": 33.69}
+{"meeting_id": "ES2002c", "chunk": 18, "segments": 20, "seconds": 3.48, "error": null, "decisions": [], "verify_seconds": 23.71}
+{"meeting_id": "ES2002c", "chunk": 19, "segments": 20, "seconds": 3.25, "error": null, "decisions": [], "verify_seconds": 27.19}
+{"meeting_id": "ES2002c", "chunk": 20, "segments": 20, "seconds": 3.52, "error": null, "decisions": [], "verify_seconds": 29.96}
+{"meeting_id": "ES2002c", "chunk": 21, "segments": 20, "seconds": 3.6, "error": null, "decisions": [], "verify_seconds": 35.62}
+{"meeting_id": "ES2002c", "chunk": 22, "segments": 20, "seconds": 3.25, "error": null, "decisions": [], "verify_seconds": 24.72}
+{"meeting_id": "ES2002c", "chunk": 23, "segments": 20, "seconds": 3.44, "error": null, "decisions": [], "verify_seconds": 30.66}
+{"meeting_id": "ES2002c", "chunk": 24, "segments": 20, "seconds": 3.43, "error": "The local model cited transcript segments that do not exist.", "decisions": [], "verify_seconds": 0.0}
+{"meeting_id": "ES2002c", "chunk": 25, "segments": 20, "seconds": 3.34, "error": null, "decisions": [], "verify_seconds": 21.04}
+{"meeting_id": "ES2002c", "chunk": 26, "segments": 20, "seconds": 3.78, "error": null, "decisions": [], "verify_seconds": 30.37}
+{"meeting_id": "ES2002c", "chunk": 27, "segments": 20, "seconds": 3.09, "error": null, "decisions": [], "verify_seconds": 25.85}
+{"meeting_id": "ES2002c", "chunk": 28, "segments": 20, "seconds": 3.85, "error": null, "decisions": [], "verify_seconds": 32.67}
+{"meeting_id": "ES2002c", "chunk": 29, "segments": 20, "seconds": 3.54, "error": null, "decisions": [], "verify_seconds": 31.98}
+{"meeting_id": "ES2002c", "chunk": 30, "segments": 20, "seconds": 2.32, "error": null, "decisions": [], "verify_seconds": 13.91}
+{"meeting_id": "ES2002c", "chunk": 31, "segments": 20, "seconds": 3.1, "error": null, "decisions": [], "verify_seconds": 26.51}
+{"meeting_id": "ES2002c", "chunk": 32, "segments": 20, "seconds": 3.59, "error": null, "decisions": [], "verify_seconds": 28.03}
+{"meeting_id": "ES2002c", "chunk": 33, "segments": 20, "seconds": 3.54, "error": null, "decisions": [], "verify_seconds": 28.58}
+{"meeting_id": "ES2002c", "chunk": 34, "segments": 20, "seconds": 3.19, "error": null, "decisions": [], "verify_seconds": 26.19}
+{"meeting_id": "ES2002c", "chunk": 35, "segments": 20, "seconds": 3.12, "error": null, "decisions": [], "verify_seconds": 28.74}
+{"meeting_id": "ES2002c", "chunk": 36, "segments": 20, "seconds": 3.2, "error": "The local model cited transcript segments that do not exist.", "decisions": [], "verify_seconds": 0.0}
+{"meeting_id": "ES2002c", "chunk": 37, "segments": 20, "seconds": 2.36, "error": null, "decisions": [], "verify_seconds": 13.9}
+{"meeting_id": "ES2002c", "chunk": 38, "segments": 20, "seconds": 3.1, "error": null, "decisions": [], "verify_seconds": 27.6}
+{"meeting_id": "ES2002c", "chunk": 39, "segments": 20, "seconds": 3.36, "error": null, "decisions": [], "verify_seconds": 34.24}
+{"meeting_id": "ES2002c", "chunk": 40, "segments": 20, "seconds": 3.27, "error": null, "decisions": [], "verify_seconds": 29.96}
+{"meeting_id": "ES2002c", "chunk": 41, "segments": 20, "seconds": 3.21, "error": null, "decisions": [], "verify_seconds": 28.74}
+{"meeting_id": "ES2002c", "chunk": 42, "segments": 20, "seconds": 3.04, "error": null, "decisions": [], "verify_seconds": 28.4}
+{"meeting_id": "ES2002c", "chunk": 43, "segments": 20, "seconds": 3.27, "error": null, "decisions": [], "verify_seconds": 31.4}
+{"meeting_id": "ES2002c", "chunk": 44, "segments": 20, "seconds": 3.07, "error": null, "decisions": [], "verify_seconds": 28.12}
+{"meeting_id": "ES2002c", "chunk": 45, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 26.64}
+{"meeting_id": "ES2002c", "chunk": 46, "segments": 20, "seconds": 3.17, "error": null, "decisions": [], "verify_seconds": 26.17}
+{"meeting_id": "ES2002c", "chunk": 47, "segments": 20, "seconds": 2.96, "error": null, "decisions": [{"text": "The buttons on the remote will be made of plastic and rubber.", "evidence_segment_ids": [952], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 27.49}
+{"meeting_id": "ES2002c", "chunk": 48, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 27.31}
+{"meeting_id": "ES2002c", "chunk": 49, "segments": 16, "seconds": 2.69, "error": null, "decisions": [], "verify_seconds": 23.81}
+{"meeting_id": "ES2002d", "chunk": 0, "segments": 20, "seconds": 3.97, "error": null, "decisions": [{"text": "The remote will be snowman shaped, no LCD display, no talk-back feature, kinetic power with rubber buttons, backlighting the buttons with LEDs through the casing, a jog dial, and incorporate the company slogan.", "evidence_segment_ids": [9, 10, 11, 12, 13, 14], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 22.89}
+{"meeting_id": "ES2002d", "chunk": 1, "segments": 20, "seconds": 3.41, "error": null, "decisions": [], "verify_seconds": 26.82}
+{"meeting_id": "ES2002d", "chunk": 2, "segments": 20, "seconds": 3.0, "error": null, "decisions": [], "verify_seconds": 30.23}
+{"meeting_id": "ES2002d", "chunk": 3, "segments": 20, "seconds": 2.75, "error": null, "decisions": [], "verify_seconds": 27.81}
+{"meeting_id": "ES2002d", "chunk": 4, "segments": 20, "seconds": 3.39, "error": null, "decisions": [], "verify_seconds": 24.28}
+{"meeting_id": "ES2002d", "chunk": 5, "segments": 20, "seconds": 3.22, "error": null, "decisions": [], "verify_seconds": 24.5}
+{"meeting_id": "ES2002d", "chunk": 6, "segments": 20, "seconds": 3.39, "error": null, "decisions": [{"text": "The jog-dial is used as an okay button.", "evidence_segment_ids": [130], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 25.25}
+{"meeting_id": "ES2002d", "chunk": 7, "segments": 20, "seconds": 3.12, "error": null, "decisions": [], "verify_seconds": 28.47}
+{"meeting_id": "ES2002d", "chunk": 8, "segments": 20, "seconds": 2.9, "error": null, "decisions": [], "verify_seconds": 31.05}
+{"meeting_id": "ES2002d", "chunk": 9, "segments": 20, "seconds": 3.09, "error": null, "decisions": [], "verify_seconds": 30.82}
+{"meeting_id": "ES2002d", "chunk": 10, "segments": 20, "seconds": 3.22, "error": null, "decisions": [], "verify_seconds": 28.34}
+{"meeting_id": "ES2002d", "chunk": 11, "segments": 20, "seconds": 2.74, "error": null, "decisions": [], "verify_seconds": 27.53}
+{"meeting_id": "ES2002d", "chunk": 12, "segments": 20, "seconds": 3.72, "error": null, "decisions": [{"text": "The remote will be double curved.", "evidence_segment_ids": [246], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 39.73}
+{"meeting_id": "ES2002d", "chunk": 13, "segments": 20, "seconds": 2.95, "error": null, "decisions": [{"text": "The remote will be made in one color.", "evidence_segment_ids": [260], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 20.66}
+{"meeting_id": "ES2002d", "chunk": 14, "segments": 20, "seconds": 3.14, "error": null, "decisions": [{"text": "The remote will have four buttons.", "evidence_segment_ids": [282, 283], "owner": null, "deadline": null, "reason": "complexity of twelve buttons", "tasks": [], "dependencies": []}], "verify_seconds": 26.64}
+{"meeting_id": "ES2002d", "chunk": 15, "segments": 20, "seconds": 2.92, "error": null, "decisions": [{"text": "The remote will be made of plastic.", "evidence_segment_ids": [301], "owner": null, "deadline": null, "reason": "cost", "tasks": [], "dependencies": []}], "verify_seconds": 24.73}
+{"meeting_id": "ES2002d", "chunk": 16, "segments": 20, "seconds": 3.27, "error": null, "decisions": [], "verify_seconds": 27.09}
+{"meeting_id": "ES2002d", "chunk": 17, "segments": 20, "seconds": 2.87, "error": null, "decisions": [{"text": "Remove the LCD display", "evidence_segment_ids": [346], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}, {"text": "Replace the advanced chip with a regular one", "evidence_segment_ids": [351], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 16.42}
+{"meeting_id": "ES2002d", "chunk": 18, "segments": 20, "seconds": 3.27, "error": null, "decisions": [], "verify_seconds": 25.12}
+{"meeting_id": "ES2002d", "chunk": 19, "segments": 20, "seconds": 3.06, "error": null, "decisions": [], "verify_seconds": 22.35}
+{"meeting_id": "ES2002d", "chunk": 20, "segments": 20, "seconds": 3.12, "error": null, "decisions": [], "verify_seconds": 26.47}
+{"meeting_id": "ES2002d", "chunk": 21, "segments": 20, "seconds": 3.07, "error": null, "decisions": [{"text": "The LCD will not be used.", "evidence_segment_ids": [426], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 27.28}
+{"meeting_id": "ES2002d", "chunk": 22, "segments": 20, "seconds": 2.9, "error": null, "decisions": [], "verify_seconds": 23.54}
+{"meeting_id": "ES2002d", "chunk": 23, "segments": 20, "seconds": 2.05, "error": null, "decisions": [{"text": "The remote will be 2.5 cm thick.", "evidence_segment_ids": [473], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 10.31}
+{"meeting_id": "ES2002d", "chunk": 24, "segments": 20, "seconds": 3.64, "error": null, "decisions": [], "verify_seconds": 27.5}
+{"meeting_id": "ES2002d", "chunk": 25, "segments": 20, "seconds": 2.86, "error": null, "decisions": [], "verify_seconds": 24.92}
+{"meeting_id": "ES2002d", "chunk": 26, "segments": 20, "seconds": 3.33, "error": null, "decisions": [{"text": "The design evaluation should be done before the manufacturing process.", "evidence_segment_ids": [521, 526], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}, {"text": "PowerPoint will be used to present the results of the design evaluation.", "evidence_segment_ids": [532, 534], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 24.36}
+{"meeting_id": "ES2002d", "chunk": 27, "segments": 20, "seconds": 3.06, "error": null, "decisions": [], "verify_seconds": 24.22}
+{"meeting_id": "ES2002d", "chunk": 28, "segments": 20, "seconds": 4.12, "error": null, "decisions": [], "verify_seconds": 24.92}
+{"meeting_id": "ES2002d", "chunk": 29, "segments": 20, "seconds": 3.12, "error": null, "decisions": [], "verify_seconds": 25.17}
+{"meeting_id": "ES2002d", "chunk": 30, "segments": 20, "seconds": 2.89, "error": null, "decisions": [], "verify_seconds": 23.69}
+{"meeting_id": "ES2002d", "chunk": 31, "segments": 20, "seconds": 2.9, "error": null, "decisions": [], "verify_seconds": 23.68}
+{"meeting_id": "ES2002d", "chunk": 32, "segments": 20, "seconds": 2.95, "error": null, "decisions": [], "verify_seconds": 26.07}
+{"meeting_id": "ES2002d", "chunk": 33, "segments": 20, "seconds": 2.8, "error": null, "decisions": [{"text": "The remote will have two buttons.", "evidence_segment_ids": [665], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 23.4}
+{"meeting_id": "ES2002d", "chunk": 34, "segments": 20, "seconds": 3.13, "error": null, "decisions": [], "verify_seconds": 29.83}
+{"meeting_id": "ES2002d", "chunk": 35, "segments": 20, "seconds": 3.46, "error": null, "decisions": [], "verify_seconds": 29.92}
+{"meeting_id": "ES2002d", "chunk": 36, "segments": 20, "seconds": 3.11, "error": null, "decisions": [{"text": "Industrial Design: The remote will have a hundred pound pen as its logo.", "evidence_segment_ids": [734], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 23.79}
+{"meeting_id": "ES2002d", "chunk": 37, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 32.07}
+{"meeting_id": "ES2002d", "chunk": 38, "segments": 20, "seconds": 3.05, "error": null, "decisions": [{"text": "The project evaluation should be included in the minutes.", "evidence_segment_ids": [769], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 22.09}
+{"meeting_id": "ES2002d", "chunk": 39, "segments": 20, "seconds": 3.11, "error": null, "decisions": [], "verify_seconds": 26.11}
+{"meeting_id": "ES2002d", "chunk": 40, "segments": 20, "seconds": 3.53, "error": null, "decisions": [], "verify_seconds": 26.26}
+{"meeting_id": "ES2002d", "chunk": 41, "segments": 20, "seconds": 3.55, "error": null, "decisions": [], "verify_seconds": 29.96}
+{"meeting_id": "ES2002d", "chunk": 42, "segments": 20, "seconds": 3.54, "error": null, "decisions": [], "verify_seconds": 31.74}
+{"meeting_id": "ES2002d", "chunk": 43, "segments": 20, "seconds": 3.33, "error": null, "decisions": [], "verify_seconds": 25.79}
+{"meeting_id": "ES2002d", "chunk": 44, "segments": 20, "seconds": 3.37, "error": "The local model cited transcript segments that do not exist.", "decisions": [], "verify_seconds": 0.0}
+{"meeting_id": "ES2002d", "chunk": 45, "segments": 20, "seconds": 3.42, "error": null, "decisions": [], "verify_seconds": 24.38}
+{"meeting_id": "ES2002d", "chunk": 46, "segments": 20, "seconds": 3.93, "error": null, "decisions": [], "verify_seconds": 30.48}
+{"meeting_id": "ES2002d", "chunk": 47, "segments": 20, "seconds": 3.41, "error": null, "decisions": [], "verify_seconds": 28.62}
+{"meeting_id": "ES2002d", "chunk": 48, "segments": 20, "seconds": 3.18, "error": null, "decisions": [], "verify_seconds": 25.07}
+{"meeting_id": "ES2002d", "chunk": 49, "segments": 20, "seconds": 3.51, "error": null, "decisions": [], "verify_seconds": 31.77}
+{"meeting_id": "ES2002d", "chunk": 50, "segments": 20, "seconds": 3.61, "error": null, "decisions": [], "verify_seconds": 27.5}
+{"meeting_id": "ES2002d", "chunk": 51, "segments": 20, "seconds": 2.58, "error": null, "decisions": [], "verify_seconds": 15.03}
+{"meeting_id": "ES2002d", "chunk": 52, "segments": 20, "seconds": 3.21, "error": null, "decisions": [], "verify_seconds": 31.09}
+{"meeting_id": "ES2002d", "chunk": 53, "segments": 20, "seconds": 3.15, "error": null, "decisions": [], "verify_seconds": 33.27}
+{"meeting_id": "ES2002d", "chunk": 54, "segments": 20, "seconds": 3.19, "error": null, "decisions": [], "verify_seconds": 27.13}
+{"meeting_id": "ES2002d", "chunk": 55, "segments": 20, "seconds": 3.02, "error": null, "decisions": [], "verify_seconds": 30.04}
+{"meeting_id": "ES2002d", "chunk": 56, "segments": 20, "seconds": 3.12, "error": null, "decisions": [], "verify_seconds": 22.58}
+{"meeting_id": "ES2002d", "chunk": 57, "segments": 20, "seconds": 3.33, "error": null, "decisions": [], "verify_seconds": 26.04}
+{"meeting_id": "ES2002d", "chunk": 58, "segments": 20, "seconds": 3.26, "error": null, "decisions": [], "verify_seconds": 28.83}
+{"meeting_id": "ES2002d", "chunk": 59, "segments": 20, "seconds": 2.98, "error": null, "decisions": [{"text": "The project costs are within budget and the product has been evaluated.", "evidence_segment_ids": [1182], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 23.79}
+{"meeting_id": "ES2002d", "chunk": 60, "segments": 20, "seconds": 2.99, "error": null, "decisions": [], "verify_seconds": 24.55}
+{"meeting_id": "ES2002d", "chunk": 61, "segments": 20, "seconds": 2.99, "error": null, "decisions": [], "verify_seconds": 26.36}
+{"meeting_id": "ES2002d", "chunk": 62, "segments": 20, "seconds": 3.19, "error": null, "decisions": [], "verify_seconds": 31.49}
+{"meeting_id": "ES2002d", "chunk": 63, "segments": 20, "seconds": 3.09, "error": null, "decisions": [{"text": "Play-Doh engages all your senses (sight, touch).", "evidence_segment_ids": [1267], "owner": null, "deadline": null, "reason": null, "tasks": [], "dependencies": []}], "verify_seconds": 26.45}
+{"meeting_id": "ES2002d", "chunk": 64, "segments": 20, "seconds": 3.15, "error": null, "decisions": [], "verify_seconds": 28.79}
+{"meeting_id": "ES2002d", "chunk": 65, "segments": 5, "seconds": 1.46, "error": null, "decisions": [], "verify_seconds": 12.8}

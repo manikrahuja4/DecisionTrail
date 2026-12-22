@@ -21,9 +21,16 @@ DEFAULT_SETTINGS = {
     "extraction_model": None,       # filled from DECISIONTRAIL_OLLAMA_MODEL
     "verifier_model": None,         # defaults to the extraction model
     "embedding_model": "",          # optional Ollama embedding model; BM25 when blank
+    "tracking_model": "",           # model for the per-decision check; blank uses the verifier model
+    "linking_method": "statement",  # "decision": one check per earlier decision (best with qwen2.5:7b as the
+                                    # tracking model); "statement": per statement, the method before 19 December
     "similarity_threshold": 0.35,   # minimum retrieval score for a candidate link
     "confidence_threshold": 0.75,   # verifier confidence needed to apply a link automatically
     "verify_extraction": False,     # second local pass that re-checks each extracted decision
+    "task_model": "",               # optional separate task pass (e.g. the focused fine-tuned model); off when blank
+    "decision_line_model": "",      # optional per-line decision finder (the focused model); off when blank
+    "decision_line_threshold": 0.5, # its cut-off on P(settled); 0.5 is the model's own yes/no
+    "decision_line_review_threshold": 0.4,  # unsure lines from here up to the cut-off go to review; >= cut-off: off
     "use_detector": True,           # two-step extraction when the decision-line detector is installed
     "detector_threshold": None,     # override of the detector's validated threshold (0-1)
 }
@@ -349,6 +356,13 @@ class TrackingStore:
                 "SELECT 1 FROM evidence WHERE meeting_id=? AND segment_id=? AND "
                 "(decision_id=? OR task_id=?) LIMIT 1", (meeting_id, segment_id, decision_id, task_id)
             ).fetchone() is not None
+
+    def task_evidence_segments(self, meeting_id):
+        """Lines of this meeting that already back a task, so a second task pass does not repeat them."""
+        with self.connection() as db:
+            return {row["segment_id"] for row in db.execute(
+                "SELECT e.segment_id FROM evidence e JOIN tasks t ON t.id=e.task_id "
+                "WHERE e.meeting_id=? AND t.archived_at IS NULL", (meeting_id,))}
 
     def last_manual_change(self, decision_id):
         with self.connection() as db:

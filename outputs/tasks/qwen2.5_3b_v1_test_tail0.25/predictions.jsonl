@@ -1,0 +1,259 @@
+{"meeting_id": "ES2014a", "start": 0, "seconds": 7.13, "error": null, "tasks": [{"evidence_segment_id": 232, "kind": "assigned", "assignee": "Project Manager", "title": "Make better instructions"}]}
+{"meeting_id": "ES2014a", "start": 20, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "ES2014a", "start": 40, "seconds": 11.44, "error": null, "tasks": [{"evidence_segment_id": 272, "kind": "assigned", "assignee": "Marketing", "title": "Send user requirement specification"}, {"evidence_segment_id": 274, "kind": "other", "assignee": null, "title": "Are objectives clear?"}, {"evidence_segment_id": 276, "kind": "volunteered", "assignee": "Marketing", "title": "Write up minutes for next meeting"}, {"evidence_segment_id": 278, "kind": "other", "assignee": null, "title": "Are objectives clear?"}, {"evidence_segment_id": 281, "kind": "suggestion", "assignee": null, "title": "Design rem remote"}]}
+{"meeting_id": "ES2014a", "start": 60, "seconds": 4.26, "error": null, "tasks": [{"evidence_segment_id": 295, "kind": "assigned", "assignee": "Project Manager", "title": "Take minutes"}]}
+{"meeting_id": "ES2014b", "start": 0, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 20, "seconds": 5.11, "error": null, "tasks": [{"evidence_segment_id": 647, "kind": "assigned", "assignee": "User Interface Designer", "title": "Keep a hidden panel"}]}
+{"meeting_id": "ES2014b", "start": 40, "seconds": 2.91, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 60, "seconds": 2.48, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 80, "seconds": 8.04, "error": null, "tasks": [{"evidence_segment_id": 706, "kind": "assigned", "assignee": "Industrial Designer", "title": "Add a mute button"}, {"evidence_segment_id": 708, "kind": "assigned", "assignee": "User Interface Designer", "title": "Add a mute button"}, {"evidence_segment_id": 710, "kind": "assigned", "assignee": "Marketing Expert", "title": "Add a power button"}]}
+{"meeting_id": "ES2014b", "start": 100, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 120, "seconds": 2.6, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 140, "seconds": 2.91, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 160, "seconds": 3.26, "error": null, "tasks": []}
+{"meeting_id": "ES2014b", "start": 180, "seconds": 5.13, "error": null, "tasks": [{"evidence_segment_id": 810, "kind": "assigned", "assignee": "Project Manager", "title": "Do the minutes of the meeting"}]}
+{"meeting_id": "ES2014b", "start": 200, "seconds": 1.12, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 0, "seconds": 3.21, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 20, "seconds": 3.29, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 40, "seconds": 2.98, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 60, "seconds": 3.21, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 80, "seconds": 3.23, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 100, "seconds": 4.84, "error": null, "tasks": [{"evidence_segment_id": 770, "kind": "assigned", "assignee": "Project Manager", "title": "Decide on the kinetic power supply"}]}
+{"meeting_id": "ES2014c", "start": 120, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 140, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 160, "seconds": 6.67, "error": null, "tasks": [{"evidence_segment_id": 825, "kind": "assigned", "assignee": "Marketing Expert", "title": "Make the standby button shape an apple"}, {"evidence_segment_id": 832, "kind": "assigned", "assignee": "Industrial Designer", "title": "Design the standby button shape as an apple"}]}
+{"meeting_id": "ES2014c", "start": 180, "seconds": 2.52, "error": null, "tasks": []}
+{"meeting_id": "ES2014c", "start": 200, "seconds": 4.76, "error": null, "tasks": [{"evidence_segment_id": 872, "kind": "assigned", "assignee": "Project Manager", "title": "Get these things sorted out"}]}
+{"meeting_id": "ES2014d", "start": 0, "seconds": 2.86, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 20, "seconds": 6.63, "error": null, "tasks": [{"evidence_segment_id": 878, "kind": "other", "assignee": null, "title": "Saved two Euros on that."}, {"evidence_segment_id": 895, "kind": "other", "assignee": null, "title": "So were we aiming for a certain target on that scale?"}]}
+{"meeting_id": "ES2014d", "start": 40, "seconds": 2.61, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 60, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 80, "seconds": 5.75, "error": null, "tasks": [{"evidence_segment_id": 946, "kind": "assigned", "assignee": "Marketing Expert", "title": "Send you the minutes"}]}
+{"meeting_id": "ES2014d", "start": 100, "seconds": 2.66, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 120, "seconds": 3.35, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 140, "seconds": 4.44, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 160, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 180, "seconds": 2.93, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 200, "seconds": 5.06, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 220, "seconds": 5.28, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 240, "seconds": 3.32, "error": null, "tasks": []}
+{"meeting_id": "ES2014d", "start": 260, "seconds": 4.55, "error": null, "tasks": [{"evidence_segment_id": 1131, "kind": "assigned", "assignee": "Project Manager", "title": "Complete final questionnaire and meeting summary"}]}
+{"meeting_id": "ES2014d", "start": 280, "seconds": 1.18, "error": null, "tasks": []}
+{"meeting_id": "ES2015a", "start": 0, "seconds": 3.32, "error": null, "tasks": []}
+{"meeting_id": "ES2015a", "start": 20, "seconds": 6.8, "error": null, "tasks": [{"evidence_segment_id": 307, "kind": "assigned", "assignee": "Marketing Expert", "title": "Shape the remote control like a conch shell"}, {"evidence_segment_id": 310, "kind": "assigned", "assignee": "Marketing Expert", "title": "Design the remote control as a shell-shaped remote"}]}
+{"meeting_id": "ES2015a", "start": 40, "seconds": 3.33, "error": null, "tasks": []}
+{"meeting_id": "ES2015a", "start": 60, "seconds": 6.46, "error": null, "tasks": [{"evidence_segment_id": 342, "kind": "assigned", "assignee": "Industrial Designer", "title": "Think about what to present"}, {"evidence_segment_id": 343, "kind": "assigned", "assignee": "Industrial Designer", "title": "Bring to the meeting"}]}
+{"meeting_id": "ES2015a", "start": 80, "seconds": 5.43, "error": null, "tasks": [{"evidence_segment_id": 359, "kind": "assigned", "assignee": "Marketing Expert", "title": "Get specific instructions"}, {"evidence_segment_id": 360, "kind": "assigned", "assignee": "Marketing Expert", "title": "Get specific instructions"}]}
+{"meeting_id": "ES2015b", "start": 0, "seconds": 8.29, "error": null, "tasks": [{"evidence_segment_id": 773, "kind": "assigned", "assignee": "Project Manager", "title": "Hmm"}, {"evidence_segment_id": 778, "kind": "assigned", "assignee": "Heather", "title": "like how it should be accessible to everybody"}, {"evidence_segment_id": 781, "kind": "assigned", "assignee": "Heather", "title": "big buttons, for people you are visually impaired"}]}
+{"meeting_id": "ES2015b", "start": 20, "seconds": 2.97, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 40, "seconds": 5.21, "error": null, "tasks": [{"evidence_segment_id": 820, "kind": "assigned", "assignee": "Marketing Expert", "title": "Add self-timer lighting feature"}]}
+{"meeting_id": "ES2015b", "start": 60, "seconds": 3.36, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 80, "seconds": 3.32, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 100, "seconds": 2.98, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 120, "seconds": 10.08, "error": null, "tasks": [{"evidence_segment_id": 887, "kind": "assigned", "assignee": "Marketing Expert", "title": "Look at the budget"}, {"evidence_segment_id": 888, "kind": "assigned", "assignee": "Marketing Expert", "title": "Look at the budget"}, {"evidence_segment_id": 897, "kind": "assigned", "assignee": "Industrial Designer", "title": "Light up things"}, {"evidence_segment_id": 901, "kind": "assigned", "assignee": "User Interface Designer", "title": "Put the Real Reaction symbol as glow-in-the-dark"}]}
+{"meeting_id": "ES2015b", "start": 140, "seconds": 2.59, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 160, "seconds": 6.58, "error": null, "tasks": [{"evidence_segment_id": 931, "kind": "volunteered", "assignee": "Marketing Expert", "title": "personalising the remote control"}, {"evidence_segment_id": 940, "kind": "volunteered", "assignee": "Project Manager", "title": "like an iPod"}]}
+{"meeting_id": "ES2015b", "start": 180, "seconds": 2.62, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 200, "seconds": 2.63, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 220, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "ES2015b", "start": 240, "seconds": 2.1, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 0, "seconds": 2.53, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 20, "seconds": 4.13, "error": null, "tasks": [{"evidence_segment_id": 777, "kind": "assigned", "assignee": "User Interface Designer", "title": "User interface concept"}]}
+{"meeting_id": "ES2015c", "start": 40, "seconds": 2.45, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 60, "seconds": 3.34, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 80, "seconds": 2.48, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 100, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 120, "seconds": 2.99, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 140, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 160, "seconds": 4.63, "error": null, "tasks": [{"evidence_segment_id": 928, "kind": "assigned", "assignee": "Poppy", "title": "Working on the look-and-feel design"}]}
+{"meeting_id": "ES2015c", "start": 180, "seconds": 9.33, "error": null, "tasks": [{"evidence_segment_id": 936, "kind": "assigned", "assignee": "Poppy and Tara", "title": "Work together on user interface design using modelling clay"}, {"evidence_segment_id": 937, "kind": "assigned", "assignee": "Poppy and Tara", "title": "Work together on user interface design using modelling clay"}, {"evidence_segment_id": 937, "kind": "assigned", "assignee": "Poppy and Tara", "title": "Work together on user interface design using modelling clay"}]}
+{"meeting_id": "ES2015c", "start": 200, "seconds": 2.97, "error": null, "tasks": []}
+{"meeting_id": "ES2015c", "start": 220, "seconds": 4.64, "error": null, "tasks": [{"evidence_segment_id": 988, "kind": "assigned", "assignee": "Industrial Designer", "title": "Stick to the fruit and veggie theme"}]}
+{"meeting_id": "ES2015c", "start": 240, "seconds": 1.4, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 0, "seconds": 2.53, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 20, "seconds": 3.9, "error": null, "tasks": [{"evidence_segment_id": 924, "kind": "assigned", "assignee": "Project Manager", "title": "Go to shared folder"}]}
+{"meeting_id": "ES2015d", "start": 40, "seconds": 6.63, "error": null, "tasks": [{"evidence_segment_id": 929, "kind": "assigned", "assignee": "Marketing Expert", "title": "Are you gonna do that?"}, {"evidence_segment_id": 936, "kind": "assigned", "assignee": "User Interface Designer", "title": "Yeah."}, {"evidence_segment_id": 937, "kind": "assigned", "assignee": "Industrial Designer", "title": "Production costs."}]}
+{"meeting_id": "ES2015d", "start": 60, "seconds": 4.14, "error": null, "tasks": [{"evidence_segment_id": 961, "kind": "assigned", "assignee": "Industrial Designer", "title": "Look up at the screen"}]}
+{"meeting_id": "ES2015d", "start": 80, "seconds": 2.18, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 100, "seconds": 2.56, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 120, "seconds": 2.97, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 140, "seconds": 2.91, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 160, "seconds": 2.97, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 180, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 200, "seconds": 2.96, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 220, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 240, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 260, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "ES2015d", "start": 280, "seconds": 2.09, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 0, "seconds": 3.81, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 20, "seconds": 2.51, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 40, "seconds": 2.85, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 60, "seconds": 3.22, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 80, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "ES2016a", "start": 100, "seconds": 4.85, "error": null, "tasks": [{"evidence_segment_id": 485, "kind": "assigned", "assignee": "User Interface Designer", "title": "It says on there what we need to do for the next meeting"}]}
+{"meeting_id": "ES2016a", "start": 120, "seconds": 1.03, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 0, "seconds": 4.78, "error": null, "tasks": [{"evidence_segment_id": 569, "kind": "assigned", "assignee": "Project Manager", "title": "Add a menu button"}]}
+{"meeting_id": "ES2016b", "start": 20, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 40, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 60, "seconds": 2.99, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 80, "seconds": 2.62, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 100, "seconds": 3.22, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 120, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 140, "seconds": 4.66, "error": null, "tasks": [{"evidence_segment_id": 708, "kind": "assigned", "assignee": "Marketing Expert", "title": "Watch trends"}]}
+{"meeting_id": "ES2016b", "start": 160, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "ES2016b", "start": 180, "seconds": 0.9, "error": null, "tasks": []}
+{"meeting_id": "ES2016c", "start": 0, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "ES2016c", "start": 20, "seconds": 4.96, "error": null, "tasks": [{"evidence_segment_id": 464, "kind": "assigned", "assignee": "User Interface Designer", "title": "We could have a variety of options here."}]}
+{"meeting_id": "ES2016c", "start": 40, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "ES2016c", "start": 60, "seconds": 10.93, "error": null, "tasks": [{"evidence_segment_id": 504, "kind": "assigned", "assignee": "Project Manager", "title": "Decide on components concept"}, {"evidence_segment_id": 505, "kind": "assigned", "assignee": "Project Manager", "title": "Decide on energy source"}, {"evidence_segment_id": 506, "kind": "assigned", "assignee": "Project Manager", "title": "Decide on case material"}, {"evidence_segment_id": 507, "kind": "assigned", "assignee": "Project Manager", "title": "Decide on case shape"}]}
+{"meeting_id": "ES2016c", "start": 80, "seconds": 3.26, "error": null, "tasks": []}
+{"meeting_id": "ES2016c", "start": 100, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "ES2016c", "start": 120, "seconds": 10.4, "error": null, "tasks": [{"evidence_segment_id": 559, "kind": "assigned", "assignee": "Ryan", "title": "Work on the user interface design"}, {"evidence_segment_id": 560, "kind": "assigned", "assignee": "Manuel", "title": "Work on the look-and-feel design"}, {"evidence_segment_id": 563, "kind": "assigned", "assignee": "Corrine", "title": "Get a product evaluation"}, {"evidence_segment_id": 564, "kind": "assigned", "assignee": "Corrine", "title": "Play with the modelling components and get a prototype"}]}
+{"meeting_id": "ES2016c", "start": 140, "seconds": 0.66, "error": null, "tasks": []}
+{"meeting_id": "ES2016d", "start": 0, "seconds": 4.49, "error": null, "tasks": [{"evidence_segment_id": 504, "kind": "assigned", "assignee": "Project Manager", "title": "Charge nothing for the button supplements"}]}
+{"meeting_id": "ES2016d", "start": 20, "seconds": 3.3, "error": null, "tasks": []}
+{"meeting_id": "ES2016d", "start": 40, "seconds": 7.46, "error": null, "tasks": [{"evidence_segment_id": 541, "kind": "assigned", "assignee": "Industrial Designer", "title": "Remove the LCD display"}, {"evidence_segment_id": 547, "kind": "assigned", "assignee": "User Interface Designer", "title": "Remove the LCD display"}, {"evidence_segment_id": 551, "kind": "assigned", "assignee": "Project Manager", "title": "Remove the screen"}]}
+{"meeting_id": "ES2016d", "start": 60, "seconds": 3.66, "error": null, "tasks": []}
+{"meeting_id": "ES2016d", "start": 80, "seconds": 5.09, "error": null, "tasks": [{"evidence_segment_id": 592, "kind": "assigned", "assignee": "Project Manager", "title": "Complete project evaluation"}]}
+{"meeting_id": "ES2016d", "start": 100, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "ES2016d", "start": 120, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "ES2016d", "start": 140, "seconds": 4.47, "error": null, "tasks": [{"evidence_segment_id": 649, "kind": "assigned", "assignee": "Project Manager", "title": "Complete the final questionnaire and meeting summary"}]}
+{"meeting_id": "ES2016d", "start": 160, "seconds": 1.15, "error": null, "tasks": []}
+{"meeting_id": "IS1005a", "start": 0, "seconds": 2.95, "error": null, "tasks": []}
+{"meeting_id": "IS1005a", "start": 20, "seconds": 4.88, "error": null, "tasks": [{"evidence_segment_id": 221, "kind": "assigned", "assignee": "Interface developer", "title": "Work on the design of the remote control"}]}
+{"meeting_id": "IS1005a", "start": 40, "seconds": 6.81, "error": null, "tasks": [{"evidence_segment_id": 247, "kind": "assigned", "assignee": "User Interface Designer", "title": "Work on the technical functions of the remote control"}, {"evidence_segment_id": 250, "kind": "assigned", "assignee": "Marketing Manager (Bob)", "title": "Find the user requirements for the remote control"}]}
+{"meeting_id": "IS1005a", "start": 60, "seconds": 0.93, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 0, "seconds": 2.53, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 20, "seconds": 3.37, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 40, "seconds": 3.27, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 60, "seconds": 6.46, "error": null, "tasks": [{"evidence_segment_id": 565, "kind": "assigned", "assignee": "Industrial Designer", "title": "Decision of the power button"}, {"evidence_segment_id": 566, "kind": "volunteered", "assignee": "Marketing Expert", "title": "I think a button"}]}
+{"meeting_id": "IS1005b", "start": 80, "seconds": 2.54, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 100, "seconds": 3.32, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 120, "seconds": 3.26, "error": null, "tasks": []}
+{"meeting_id": "IS1005b", "start": 140, "seconds": 9.81, "error": null, "tasks": [{"evidence_segment_id": 647, "kind": "assigned", "assignee": "Project Manager", "title": "Take minutes"}, {"evidence_segment_id": 648, "kind": "assigned", "assignee": "Marketing Expert", "title": "Receive specific instruction"}, {"evidence_segment_id": 648, "kind": "assigned", "assignee": "Industrial Designer", "title": "Receive specific instruction"}, {"evidence_segment_id": 648, "kind": "assigned", "assignee": "User Interface Designer", "title": "Receive specific instruction"}]}
+{"meeting_id": "IS1005b", "start": 160, "seconds": 0.71, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 0, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 20, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 40, "seconds": 3.92, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 60, "seconds": 2.93, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 80, "seconds": 4.3, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 100, "seconds": 3.31, "error": null, "tasks": []}
+{"meeting_id": "IS1005c", "start": 120, "seconds": 7.12, "error": null, "tasks": [{"evidence_segment_id": 587, "kind": "assigned", "assignee": "Industrial Manager", "title": "Work on the look and feel design"}, {"evidence_segment_id": 588, "kind": "assigned", "assignee": "User Interface Manager", "title": "Work on the user interface device"}, {"evidence_segment_id": 589, "kind": "assigned", "assignee": "Marketing Expert", "title": "Do the first project evaluation"}]}
+{"meeting_id": "IS1005c", "start": 140, "seconds": 3.7, "error": null, "tasks": [{"evidence_segment_id": 596, "kind": "assigned", "assignee": "Hamed and Peter", "title": "Work on a first prototype"}]}
+{"meeting_id": "TS3007a", "start": 0, "seconds": 3.22, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 20, "seconds": 2.51, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 40, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 60, "seconds": 3.26, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 80, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 100, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 120, "seconds": 2.47, "error": null, "tasks": []}
+{"meeting_id": "TS3007a", "start": 140, "seconds": 4.28, "error": null, "tasks": [{"evidence_segment_id": 642, "kind": "assigned", "assignee": "Project Manager", "title": "Receive specific instructions"}]}
+{"meeting_id": "TS3007a", "start": 160, "seconds": 0.79, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 0, "seconds": 3.19, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 20, "seconds": 2.54, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 40, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 60, "seconds": 3.21, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 80, "seconds": 2.54, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 100, "seconds": 2.96, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 120, "seconds": 4.88, "error": null, "tasks": [{"evidence_segment_id": 862, "kind": "assigned", "assignee": "Marketing Expert", "title": "Receive specific instructions for the next meeting"}]}
+{"meeting_id": "TS3007b", "start": 140, "seconds": 2.53, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 160, "seconds": 2.5, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 180, "seconds": 4.87, "error": null, "tasks": [{"evidence_segment_id": 923, "kind": "assigned", "assignee": "User Interface Designer", "title": "You all have the questionnaire again"}]}
+{"meeting_id": "TS3007b", "start": 200, "seconds": 2.47, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 220, "seconds": 2.52, "error": null, "tasks": []}
+{"meeting_id": "TS3007b", "start": 240, "seconds": 0.82, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 0, "seconds": 3.22, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 20, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 40, "seconds": 2.99, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 60, "seconds": 3.22, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 80, "seconds": 3.34, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 100, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 120, "seconds": 3.27, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 140, "seconds": 3.91, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 160, "seconds": 4.77, "error": null, "tasks": [{"evidence_segment_id": 907, "kind": "assigned", "assignee": "User Interface Designer", "title": "For the next meeting"}]}
+{"meeting_id": "TS3007c", "start": 180, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 200, "seconds": 2.6, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 220, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "TS3007c", "start": 240, "seconds": 0.67, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 0, "seconds": 3.29, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 20, "seconds": 3.21, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 40, "seconds": 8.17, "error": null, "tasks": [{"evidence_segment_id": 1155, "kind": "assigned", "assignee": "User Interface Designer", "title": "Draw it yourself"}, {"evidence_segment_id": 1162, "kind": "assigned", "assignee": "User Interface Designer", "title": "Type text"}, {"evidence_segment_id": 1168, "kind": "volunteered", "assignee": "Marketing Expert", "title": "Insert image"}]}
+{"meeting_id": "TS3007d", "start": 60, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 80, "seconds": 2.52, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 100, "seconds": 2.96, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 120, "seconds": 10.7, "error": null, "tasks": [{"evidence_segment_id": 1233, "kind": "assigned", "assignee": "User Interface Designer", "title": "Work on the presentation using PowerPoint"}, {"evidence_segment_id": 1234, "kind": "assigned", "assignee": "Project Manager", "title": "Prepare the presentation in advance"}, {"evidence_segment_id": 1235, "kind": "assigned", "assignee": "User Interface Designer", "title": "Prepare the drawings for the presentation"}, {"evidence_segment_id": 1236, "kind": "assigned", "assignee": "Project Manager", "title": "Prepare the flip-board for the presentation"}]}
+{"meeting_id": "TS3007d", "start": 140, "seconds": 3.84, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 160, "seconds": 4.88, "error": null, "tasks": [{"evidence_segment_id": 1286, "kind": "assigned", "assignee": "Project Manager", "title": "Prepare the end report"}]}
+{"meeting_id": "TS3007d", "start": 180, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 200, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 220, "seconds": 2.9, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 240, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 260, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 280, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 300, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 320, "seconds": 3.27, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 340, "seconds": 2.92, "error": null, "tasks": []}
+{"meeting_id": "TS3007d", "start": 360, "seconds": 1.86, "error": null, "tasks": []}
+{"meeting_id": "TS3012a", "start": 0, "seconds": 5.12, "error": null, "tasks": [{"evidence_segment_id": 299, "kind": "assigned", "assignee": "User Interface Designer", "title": "Design remote control, with our uh motto and all."}]}
+{"meeting_id": "TS3012a", "start": 20, "seconds": 3.28, "error": null, "tasks": []}
+{"meeting_id": "TS3012a", "start": 40, "seconds": 4.51, "error": null, "tasks": [{"evidence_segment_id": 335, "kind": "assigned", "assignee": "Project Manager", "title": "Review and finalize the selling price"}]}
+{"meeting_id": "TS3012a", "start": 60, "seconds": 2.92, "error": null, "tasks": []}
+{"meeting_id": "TS3012a", "start": 80, "seconds": 2.08, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 0, "seconds": 5.3, "error": null, "tasks": [{"evidence_segment_id": 1175, "kind": "assigned", "assignee": "User Interface Designer", "title": "Post designs on the product share"}]}
+{"meeting_id": "TS3012b", "start": 20, "seconds": 2.51, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 40, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 60, "seconds": 3.32, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 80, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 100, "seconds": 7.08, "error": null, "tasks": [{"evidence_segment_id": 1274, "kind": "assigned", "assignee": "Project Manager", "title": "Look at the possibilities for a remote control with speech recognition"}, {"evidence_segment_id": 1281, "kind": "assigned", "assignee": "Marketing Expert", "title": "Look at the possibilities for an L_C_D_"}]}
+{"meeting_id": "TS3012b", "start": 120, "seconds": 9.79, "error": null, "tasks": [{"evidence_segment_id": 1294, "kind": "assigned", "assignee": "Industrial Designer", "title": "Find a compromise"}, {"evidence_segment_id": 1297, "kind": "assigned", "assignee": "User Interface Designer", "title": "I doubt it"}, {"evidence_segment_id": 1300, "kind": "assigned", "assignee": "Industrial Designer", "title": "But I really need finance information"}, {"evidence_segment_id": 1301, "kind": "volunteered", "assignee": "Project Manager", "title": "I mean we all do"}]}
+{"meeting_id": "TS3012b", "start": 140, "seconds": 4.92, "error": null, "tasks": [{"evidence_segment_id": 1314, "kind": "assigned", "assignee": "Project Manager", "title": "Do a little thing about design"}]}
+{"meeting_id": "TS3012b", "start": 160, "seconds": 3.0, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 180, "seconds": 2.99, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 200, "seconds": 3.27, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 220, "seconds": 2.88, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 240, "seconds": 5.12, "error": null, "tasks": [{"evidence_segment_id": 1422, "kind": "assigned", "assignee": "Industrial Designer", "title": "Include L_C_D_s if possible and not too expensive"}]}
+{"meeting_id": "TS3012b", "start": 260, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 280, "seconds": 7.24, "error": null, "tasks": [{"evidence_segment_id": 1454, "kind": "assigned", "assignee": "Project Manager", "title": "Channel button should be in the centre"}, {"evidence_segment_id": 1461, "kind": "assigned", "assignee": "User Interface Designer", "title": "You can make it as big as you want"}]}
+{"meeting_id": "TS3012b", "start": 300, "seconds": 2.99, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 320, "seconds": 2.91, "error": null, "tasks": []}
+{"meeting_id": "TS3012b", "start": 340, "seconds": 5.24, "error": null, "tasks": [{"evidence_segment_id": 1521, "kind": "assigned", "assignee": "Marketing Expert", "title": "Do research into both, what it costs and what it takes for space."}]}
+{"meeting_id": "TS3012b", "start": 360, "seconds": 6.51, "error": null, "tasks": [{"evidence_segment_id": 1538, "kind": "assigned", "assignee": "Project Manager", "title": "Prepare and publish minutes"}, {"evidence_segment_id": 1541, "kind": "assigned", "assignee": "User Interface Designer", "title": "Finish work"}]}
+{"meeting_id": "TS3012b", "start": 380, "seconds": 1.2, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 0, "seconds": 6.38, "error": null, "tasks": [{"evidence_segment_id": 1224, "kind": "assigned", "assignee": "Project Manager", "title": "Ask for design problem"}, {"evidence_segment_id": 1227, "kind": "assigned", "assignee": "Industrial Designer", "title": "Curve the whole"}]}
+{"meeting_id": "TS3012c", "start": 20, "seconds": 2.78, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 40, "seconds": 2.78, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 60, "seconds": 2.78, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 80, "seconds": 2.84, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 100, "seconds": 2.76, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 120, "seconds": 5.28, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 140, "seconds": 4.78, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 160, "seconds": 3.25, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 180, "seconds": 3.45, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 200, "seconds": 3.04, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 220, "seconds": 3.24, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 240, "seconds": 4.52, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 260, "seconds": 4.46, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 280, "seconds": 4.79, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 300, "seconds": 4.71, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 320, "seconds": 4.68, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 340, "seconds": 4.72, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 360, "seconds": 4.73, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 380, "seconds": 4.68, "error": null, "tasks": []}
+{"meeting_id": "TS3012c", "start": 400, "seconds": 1.24, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 0, "seconds": 4.8, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 20, "seconds": 4.01, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 40, "seconds": 4.66, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 60, "seconds": 5.65, "error": null, "tasks": [{"evidence_segment_id": 1087, "kind": "assigned", "assignee": "Industrial Designer", "title": "Cook up a product name"}]}
+{"meeting_id": "TS3012d", "start": 80, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 100, "seconds": 3.02, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 120, "seconds": 2.87, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 140, "seconds": 2.91, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 160, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 180, "seconds": 2.94, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 200, "seconds": 4.96, "error": null, "tasks": [{"evidence_segment_id": 1227, "kind": "assigned", "assignee": "User Interface Designer", "title": "Choose the final name for the product"}]}
+{"meeting_id": "TS3012d", "start": 220, "seconds": 2.89, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 240, "seconds": 4.72, "error": null, "tasks": [{"evidence_segment_id": 1265, "kind": "assigned", "assignee": "Project Manager", "title": "Finish the report"}]}
+{"meeting_id": "TS3012d", "start": 260, "seconds": 6.74, "error": null, "tasks": [{"evidence_segment_id": 1278, "kind": "assigned", "assignee": "Industrial Designer", "title": "Draw a picture of the final design"}, {"evidence_segment_id": 1286, "kind": "assigned", "assignee": "User Interface Designer", "title": "Try to save the design as a picture"}]}
+{"meeting_id": "TS3012d", "start": 280, "seconds": 2.54, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 300, "seconds": 2.57, "error": null, "tasks": []}
+{"meeting_id": "TS3012d", "start": 320, "seconds": 1.98, "error": null, "tasks": []}

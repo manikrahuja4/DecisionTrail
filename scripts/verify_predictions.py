@@ -22,8 +22,9 @@ def main():
     parser.add_argument("--verify-model", required=True)
     parser.add_argument("--tag", required=True)
     parser.add_argument("--chunk", type=int, default=20)
+    parser.add_argument("--ami-only", action="store_true", help="Skip predictions on the scripted mock meetings")
     args = parser.parse_args()
-    meetings = {**baseline.load_ami(), **baseline.load_mock()}
+    meetings = {**baseline.load_ami(), **({} if args.ami_only else baseline.load_mock())}
     source = ROOT / "outputs" / "extraction" / args.source / f"predictions_chunk{args.chunk}.jsonl"
     out_dir = ROOT / "outputs" / "extraction" / f"{args.source}_{args.tag}"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -33,7 +34,7 @@ def main():
     with out_path.open("a", encoding="utf-8") as out:
         for line in source.open(encoding="utf-8"):
             record = json.loads(line)
-            if (record["meeting_id"], record["chunk"]) in done:
+            if record["meeting_id"] not in meetings or (record["meeting_id"], record["chunk"]) in done:
                 continue
             parts = list(baseline.chunks(meetings[record["meeting_id"]]["segments"], args.chunk))
             segments = parts[record["chunk"]]

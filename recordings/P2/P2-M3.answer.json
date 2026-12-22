@@ -1,0 +1,248 @@
+{
+  "series_id": "P2",
+  "meeting_id": "P2-M3",
+  "meeting_number": 3,
+  "title": "Switch to bank challan, SMS dispute, leave cover and feature freeze",
+  "meeting_date": "2026-04-20",
+  "participants": [
+    {
+      "name": "Tanisha",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Amisha",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Anisha",
+      "role": "Flutter Mobile Developer and QA"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P2-D14",
+      "text": "For the pilot, parents pay with a system-generated printed bank challan with a barcode, the accounts office uploads the bank's daily payment file to mark vouchers paid, and 1Link moves to August.",
+      "evidence_lines": ["L022", "L026", "L029", "L040", "L041", "L042", "L044", "L045", "L192"],
+      "owner": "Amisha",
+      "deadline": "2026-05-01",
+      "deadline_text": "Friday the first of May",
+      "reason": "The bank cannot approve the school for 1Link before go-live, while the challan is already familiar to parents and the bank.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D15",
+      "text": "From August, attendance alerts fall back to SMS for parents without the app, using the OTP gateway, and Tanisha gets the SMS budget approved.",
+      "evidence_lines": ["L123", "L124", "L125", "L126", "L127", "L130", "L196"],
+      "owner": "Tanisha",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "The Model Town principal says many parents have basic phones while the DHA principal wants app only, and Mrs. Malik settled on a fallback.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D16",
+      "text": "Pilot features freeze on 1 May, and after that only bugs are fixed.",
+      "evidence_lines": ["L150", "L151", "L153", "L154", "L155", "L156", "L157", "L198"],
+      "owner": "none",
+      "deadline": "2026-05-01",
+      "deadline_text": "the first of May",
+      "reason": "New things are added every week, and testing needs a version that isn't changing before go-live.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D17",
+      "text": "Run a user acceptance test with the Johar Town office staff and ten parents, finished by 5 May.",
+      "evidence_lines": ["L162", "L164", "L165", "L167", "L168", "L169", "L198"],
+      "owner": "Anisha",
+      "deadline": "2026-05-05",
+      "deadline_text": "by Tuesday the fifth of May",
+      "reason": "Developers are not parents or school clerks, and finishing by the fifth leaves a few days for fixes.",
+      "depends_on": []
+    },
+    {
+      "id": "P2-D18",
+      "text": "While Amisha is on leave from 22 to 24 April, Anisha runs the data import and sends error reports to the campus office, and Amisha is contacted on WhatsApp only for blockers.",
+      "evidence_lines": ["L090", "L091", "L092", "L093", "L095", "L096", "L097", "L194"],
+      "owner": "Anisha",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "Amisha is away for a family wedding and the import script is simple to run.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P2-D3",
+      "new_status": "Superseded",
+      "evidence_lines": ["L040", "L192"],
+      "new_deadline": null,
+      "superseded_by": "P2-D14",
+      "explanation": "1Link cannot be approved before the pilot, so the printed challan replaces it and 1Link moves to August."
+    },
+    {
+      "decision_id": "P2-D4",
+      "new_status": "Active",
+      "evidence_lines": ["L121", "L122", "L196"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Push-only alerts are confirmed for the pilot despite the Model Town principal's objection."
+    },
+    {
+      "decision_id": "P2-D5",
+      "new_status": "Delayed",
+      "evidence_lines": ["L074", "L085", "L086", "L098", "L194"],
+      "new_deadline": "2026-04-24",
+      "superseded_by": null,
+      "explanation": "The class-section mapping sheet is missing and Amisha is on leave, so the import moves to Friday 24 April."
+    },
+    {
+      "decision_id": "P2-D7",
+      "new_status": "Completed",
+      "evidence_lines": ["L054", "L055", "L057"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Hamza delivered the portal screens on Thursday, so all final screens are in."
+    },
+    {
+      "decision_id": "P2-D8",
+      "new_status": "Active",
+      "evidence_lines": ["L066", "L067"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "OTP login works on staging with test numbers and is waiting for the real data."
+    },
+    {
+      "decision_id": "P2-D9",
+      "new_status": "Completed",
+      "evidence_lines": ["L061", "L063", "L064"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The Johar Town office returned the verified list of parent numbers on Saturday."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P2-T11",
+      "title": "Build the challan PDF with barcode and the payment file reconciliation upload",
+      "assignee": "Amisha",
+      "due": "2026-05-01",
+      "decision_id": "P2-D14",
+      "evidence_lines": ["L044", "L045", "L192"]
+    },
+    {
+      "id": "P2-T12",
+      "title": "Get a sample bank payment file from the accounts office",
+      "assignee": "Tanisha",
+      "due": "2026-04-24",
+      "decision_id": "P2-D14",
+      "evidence_lines": ["L047", "L048", "L193"]
+    },
+    {
+      "id": "P2-T13",
+      "title": "Write the UAT test cases and recruit ten pilot parents",
+      "assignee": "Anisha",
+      "due": "2026-04-30",
+      "decision_id": "P2-D17",
+      "evidence_lines": ["L172", "L173", "L199"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P2-T2",
+      "new_status": "Completed",
+      "evidence_lines": ["L054", "L057"]
+    },
+    {
+      "task_id": "P2-T6",
+      "new_status": "Completed",
+      "evidence_lines": ["L071", "L072"]
+    },
+    {
+      "task_id": "P2-T7",
+      "new_status": "Blocked",
+      "evidence_lines": ["L012", "L014", "L050", "L051", "L200"]
+    },
+    {
+      "task_id": "P2-T8",
+      "new_status": "Completed",
+      "evidence_lines": ["L069"]
+    },
+    {
+      "task_id": "P2-T9",
+      "new_status": "In Progress",
+      "evidence_lines": ["L137"]
+    },
+    {
+      "task_id": "P2-T10",
+      "new_status": "To Do",
+      "evidence_lines": ["L141", "L143"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L019", "L020", "L021"],
+      "type": "rejected",
+      "note": "Bank transfers with uploaded screenshots are suggested and rejected as easy to fake."
+    },
+    {
+      "lines": ["L052", "L053"],
+      "type": "opinion",
+      "note": "Anisha and Amisha expect the bank to be slow again in August. Nothing is decided."
+    },
+    {
+      "lines": ["L106", "L108", "L110"],
+      "type": "status_report",
+      "note": "Tanisha reports what each principal said in the dispute, not what was decided."
+    },
+    {
+      "lines": ["L116", "L117", "L118"],
+      "type": "rejected",
+      "note": "An SMS setting for each campus is suggested and dropped as too messy to test."
+    },
+    {
+      "lines": ["L131", "L132"],
+      "type": "hypothetical",
+      "note": "What would happen if the SMS budget is refused is discussed, but nothing is committed."
+    },
+    {
+      "lines": ["L133", "L134", "L135"],
+      "type": "tentative",
+      "note": "Automatic voice calls are floated and left for some other day."
+    },
+    {
+      "lines": ["L139"],
+      "type": "postponed",
+      "note": "Whether leave affects the attendance page date is left until next Monday."
+    },
+    {
+      "lines": ["L145"],
+      "type": "status_report",
+      "note": "Anisha reports which app screens are connected to test data. Nothing is decided."
+    },
+    {
+      "lines": ["L158", "L159"],
+      "type": "hypothetical",
+      "note": "Unfinished work at the freeze would be handled case by case, and no rule is set."
+    },
+    {
+      "lines": ["L170", "L171"],
+      "type": "question",
+      "note": "Whether test parents get anything for their time is asked and left open."
+    },
+    {
+      "lines": ["L183", "L184", "L185"],
+      "type": "postponed",
+      "note": "Who creates teacher accounts waits for the mapping sheet."
+    },
+    {
+      "lines": ["L186", "L187", "L188"],
+      "type": "tentative",
+      "note": "Making the app smaller is raised as a maybe and not agreed."
+    },
+    {
+      "lines": ["L189", "L190", "L191"],
+      "type": "rejected",
+      "note": "A trustee's request for dark mode is turned down."
+    }
+  ]
+}

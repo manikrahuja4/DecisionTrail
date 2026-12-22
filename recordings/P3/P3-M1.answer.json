@@ -5,17 +5,17 @@
   "title": "Kickoff: pilot date, payments, resident data and guard app",
   "meeting_date": "2026-04-06",
   "participants": [
-    {"name": "Keisha", "role": "Project Manager"},
-    {"name": "Rizza", "role": "Backend and Web Portal Developer"},
-    {"name": "Erica", "role": "Flutter Developer"},
-    {"name": "Jessa", "role": "QA and Data Migration"}
+    {"name": "Iqbal", "role": "Project Manager"},
+    {"name": "Saad", "role": "Backend and Web Portal Developer"},
+    {"name": "Ali", "role": "Flutter Developer"},
+    {"name": "Bilal", "role": "QA and Data Migration"}
   ],
   "decisions": [
     {
       "id": "P3-D1",
       "text": "The Block C pilot goes live on 20 May 2026, one week before Eid ul Adha.",
-      "evidence_lines": ["L024", "L031", "L032", "L036", "L243"],
-      "owner": "Keisha",
+      "evidence_lines": ["L020", "L027", "L028", "L032", "L226"],
+      "owner": "Iqbal",
       "deadline": "2026-05-20",
       "deadline_text": "the 20th of May",
       "reason": "It leaves a week to fix problems before the Eid rush, and society office staff are not around in the last days before Eid.",
@@ -24,8 +24,8 @@
     {
       "id": "P3-D2",
       "text": "Maintenance bills will be paid through 1Link bill payment using a consumer number per unit, with the integration working in test by the end of April.",
-      "evidence_lines": ["L051", "L064", "L065", "L244"],
-      "owner": "Rizza",
+      "evidence_lines": ["L047", "L060", "L061", "L227"],
+      "owner": "Saad",
       "deadline": "2026-04-30",
       "deadline_text": "by the end of the month",
       "reason": "It charges the society no transaction fees and marks bills paid automatically.",
@@ -34,8 +34,8 @@
     {
       "id": "P3-D3",
       "text": "Block C resident data will be cleaned into one master list with one record per unit, and owners and tenants linked to the unit as separate people.",
-      "evidence_lines": ["L085", "L092", "L245"],
-      "owner": "Jessa",
+      "evidence_lines": ["L080", "L087", "L228"],
+      "owner": "Bilal",
       "deadline": "2026-04-17",
       "deadline_text": "the Friday after this one. The 17th",
       "reason": "When a tenant moves out they can be unlinked while the unit and owner stay the same; the current Excel sheets are duplicated and out of date.",
@@ -44,8 +44,8 @@
     {
       "id": "P3-D4",
       "text": "The guard tablet app will be icon-based and Urdu-first, with English as a small secondary label, finished by 8 May.",
-      "evidence_lines": ["L103", "L108", "L109", "L111", "L246"],
-      "owner": "Erica",
+      "evidence_lines": ["L098", "L103", "L104", "L106", "L229"],
+      "owner": "Ali",
       "deadline": "2026-05-08",
       "deadline_text": "by the 8th of May",
       "reason": "Most guards cannot read English; English stays for office staff and supervisors, and the deadline gives guards time to try the app before the 20th.",
@@ -54,8 +54,8 @@
     {
       "id": "P3-D5",
       "text": "For visitors, the system stores only the last four digits of the CNIC, and any visitor photos are deleted automatically after thirty days.",
-      "evidence_lines": ["L154", "L155", "L162", "L165", "L166", "L247"],
-      "owner": "Rizza",
+      "evidence_lines": ["L142", "L143", "L150", "L153", "L154", "L230"],
+      "owner": "Saad",
       "deadline": null,
       "deadline_text": null,
       "reason": "Storing full CNICs and photos is a breach and privacy risk; thirty days is long enough for the office to check visitors after a theft.",
@@ -63,9 +63,9 @@
     },
     {
       "id": "P3-D6",
-      "text": "Keisha will send Mr. Tariq a short status email every Monday after the team meeting.",
-      "evidence_lines": ["L202", "L207", "L208", "L248"],
-      "owner": "Keisha",
+      "text": "Iqbal will send Mr. Tariq a short status email every Monday after the team meeting.",
+      "evidence_lines": ["L189", "L194", "L195", "L231"],
+      "owner": "Iqbal",
       "deadline": null,
       "deadline_text": null,
       "reason": "To give Mr. Tariq regular updates so he stops sending voice notes every day, and to keep a written record.",
@@ -77,68 +77,68 @@
     {
       "id": "P3-T1",
       "title": "Merge the three Block C Excel sheets into the master template",
-      "assignee": "Jessa",
+      "assignee": "Bilal",
       "due": "2026-04-17",
       "decision_id": "P3-D3",
-      "evidence_lines": ["L093", "L095", "L245"]
+      "evidence_lines": ["L088", "L090", "L228"]
     },
     {
       "id": "P3-T2",
       "title": "Submit the 1Link onboarding forms through the society's bank",
-      "assignee": "Rizza",
+      "assignee": "Saad",
       "due": "2026-04-17",
       "decision_id": "P3-D2",
-      "evidence_lines": ["L067", "L068", "L244"]
+      "evidence_lines": ["L063", "L064", "L227"]
     },
     {
       "id": "P3-T3",
       "title": "Build a prototype of the guard app's icon set and Urdu labels",
-      "assignee": "Erica",
+      "assignee": "Ali",
       "due": "2026-04-17",
       "decision_id": "P3-D4",
-      "evidence_lines": ["L112", "L114", "L115", "L246"]
+      "evidence_lines": ["L107", "L109", "L110", "L229"]
     },
     {
       "id": "P3-T4",
       "title": "Email Mr. Tariq to confirm the scope and the 20 May pilot date for Block C",
-      "assignee": "Keisha",
+      "assignee": "Iqbal",
       "due": "2026-04-08",
       "decision_id": "P3-D1",
-      "evidence_lines": ["L209", "L211", "L248"]
+      "evidence_lines": ["L196", "L198", "L231"]
     },
     {
       "id": "P3-T5",
       "title": "Chase the designer for the full resident app screens, gate pass screens first",
-      "assignee": "Keisha",
+      "assignee": "Iqbal",
       "due": "2026-04-15",
       "decision_id": null,
-      "evidence_lines": ["L191", "L193", "L248"]
+      "evidence_lines": ["L179", "L181", "L231"]
     }
   ],
   "task_updates": [],
   "non_decisions": [
-    {"lines": ["L028", "L029", "L030"], "type": "rejected", "note": "Rizza's idea of moving go-live to the 24th is turned down because it is too close to Eid."},
-    {"lines": ["L045", "L046"], "type": "rejected", "note": "JazzCash or Easypaisa wallets are raised and argued against; nobody adopts them."},
-    {"lines": ["L047", "L048", "L049", "L050"], "type": "rejected", "note": "Jessa's card gateway proposal is dropped because of transaction fees."},
-    {"lines": ["L056", "L057"], "type": "question", "note": "A question about which bank the society uses, answered with a fact; nothing is decided."},
-    {"lines": ["L069", "L070", "L071"], "type": "postponed", "note": "How much bill history residents see is deferred to next week."},
-    {"lines": ["L074", "L076"], "type": "opinion", "note": "Jessa complains about the state of the Excel sheets; no choice is made."},
-    {"lines": ["L081", "L082", "L083", "L084"], "type": "rejected", "note": "Letting residents fix their own details is rejected over verification and security."},
-    {"lines": ["L104", "L105", "L106", "L107"], "type": "rejected", "note": "A fully Urdu guard app with no English is proposed and turned down."},
-    {"lines": ["L116", "L117", "L118", "L119"], "type": "tentative", "note": "A spoken Urdu voice prompt is only kept on an ideas list."},
-    {"lines": ["L122", "L123"], "type": "status_report", "note": "Rizza reports that login, user accounts, the units table and the portal login are done."},
-    {"lines": ["L127", "L128", "L129", "L130", "L131"], "type": "proposal", "note": "Erica's suggestion to build the admin portal in Flutter web is not taken up."},
-    {"lines": ["L132", "L133", "L134", "L135", "L136"], "type": "postponed", "note": "Where to host for production is left until more is known."},
-    {"lines": ["L158", "L159"], "type": "hypothetical", "note": "What would happen if police asked for a full CNIC later; it doesn't change the decision."},
-    {"lines": ["L169", "L172", "L175", "L176"], "type": "postponed", "note": "How to support elderly residents without the app is deferred to next Monday."},
-    {"lines": ["L177", "L178", "L179", "L180", "L181"], "type": "tentative", "note": "Posting notices to WhatsApp groups automatically is floated and dropped."},
-    {"lines": ["L183", "L185"], "type": "status_report", "note": "The designer has delivered only three resident app wireframes."},
-    {"lines": ["L187", "L188", "L190"], "type": "opinion", "note": "Opinions about the designer being good but slow."},
-    {"lines": ["L195", "L196", "L197"], "type": "hypothetical", "note": "A fallback if the designer doesn't deliver is discussed but explicitly not decided yet."},
-    {"lines": ["L204", "L205"], "type": "rejected", "note": "Weekly calls with Mr. Tariq instead of emails are turned down."},
-    {"lines": ["L216", "L217", "L218", "L219", "L220"], "type": "hypothetical", "note": "Offering all five blocks in August depends on the pilot going well and is not agreed."},
-    {"lines": ["L227", "L228"], "type": "tentative", "note": "Recommending a tablet model to the society is left until Mr. Tariq replies."},
-    {"lines": ["L230", "L232", "L235", "L236"], "type": "postponed", "note": "Weak signal at the gates is raised and left to next week."},
-    {"lines": ["L255", "L256", "L257"], "type": "proposal", "note": "Naming the guard app 'the machine' is a joke that is not adopted."}
+    {"lines": ["L024", "L025", "L026"], "type": "rejected", "note": "Saad's idea of moving go-live to the 24th is turned down because it is too close to Eid."},
+    {"lines": ["L041", "L042"], "type": "rejected", "note": "JazzCash or Easypaisa wallets are raised and argued against; nobody adopts them."},
+    {"lines": ["L043", "L044", "L045", "L046"], "type": "rejected", "note": "Bilal's card gateway proposal is dropped because of transaction fees."},
+    {"lines": ["L052", "L053"], "type": "question", "note": "A question about which bank the society uses, answered with a fact; nothing is decided."},
+    {"lines": ["L065", "L066", "L067"], "type": "postponed", "note": "How much bill history residents see is deferred to next week."},
+    {"lines": ["L070", "L071"], "type": "opinion", "note": "Bilal complains about the state of the Excel sheets; no choice is made."},
+    {"lines": ["L076", "L077", "L078", "L079"], "type": "rejected", "note": "Letting residents fix their own details is rejected over verification and security."},
+    {"lines": ["L099", "L100", "L101", "L102"], "type": "rejected", "note": "A fully Urdu guard app with no English is proposed and turned down."},
+    {"lines": ["L111", "L112", "L113", "L114"], "type": "tentative", "note": "A spoken Urdu voice prompt is only kept on an ideas list."},
+    {"lines": ["L117", "L118"], "type": "status_report", "note": "Saad reports that login, user accounts, the units table and the portal login are done."},
+    {"lines": ["L121", "L122", "L123", "L124", "L125"], "type": "proposal", "note": "Ali's suggestion to build the admin portal in Flutter web is not taken up."},
+    {"lines": ["L126", "L127", "L128", "L129", "L130"], "type": "postponed", "note": "Where to host for production is left until more is known."},
+    {"lines": ["L146", "L147"], "type": "hypothetical", "note": "What would happen if police asked for a full CNIC later; it doesn't change the decision."},
+    {"lines": ["L157", "L160", "L163", "L164"], "type": "postponed", "note": "How to support elderly residents without the app is deferred to next Monday."},
+    {"lines": ["L165", "L166", "L167", "L168", "L169"], "type": "tentative", "note": "Posting notices to WhatsApp groups automatically is floated and dropped."},
+    {"lines": ["L171", "L173"], "type": "status_report", "note": "The designer has delivered only three resident app wireframes."},
+    {"lines": ["L175", "L176", "L178"], "type": "opinion", "note": "Opinions about the designer being good but slow."},
+    {"lines": ["L183", "L184", "L185"], "type": "hypothetical", "note": "A fallback if the designer doesn't deliver is discussed but explicitly not decided yet."},
+    {"lines": ["L191", "L192"], "type": "rejected", "note": "Weekly calls with Mr. Tariq instead of emails are turned down."},
+    {"lines": ["L201", "L202", "L203", "L204", "L205"], "type": "hypothetical", "note": "Offering all five blocks in August depends on the pilot going well and is not agreed."},
+    {"lines": ["L212", "L213"], "type": "tentative", "note": "Recommending a tablet model to the society is left until Mr. Tariq replies."},
+    {"lines": ["L215", "L217", "L220", "L221"], "type": "postponed", "note": "Weak signal at the gates is raised and left to next week."},
+    {"lines": ["L238", "L239", "L240"], "type": "proposal", "note": "Naming the guard app 'the machine' is suggested but not adopted."}
   ]
 }

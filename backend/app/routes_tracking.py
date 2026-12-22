@@ -37,6 +37,12 @@ class SettingsUpdate(BaseModel):
     extraction_model: str | None = Field(default=None, min_length=1, max_length=200)
     verifier_model: str | None = Field(default=None, min_length=1, max_length=200)
     embedding_model: str | None = Field(default=None, max_length=200)
+    task_model: str | None = Field(default=None, max_length=200)
+    decision_line_model: str | None = Field(default=None, max_length=200)
+    decision_line_threshold: float | None = None
+    decision_line_review_threshold: float | None = None
+    tracking_model: str | None = Field(default=None, max_length=200)
+    linking_method: Literal["decision", "statement"] | None = None
     similarity_threshold: float | None = None
     confidence_threshold: float | None = None
     verify_extraction: bool | None = None
@@ -415,17 +421,19 @@ def register_tracking_routes(app, ctx):
     @app.put("/api/admin/settings")
     def put_settings(data: SettingsUpdate, user=Depends(require_admin)):
         changes = {key: value for key, value in data.model_dump(exclude_unset=True).items() if value is not None
-                   or key == "embedding_model"}
+                   or key in ("embedding_model", "task_model", "decision_line_model", "tracking_model")}
         if not changes:
             raise HTTPException(422, "Change at least one setting.")
-        for key in ("similarity_threshold", "confidence_threshold", "detector_threshold"):
+        for key in ("similarity_threshold", "confidence_threshold", "detector_threshold", "decision_line_threshold",
+                    "decision_line_review_threshold"):
             if key in changes and not 0 <= changes[key] <= 1:
                 raise HTTPException(422, "Threshold must be between 0 and 1.")
         if "whisper_model" in changes:
             changes["whisper_model"] = changes["whisper_model"].strip()
             if not whisper_installed(changes["whisper_model"], ctx.directory / "models"):
                 raise HTTPException(422, "Model not found on the server.")
-        llm_keys = [key for key in ("extraction_model", "verifier_model", "embedding_model")
+        llm_keys = [key for key in ("extraction_model", "verifier_model", "embedding_model", "task_model",
+                                         "decision_line_model", "tracking_model")
                     if changes.get(key)]
         if llm_keys:
             installed = installed_models()
@@ -443,8 +451,9 @@ def register_tracking_routes(app, ctx):
                     except (LocalModelUnavailable, InvalidModelOutput):
                         # UC-14 exception flow: nothing was saved, so the previous configuration stays active.
                         raise HTTPException(422, "Could not load the selected model; previous settings restored.")
-        if "embedding_model" in changes:
-            changes["embedding_model"] = (changes["embedding_model"] or "").strip()
+        for key in ("embedding_model", "task_model", "decision_line_model", "tracking_model"):
+            if key in changes:
+                changes[key] = (changes[key] or "").strip()
         store.save_settings(changes, user["id"])
         return get_settings(user)
 

@@ -1,0 +1,207 @@
+{
+ "meeting": "f0423647-19f2-48f2-ab78-ec4110014bba",
+ "answer_file": "recordings\\P3\\P3-M1.answer.json",
+ "summary": {
+  "decisions": 6,
+  "tasks": 9,
+  "dependencies": 0,
+  "review_items": 2,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "lines_asked": 241,
+   "lines_yes": 26,
+   "unreadable": 0,
+   "spans": 6
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 11,
+   "kept": 9,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 0,
+   "candidates": 0,
+   "applied": 0,
+   "review_items": 0,
+   "task_links": 0,
+   "verifier": null,
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L224",
+ "decisions": {
+  "saved": 6,
+  "right": 4,
+  "repeats": 1,
+  "precision": 0.667,
+  "answer_items": 6,
+  "found": 4,
+  "recall": 0.667,
+  "person_right": "3 of 4",
+  "missed": [
+   "P3-D4: The guard tablet app will be icon-based and Urdu-first, with English as a small secondary label, finished by 8 May.",
+   "P3-D5: For visitors, the system stores only the last four digits of the CNIC, and any visitor photos are deleted automatically after thirty days."
+  ],
+  "items": [
+   {
+    "line": 38,
+    "text": "we'll go with 20th of May",
+    "person": "Iqbal",
+    "answer": "P3-D1",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 77,
+    "text": "we'll go with one link",
+    "person": "Saad",
+    "answer": "P3-D2",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 80,
+    "text": "I'll own it",
+    "person": "Ali",
+    "answer": "P3-D2",
+    "result": "repeat"
+   },
+   {
+    "line": 102,
+    "text": "we'll create a master list and record per unit",
+    "person": "Iqbal",
+    "answer": "P3-D3",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 162,
+    "text": "Iqbal: Then we have to say we don't have it but honestly if the police come they they can get it from Nodra.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 205,
+    "text": "I will send a short status email every Monday after this meeting.",
+    "person": "Iqbal",
+    "answer": "P3-D6",
+    "result": "right",
+    "person_right": true
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 9,
+  "right": 3,
+  "repeats": 1,
+  "precision": 0.333,
+  "answer_items": 5,
+  "found": 3,
+  "recall": 0.6,
+  "person_right": "0 of 3",
+  "missed": [
+   "P3-T3: Build a prototype of the guard app's icon set and Urdu labels",
+   "P3-T5: Chase the designer for the full resident app screens, gate pass screens first"
+  ],
+  "items": [
+   {
+    "line": 80,
+    "text": "Work on the investment plan",
+    "person": "Unassigned",
+    "answer": "P3-T2",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 82,
+    "text": "Prepare a letter of authorization for the bank",
+    "person": "Unassigned",
+    "answer": "P3-T2",
+    "result": "repeat"
+   },
+   {
+    "line": 107,
+    "text": "Merge the three sheets into a template",
+    "person": "Unassigned",
+    "answer": "P3-T1",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 135,
+    "text": "The project manager will create a presentation for management",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   },
+   {
+    "line": 205,
+    "text": "Send a short status email every Monday",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 214,
+    "text": "Get the scope and deadline for Block C",
+    "person": "Unassigned",
+    "answer": "P3-T4",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 240,
+    "text": "Leave early for an appointment",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 241,
+    "text": "Continue with the recap",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 260,
+    "text": "Work on a prototype of the shelter upgrade",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "proposal"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 1,
+  "right": 1,
+  "repeats": 0,
+  "precision": 1.0,
+  "answer_items": 6,
+  "found": 1,
+  "recall": 0.167,
+  "person_right": "0 of 1",
+  "missed": [
+   "P3-D2: Maintenance bills will be paid through 1Link bill payment using a consumer number per unit, with the integration working in test by the end of April.",
+   "P3-D3: Block C resident data will be cleaned into one master list with one record per unit, and owners and tenants linked to the unit as separate people.",
+   "P3-D4: The guard tablet app will be icon-based and Urdu-first, with English as a small secondary label, finished by 8 May.",
+   "P3-D5: For visitors, the system stores only the last four digits of the CNIC, and any visitor photos are deleted automatically after thirty days.",
+   "P3-D6: Iqbal will send Mr. Tariq a short status email every Monday after the team meeting."
+  ],
+  "items": [
+   {
+    "line": 45,
+    "text": "Block C goes live on 20th of May.",
+    "person": null,
+    "answer": "P3-D1",
+    "result": "right",
+    "person_right": false
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "4 of 6"
+}

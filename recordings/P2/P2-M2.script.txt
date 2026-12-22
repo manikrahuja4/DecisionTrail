@@ -1,0 +1,218 @@
+L001 | Amisha | Hello, everyone. Can you both hear me?
+L002 | Anisha | Yes, I can hear you. Tanisha's just joining.
+L003 | Tanisha | Sorry I'm late. I was on the phone with Mrs. Malik, and it ran over.
+L004 | Anisha | Good call or bad call?
+L005 | Tanisha | A bit of both. Let me go through it in order.
+L006 | Tanisha | Okay. So, good news first. Mrs. Malik spoke to the Johar Town principal, and she's agreed. They're officially happy to be the pilot campus.
+L007 | Anisha | Oh good. So the eleventh of May is on?
+L008 | Tanisha | The eleventh of May is on, yes. She even wants to announce it to parents at the next parent-teacher meeting.
+L009 | Amisha | Please tell her to wait a bit before announcing anything.
+L010 | Tanisha | I did, very politely. Okay, let me go through last week's things one by one. Anisha, the app setup?
+L011 | Anisha | Done. The Flutter project is up, Firebase is connected, and I got a test notification on my phone on Thursday.
+L012 | Tanisha | Very good.
+L013 | Amisha | The staging server and the database are up too. That was done on Friday, and Anisha's already pointing the app at it.
+L014 | Anisha | Yes, it works. It's a bit slow in the evenings, but it works.
+L015 | Amisha | It's the cheapest machine they have. For staging, I think that's good enough.
+L016 | Tanisha | And the template for the Johar Town office?
+L017 | Amisha | I sent that on Tuesday, a day early, thank you very much. You were copied.
+L018 | Tanisha | I saw it. I'm coming back to that, because they've sent something back. First, the bank.
+L019 | Amisha | Oh no. That's the bad news, isn't it?
+L020 | Tanisha | That's the bad news. So I did call the relationship manager on Thursday, and he was very helpful, he explained the whole process.
+L021 | Tanisha | But the school can't just register itself with 1Link. The bank has to sponsor them as a biller.
+L022 | Amisha | Right, that's what I was afraid of.
+L023 | Tanisha | And for that they need an authorization letter on the school's letterhead, signed by Mrs. Malik, with a stamp. Then it goes to their head office in Karachi.
+L024 | Anisha | And how long does Karachi take?
+L025 | Tanisha | Three to four weeks. From the day they receive the letter.
+L026 | Amisha | Three to four weeks? Tanisha, I was supposed to have this working on staging by the twenty-fourth.
+L027 | Tanisha | I know.
+L028 | Amisha | And there are no test credentials before that?
+L029 | Tanisha | I asked exactly that. Nothing until the biller is approved. No credentials, no sandbox.
+L030 | Amisha | Then I'm stuck. I can write the code against the documentation, but I can't test a single payment. The 1Link work is blocked until the bank moves.
+L031 | Tanisha | Yeah. So let's call it what it is, it's blocked.
+L032 | Anisha | Can't Mrs. Malik push them? It's her bank, they must have crores sitting there.
+L033 | Tanisha | She can try. But first they need the letter. I'll get it signed by her by Wednesday and drop it at the branch myself.
+L034 | Amisha | Wednesday, the fifteenth?
+L035 | Tanisha | Yes. I've already drafted it, it just needs her signature and the stamp.
+L036 | Amisha | Okay. And if Karachi takes the full four weeks, we're past the go-live date.
+L037 | Tanisha | If it comes to that, we'd have to think about the old paper challans for the pilot. But let's see what the bank says this week.
+L038 | Anisha | I didn't want to plan for that last week, but I suppose we should keep it in mind now.
+L039 | Amisha | What about some other payment company? There are those fintech aggregators who say they can onboard you in three days.
+L040 | Tanisha | I looked at one. They hold the money for two days and take one and a half percent. Mrs. Malik would never. No.
+L041 | Amisha | Okay, forget that.
+L042 | Anisha | Honestly, I think banks do this on purpose. Nobody needs four weeks to read one letter.
+L043 | Tanisha | Maybe, but we can't change it. Okay, next, Hamza.
+L044 | Anisha | So he did send something. All the parent app screens came on Friday night. They're good, I can work with them.
+L045 | Tanisha | And the portal?
+L046 | Amisha | Nothing yet. No portal screens at all.
+L047 | Anisha | Did he say why?
+L048 | Tanisha | I spoke to him yesterday. He says he underestimated the number of forms. He's asked for one more week on the portal, so Friday the seventeenth.
+L049 | Amisha | Another week. So I'm building the portal blind until then.
+L050 | Tanisha | I don't like it either, but he's one person. The portal screens move to this Friday, the seventeenth, and I'll stay on his case.
+L051 | Anisha | Were you able to reach him during the week?
+L052 | Tanisha | Yes, I spoke to him every day. The app screens simply took him longer than he planned.
+L053 | Amisha | Should we just find a second designer for the portal?
+L054 | Tanisha | By the time I find someone and explain everything, it's the seventeenth anyway. Let's not.
+L055 | Amisha | Fair.
+L056 | Tanisha | And in the meantime, can you work on the parts that don't need a design?
+L057 | Amisha | Yeah, there's enough. The import, the APIs, the logins. I won't be waiting on him.
+L058 | Tanisha | Okay, so now the import. The office sent the template back on Saturday. Amisha, you've opened it?
+L059 | Amisha | I have, and there are quite a few problems.
+L060 | Anisha | What kind of problems?
+L061 | Amisha | So, I gave them a fixed template with dropdowns. They copied their old sheet and pasted it on top of my template. The dropdowns are gone.
+L062 | Anisha | So all the checks we built into it are gone too?
+L063 | Amisha | Yes. There are merged cells again, because somebody wanted the class name centred. There are duplicate roll numbers. The phone numbers are in four different formats.
+L064 | Tanisha | Four?
+L065 | Amisha | With the zero, with plus ninety-two, with dashes, and one where Excel turned the number into that scientific thing with an E in it.
+L066 | Anisha | That one loses digits as well, so we can't even repair it.
+L067 | Amisha | And around fifteen percent of the students have no mobile number at all. The cell is just empty.
+L068 | Tanisha | Fifteen percent of six hundred and fifty, that's almost a hundred children.
+L069 | Amisha | About a hundred, yes. So importing it by this Friday, honestly, I'm worried. It's still possible, but it's at risk.
+L070 | Tanisha | What would make it less risky?
+L071 | Amisha | A proper import script. It reads the sheet, checks every row and gives back an error report. "Row forty-two, duplicate roll number." Then the office fixes their own errors.
+L072 | Tanisha | And when can you have the script?
+L073 | Amisha | I'll write it by Thursday. Then we run it on Friday and see.
+L074 | Tanisha | Okay. So Friday stays as the target, but we all know it's shaky.
+L075 | Anisha | Could the school maybe hire a data entry person for a week?
+L076 | Tanisha | Hmm. I could mention it to Mrs. Malik, but she'll ask why she's paying for that. Let's see how many errors there are first.
+L077 | Amisha | The mobile numbers worry me the most, because the login depends on them.
+L078 | Anisha | Yes, that. We never actually talked about how parents log in.
+L079 | Tanisha | Okay, let's talk about it then. What are the options?
+L080 | Anisha | Email and password is the normal way. But I don't think most of these parents check email.
+L081 | Amisha | No. And passwords mean the office gets fifty calls a day saying "I forgot my password".
+L082 | Tanisha | So not that.
+L083 | Amisha | What about the student's roll number and date of birth? Some schools do that.
+L084 | Anisha | Absolutely not. Any classmate knows your roll number and your birthday.
+L085 | Amisha | Okay, true. I take it back.
+L086 | Anisha | Mobile number and OTP. You type your number, you get a code, you're in. Every bank app does it, so parents know it already.
+L087 | Amisha | I like that. And it solves another thing. If the login is the parent's number, then we can link all their children to that one number.
+L088 | Tanisha | Even if they're in different campuses?
+L089 | Amisha | Even then. One parent, one account, three kids, two campuses, doesn't matter. We match on the number.
+L090 | Tanisha | Oh, Mrs. Malik will love that. She complained that her own sister has to carry three fee vouchers.
+L091 | Anisha | But the OTP goes by SMS, right? I thought we said no SMS.
+L092 | Amisha | No SMS for attendance alerts. This is one message when you log in for the first time, not one every morning. The cost is tiny.
+L093 | Tanisha | Okay, I'm fine with that. So parents log in with mobile number and OTP, and one account covers all their children, even across campuses. Amisha, you'll build it?
+L094 | Amisha | Yes, I'll take the login. Give me till the twenty-fourth. Next Friday, I mean, not this one.
+L095 | Tanisha | Friday the twenty-fourth. Good.
+L096 | Amisha | And I'll have to pick an SMS gateway for the codes. I'll compare two or three and open an account by this Friday.
+L097 | Tanisha | Send me the prices before you pay for anything.
+L098 | Anisha | Wait, though. This whole thing falls apart if the numbers are wrong. If the sheet has the driver's number, then the driver gets the OTP.
+L099 | Amisha | And the driver sees the child's fees and attendance. Yes. That's a real privacy problem, not just a bug.
+L100 | Tanisha | So the login only works if the numbers are right.
+L101 | Amisha | Exactly. I can't turn it on for real parents until somebody has checked the numbers. All of them, not only the empty ones.
+L102 | Anisha | Somebody meaning the office. They can call the parents, we can't.
+L103 | Tanisha | Agreed. The Johar Town office verifies every parent's mobile number, every single one, and puts the correct one in the template. I'll arrange it through Mrs. Malik.
+L104 | Amisha | By when? Because I need them before I finish the login.
+L105 | Tanisha | By next Monday, the twentieth. Six hundred and fifty calls in a week, it's two people on the phone. They can do it.
+L106 | Amisha | Okay. The twentieth works for me.
+L107 | Anisha | They could also just send a form home in the school diary. Parents write the number and sign it.
+L108 | Tanisha | They can do it whichever way they like, as long as I get the numbers.
+L109 | Tanisha | Let's take a one-minute break. I need to find my notes on the teachers.
+L110 | Anisha | Sure.
+L111 | Tanisha | Okay, I have them. This is the other thing from Mrs. Malik's call, and it's a bit of a problem.
+L112 | Amisha | What's the issue?
+L113 | Tanisha | So the plan was that teachers mark attendance on the portal, in the computer lab, every morning. The principal asked them, and they refused.
+L114 | Anisha | Refused? Why?
+L115 | Tanisha | The lab is on the second floor, there are twelve computers, and half of them take ten minutes to start. And there are twenty-six class teachers.
+L116 | Amisha | Okay, then I understand why they refused.
+L117 | Tanisha | They said, "We'll do it on the paper register like always, and someone can type it in later."
+L118 | Anisha | But then the alert goes out at noon. The whole point is that a parent knows by nine that the child never reached school.
+L119 | Amisha | Yeah, a late alert is useless.
+L120 | Anisha | Maybe we could do a separate teacher app? A small one, just for attendance.
+L121 | Amisha | And who builds it? You? In four weeks? On top of the parent app?
+L122 | Anisha | Okay, no. Forget I said it.
+L123 | Tanisha | Do the teachers have smartphones?
+L124 | Anisha | They must. The whole staff room is on WhatsApp.
+L125 | Amisha | Then they don't need an app. I can make the portal's attendance page work properly on a phone. Big buttons, the class list, tap whoever's absent, submit.
+L126 | Tanisha | So they open the portal in the phone browser?
+L127 | Amisha | Yes. Same portal, same login, only that page is designed for a small screen. They can do it standing in the classroom.
+L128 | Anisha | That's actually better than the lab. And I can help you test it on different phones.
+L129 | Tanisha | The principal said the register closes at eight thirty. So attendance has to be in by eight thirty, and the alerts go out right after.
+L130 | Amisha | That's fine. It should take a teacher about one minute per class.
+L131 | Tanisha | Okay, then let's do that. Mobile-friendly attendance page, teachers mark it on their own phones by eight thirty. Amisha, how long?
+L132 | Amisha | Two weeks. I'll build the page by Monday the twenty-seventh.
+L133 | Tanisha | The twenty-seventh. Done.
+L134 | Anisha | What if a teacher has no mobile data? Is there Wi-Fi in the classrooms?
+L135 | Tanisha | I have no idea. I'd have to ask the principal.
+L136 | Amisha | The page will be light. But yes, I don't know either.
+L137 | Tanisha | Now, even with a nice page, somebody has to show them how to use it. I don't want to send twenty-six teachers a link and hope for the best.
+L138 | Anisha | No, that won't work. We'd be answering the same question twenty-six times.
+L139 | Tanisha | So I'm thinking of one proper training session at Johar Town. I go there, I show them attendance and the homework diary, and they try it on their own phones.
+L140 | Amisha | It has to be before their exams. After that you won't get a single teacher in a room.
+L141 | Tanisha | Exams start around the fourteenth, so, the week before. Wednesday the sixth of May at the latest.
+L142 | Anisha | That's also just before go-live, so it'll be fresh in their heads. Yes, do that.
+L143 | Amisha | But you can't train them on a page that doesn't exist, so it depends on me finishing the attendance page.
+L144 | Tanisha | Correct. I'll run the teacher training, by the sixth of May, once the attendance page is ready.
+L145 | Amisha | Understood. I'll tell you early if the page is slipping.
+L146 | Anisha | Can I come along? I want to see a real teacher use it.
+L147 | Tanisha | Maybe. Let's see how your week looks by then.
+L148 | Anisha | Okay. Related to teachers, the homework diary. I have a thing.
+L149 | Tanisha | Go.
+L150 | Anisha | I showed the diary screen to my cousin, she teaches class four. She looked at it and said, "I have to type all this? For every subject?"
+L151 | Amisha | Teachers really don't like typing, do they?
+L152 | Anisha | She said what she does now is write the homework on the board and take a photo, and the photo goes in the class WhatsApp group.
+L153 | Tanisha | So she's already doing it.
+L154 | Anisha | She's already doing it. So I want to let the teacher attach a photo to the diary entry. A photo of the board, or of the page in the book.
+L155 | Amisha | Storage, though. Twenty-six sections, five subjects a day, and phone photos are four, five megabytes each.
+L156 | Anisha | I'll compress them on the phone before upload. Two hundred KB, and you can still read the board.
+L157 | Amisha | Hmm. If you keep it that small, then fine, I can live with it.
+L158 | Tanisha | I like it, it makes their life easier. And if it's easier they'll actually use it. Okay, photos in the diary. Anisha, yours?
+L159 | Anisha | Mine. I'll build the upload with the compression by the end of the month, the thirtieth.
+L160 | Amisha | You'll need an upload API from me for that. Remind me, or I'll forget.
+L161 | Anisha | I'll remind you.
+L162 | Tanisha | Okay, what's next on my list. The iPhone question. We said we'd come back to it.
+L163 | Anisha | Yes. So I looked at it properly. An Apple developer account for an organisation needs a D-U-N-S number, and that alone can take two weeks.
+L164 | Amisha | What's a D-U-N-S number?
+L165 | Anisha | Some international company ID. The school doesn't have one. I checked with their accounts office.
+L166 | Tanisha | And how many of the Johar Town parents have iPhones, do we think?
+L167 | Anisha | Their admin guy guessed one in ten. Maybe less.
+L168 | Amisha | So for one in ten parents we'd spend two weeks on paperwork.
+L169 | Anisha | That's my feeling too. Android only for the pilot, and iOS comes in August with the other campuses.
+L170 | Tanisha | What do we tell the iPhone parents in the meantime?
+L171 | Amisha | They get the paper voucher like now. They're not losing anything, they just don't gain anything yet.
+L172 | Tanisha | Okay. I can defend that. Android only for the pilot, iOS in August.
+L173 | Anisha | And I have to put it on the Play Store early, because Google's review for a new account can take a week. I'll have it on the store by Monday the fourth of May.
+L174 | Tanisha | The fourth of May, one week before go-live. Good, that's yours, Anisha.
+L175 | Amisha | The Play Store listing needs a name and an icon, by the way.
+L176 | Tanisha | Ah, yes. The name. I asked Mrs. Malik. She wants "Bright Future" in it somewhere, but the trustees want to have a say.
+L177 | Anisha | Trustees choosing an app name. This will take until August.
+L178 | Tanisha | Probably. Let's leave the name until she comes back to me.
+L179 | Amisha | I still think that graduation cap looks like a tuition centre.
+L180 | Anisha | It does look like a tuition centre.
+L181 | Tanisha | Noted, both of you. Oh, and the daily standup. I thought about it.
+L182 | Amisha | And what do you think?
+L183 | Tanisha | I'm dropping it. No morning calls. You two do post in the group, to be fair, so it isn't needed.
+L184 | Anisha | Thank you. I'll keep posting there.
+L185 | Tanisha | Anisha, where are you with the app screens themselves?
+L186 | Anisha | The voucher list and the voucher detail are built from Hamza's designs, with test data behind them. The attendance calendar is about half done.
+L187 | Tanisha | Is the calendar still cramped on small phones?
+L188 | Anisha | He changed it. It shows one week at a time now, and you swipe to see the rest. It's much easier to read.
+L189 | Amisha | Does the voucher screen use my API already, or your own test data?
+L190 | Anisha | My own for now. Your API returns the amount as text, and I need a number to calculate the late fee.
+L191 | Amisha | Okay, that's a small change. I'll fix it on my side today.
+L192 | Tanisha | And is there anything in the app that's waiting on the school?
+L193 | Anisha | Only the list of late fee rules. The sample voucher says one thing, and their website says something else.
+L194 | Tanisha | Send me both, and I'll ask the accounts office which one is correct.
+L195 | Tanisha | Okay, before I recap, anything else that's worrying anyone?
+L196 | Amisha | Just the number of things with my name on them. The import, the login, the attendance page, and 1Link once the bank moves.
+L197 | Tanisha | I know. If it gets too much, tell me early, not on the day.
+L198 | Amisha | I will. Right now it's okay. It's full, but it's okay.
+L199 | Anisha | I can take some testing off you. The app side is calmer this week.
+L200 | Amisha | I might hold you to that.
+L201 | Tanisha | Okay, recap. Quickly. The pilot is confirmed with the Johar Town principal.
+L202 | Tanisha | 1Link is blocked until the bank approves the school. I get the letter signed by Mrs. Malik by Wednesday.
+L203 | Amisha | And until then I write the code against the documentation.
+L204 | Tanisha | Hamza's portal screens, this Friday. The Johar Town import is still this Friday but at risk, and Amisha writes the import script with the error report by Thursday.
+L205 | Amisha | Yes.
+L206 | Tanisha | Login is mobile number and OTP, with siblings on one account. Amisha, by the twenty-fourth, and the SMS gateway by this Friday.
+L207 | Amisha | Yes and yes.
+L208 | Tanisha | The office verifies all the parent numbers by next Monday, I'm arranging that.
+L209 | Tanisha | The mobile attendance page is Amisha, by the twenty-seventh. Then teacher training, that's me, by the sixth of May.
+L210 | Anisha | And I have the homework photos, by the thirtieth, and the Play Store by the fourth of May. Android only.
+L211 | Tanisha | Perfect, thank you.
+L212 | Amisha | Is that everything?
+L213 | Tanisha | That's everything from my side.
+L214 | Anisha | Thanks, Amisha. Bye.
+L215 | Amisha | Thanks, both of you. Bye.
+L216 | Tanisha | Anisha, thanks. Same time next Monday.
+L217 | Anisha | See you Monday. And please tell Hamza the app screens are good.
+L218 | Tanisha | I will. Bye.

@@ -1,0 +1,806 @@
+[
+ {
+  "id": 0,
+  "start": 28.11,
+  "end": 59.02,
+  "text": "And then where's the other one? Oh here. Okay, everybody ready? I think so. I think the first thing we"
+ },
+ {
+  "id": 1,
+  "start": 59.02,
+  "end": 65.74,
+  "text": "do is introduce ourselves. Yeah, that's a good plan. And his name and what your function is. So"
+ },
+ {
+  "id": 2,
+  "start": 65.74,
+  "end": 72.14,
+  "text": "maybe we start with you. Yeah, my name is Francina. And I'm a user interface. My role is"
+ },
+ {
+  "id": 3,
+  "start": 73.1,
+  "end": 80.78,
+  "text": "the main responsibility is user interface. And my role is to design a television remote control."
+ },
+ {
+  "id": 4,
+  "start": 80.78,
+  "end": 88.22,
+  "text": "Okay and I'm a marketing person I want to figure out how to sell them. And your"
+ },
+ {
+  "id": 5,
+  "start": 88.22,
+  "end": 95.9,
+  "text": "name is? My name is Eileen. Okay I'm Janui I'm my role as industrial designer and"
+ },
+ {
+  "id": 6,
+  "start": 95.9,
+  "end": 103.34,
+  "text": "my responsibilities are deal with the technical functional designs and"
+ },
+ {
+  "id": 7,
+  "start": 103.34,
+  "end": 108.02,
+  "text": "specifications of user interface and dealing with user interface design. Very"
+ },
+ {
+  "id": 8,
+  "start": 108.02,
+  "end": 113.46,
+  "text": "good and as you already know I'm Betsy I'm the project manager for today so why"
+ },
+ {
+  "id": 9,
+  "start": 113.46,
+  "end": 121.02,
+  "text": "don't we look at the presentation to see what we really are supposed to do okay"
+ },
+ {
+  "id": 10,
+  "start": 122.02,
+  "end": 129.42,
+  "text": "opening Quaintance tool training well the tools I think we already I guess the"
+ },
+ {
+  "id": 11,
+  "start": 129.42,
+  "end": 134.58,
+  "text": "tool is really out at the computer as far as I can see we get each of us will"
+ },
+ {
+  "id": 12,
+  "start": 134.58,
+  "end": 139.46,
+  "text": "get instructions and we'll take it from their project plan that falls under the"
+ },
+ {
+  "id": 13,
+  "start": 139.46,
+  "end": 145.26,
+  "text": "same heading pretty much. I don't think we have any great discussion at this point."
+ },
+ {
+  "id": 14,
+  "start": 145.26,
+  "end": 155.78,
+  "text": "Here is what this thing should be. This thing we are gonna design is a new"
+ },
+ {
+  "id": 15,
+  "start": 155.78,
+  "end": 165.34,
+  "text": "remote control should be original, trendy and of course user-friendly. So"
+ },
+ {
+  "id": 16,
+  "start": 165.34,
+  "end": 197.35,
+  "text": "maybe you want to make some notes of that, okay."
+ },
+ {
+  "id": 17,
+  "start": 197.35,
+  "end": 201.71,
+  "text": "Here is what the functional design is supposed to achieve."
+ },
+ {
+  "id": 18,
+  "start": 203.79,
+  "end": 205.67,
+  "text": "That is, it's gonna be individual work"
+ },
+ {
+  "id": 19,
+  "start": 205.67,
+  "end": 208.07,
+  "text": "and then at the meeting we'll discuss"
+ },
+ {
+  "id": 20,
+  "start": 208.07,
+  "end": 211.63,
+  "text": "what we have come up with."
+ },
+ {
+  "id": 21,
+  "start": 211.63,
+  "end": 214.39,
+  "text": "The same goes for the conceptual design."
+ },
+ {
+  "id": 22,
+  "start": 214.39,
+  "end": 216.63,
+  "text": "There will be individual work"
+ },
+ {
+  "id": 23,
+  "start": 216.63,
+  "end": 221.03,
+  "text": "and then discussion afterwards, detailed design."
+ },
+ {
+  "id": 24,
+  "start": 221.03,
+  "end": 222.75,
+  "text": "Same thing, basically."
+ },
+ {
+  "id": 25,
+  "start": 222.75,
+  "end": 225.99,
+  "text": "three different types of design that we're going to be concerned with."
+ },
+ {
+  "id": 26,
+  "start": 225.99,
+  "end": 249.4,
+  "text": "Mm-hmm. I can't write this thing. Maybe we should redesign it."
+ },
+ {
+  "id": 27,
+  "start": 249.4,
+  "end": 255.24,
+  "text": "Yes. After we finish the remote control, we'll get to that."
+ },
+ {
+  "id": 28,
+  "start": 255.24,
+  "end": 263.48,
+  "text": "Then tool training, try to write the whiteboard, but it's even control their"
+ },
+ {
+  "id": 29,
+  "start": 263.48,
+  "end": 268.92,
+  "text": "favorite animal. Does anybody want to go and see how the whiteboard works? So"
+ },
+ {
+  "id": 30,
+  "start": 268.92,
+  "end": 272.14,
+  "text": "that in case we have to in the next meeting present something on the white"
+ },
+ {
+  "id": 31,
+  "start": 272.14,
+  "end": 278.01,
+  "text": "board. You want to go high lane and... Okay I'll see what I can do. Whether you"
+ },
+ {
+  "id": 32,
+  "start": 278.01,
+  "end": 282.81,
+  "text": "see without hanging yourself. See if I remember how to draw a kitty cat or a"
+ },
+ {
+  "id": 33,
+  "start": 282.81,
+  "end": 290.57,
+  "text": "rabbit or something. And remember you have to press so it works. So that it"
+ },
+ {
+  "id": 34,
+  "start": 290.57,
+  "end": 297.57,
+  "text": "Well, traditional kitty cat."
+ },
+ {
+  "id": 35,
+  "start": 297.57,
+  "end": 310.33,
+  "text": "What's that fact?"
+ },
+ {
+  "id": 36,
+  "start": 310.33,
+  "end": 315.33,
+  "text": "I have a very fat cat."
+ },
+ {
+  "id": 37,
+  "start": 315.33,
+  "end": 317.33,
+  "text": "And it likes to sit like that."
+ },
+ {
+  "id": 38,
+  "start": 317.33,
+  "end": 318.33,
+  "text": "Okay."
+ },
+ {
+  "id": 39,
+  "start": 318.33,
+  "end": 327.61,
+  "text": "And your front scene, would you like just to see how it feels so that you have a little idea?"
+ },
+ {
+  "id": 40,
+  "start": 327.61,
+  "end": 330.61,
+  "text": "Am I supposed to wipe off that?"
+ },
+ {
+  "id": 41,
+  "start": 330.61,
+  "end": 339.61,
+  "text": "No, that's okay. No? Okay. I don't know. I'll get to that later. Okay. What should I do?"
+ },
+ {
+  "id": 42,
+  "start": 339.61,
+  "end": 365.04,
+  "text": "I'm going to draw a snake. Okay. I hope the kitty cat is hungry because I don't like snakes."
+ },
+ {
+  "id": 43,
+  "start": 365.04,
+  "end": 372.9,
+  "text": "Here's a project finance, which of course we all have to think about when we design this thing."
+ },
+ {
+  "id": 44,
+  "start": 372.9,
+  "end": 380.82,
+  "text": "selling price is supposed to be 25 euro, profit aim for the company is 50 million"
+ },
+ {
+  "id": 45,
+  "start": 380.82,
+  "end": 388.5,
+  "text": "euro, the market range unlimited meaning international and the production cost"
+ },
+ {
+  "id": 46,
+  "start": 388.5,
+  "end": 396.66,
+  "text": "should not exceed hopefully should be less than 1250 euro, okay that should keep"
+ },
+ {
+  "id": 47,
+  "start": 396.66,
+  "end": 407.58,
+  "text": "everybody on their toes and challenged. So these are all things of course to remember"
+ },
+ {
+  "id": 48,
+  "start": 407.58,
+  "end": 423.42,
+  "text": "with a budget and when you design to materials cost etc. Now the discussion I guess is does"
+ },
+ {
+  "id": 49,
+  "start": 423.42,
+  "end": 433.78,
+  "text": "Because any one of you have experience with remote control, we use them every day."
+ },
+ {
+  "id": 50,
+  "start": 433.78,
+  "end": 442.82,
+  "text": "And now having use in the remote control for years, does anybody already have an idea, things"
+ },
+ {
+  "id": 51,
+  "start": 442.82,
+  "end": 447.02,
+  "text": "you didn't like with it, things you would like to change, things you would like to improve"
+ },
+ {
+  "id": 52,
+  "start": 447.02,
+  "end": 454.9,
+  "text": "with this thing, any first ideas? Do you like to be smaller, bigger, have more"
+ },
+ {
+  "id": 53,
+  "start": 454.9,
+  "end": 460.82,
+  "text": "buttons on it, or maybe clearly better marked buttons, you know, things like that?"
+ },
+ {
+  "id": 54,
+  "start": 460.82,
+  "end": 465.38,
+  "text": "Yes, I feel that all the remote should be very compact."
+ },
+ {
+  "id": 55,
+  "start": 465.38,
+  "end": 466.38,
+  "text": "All right."
+ },
+ {
+  "id": 56,
+  "start": 466.38,
+  "end": 471.74,
+  "text": "But those which we get here nowadays, it's very long and it should have"
+ },
+ {
+  "id": 57,
+  "start": 471.74,
+  "end": 478.22,
+  "text": "multi-purpose like the remote control which we use for TV it should it should be used for some"
+ },
+ {
+  "id": 58,
+  "start": 478.22,
+  "end": 485.74,
+  "text": "other purpose also like controlling the temperature inside the house or for air conditioners or for"
+ },
+ {
+  "id": 59,
+  "start": 485.74,
+  "end": 492.38,
+  "text": "heating system. So it should be a multi-functional gadget that would control all your household"
+ },
+ {
+  "id": 60,
+  "start": 492.38,
+  "end": 497.38,
+  "text": "machine basically."
+ },
+ {
+  "id": 61,
+  "start": 497.38,
+  "end": 502.38,
+  "text": "About 1250 euros per."
+ },
+ {
+  "id": 62,
+  "start": 502.38,
+  "end": 507.38,
+  "text": "Well, I don't know, so we get a really good design or maybe we can do that."
+ },
+ {
+  "id": 63,
+  "start": 507.38,
+  "end": 513.38,
+  "text": "We certainly can try to agree with her that to market something successfully it should do some more things."
+ },
+ {
+  "id": 64,
+  "start": 513.38,
+  "end": 517.38,
+  "text": "It should be something new. It should do something different than just what we have."
+ },
+ {
+  "id": 65,
+  "start": 517.38,
+  "end": 521.38,
+  "text": "Now of course the other thing to think there is maybe the design."
+ },
+ {
+  "id": 66,
+  "start": 521.38,
+  "end": 523.78,
+  "text": "Design should be, it should be different."
+ },
+ {
+  "id": 67,
+  "start": 523.78,
+  "end": 525.42,
+  "text": "Almost all of it, almost all of it."
+ },
+ {
+  "id": 68,
+  "start": 525.42,
+  "end": 528.3,
+  "text": "Forlier we saw, maybe it should be something trendy."
+ },
+ {
+  "id": 69,
+  "start": 528.3,
+  "end": 534.14,
+  "text": "Maybe in different colors, or materials, or shapes."
+ },
+ {
+  "id": 70,
+  "start": 534.14,
+  "end": 536.06,
+  "text": "So yeah, shapes, right?"
+ },
+ {
+  "id": 71,
+  "start": 536.06,
+  "end": 538.7,
+  "text": "Like kidney-shaped first better in your hand or something."
+ },
+ {
+  "id": 72,
+  "start": 538.7,
+  "end": 540.74,
+  "text": "Yeah, friendly shape."
+ },
+ {
+  "id": 73,
+  "start": 540.74,
+  "end": 542.38,
+  "text": "That would help."
+ },
+ {
+  "id": 74,
+  "start": 542.38,
+  "end": 546.54,
+  "text": "I think another thing that would help is if it beeps when"
+ },
+ {
+  "id": 75,
+  "start": 546.54,
+  "end": 549.02,
+  "text": "you clap, because I think one of the big things that"
+ },
+ {
+  "id": 76,
+  "start": 549.02,
+  "end": 550.3,
+  "text": "happens is people lose them."
+ },
+ {
+  "id": 77,
+  "start": 550.3,
+  "end": 556.14,
+  "text": "can't find it. That is true. They put the newspaper or they put it behind the"
+ },
+ {
+  "id": 78,
+  "start": 556.14,
+  "end": 561.18,
+  "text": "plant or whatever and they saw me the phone rings and they want to turn the"
+ },
+ {
+  "id": 79,
+  "start": 561.18,
+  "end": 567.16,
+  "text": "TV off and he said well the hell is my remote control yeah well or yeah or if"
+ },
+ {
+  "id": 80,
+  "start": 567.16,
+  "end": 572.86,
+  "text": "it's really if it's really in a dark spot that it gives out a sound or signal"
+ },
+ {
+  "id": 81,
+  "start": 572.86,
+  "end": 576.7,
+  "text": "So, to either be flossed, a light should blink."
+ },
+ {
+  "id": 82,
+  "start": 576.7,
+  "end": 581.5,
+  "text": "He flossed a signal with a flow signal, you know."
+ },
+ {
+  "id": 83,
+  "start": 581.5,
+  "end": 585.58,
+  "text": "Yeah, maybe it should have a light so that we can just recognize where it is."
+ },
+ {
+  "id": 84,
+  "start": 585.58,
+  "end": 590.54,
+  "text": "Exactly. I mean, that's why I'm just saying throw signal, meaning just whether it's a"
+ },
+ {
+  "id": 85,
+  "start": 590.54,
+  "end": 592.38,
+  "text": "beep or a light or a light."
+ },
+ {
+  "id": 86,
+  "start": 592.38,
+  "end": 600.46,
+  "text": "Do you think a good clue for that is that it would respond to a clap or it would respond"
+ },
+ {
+  "id": 87,
+  "start": 600.46,
+  "end": 605.66,
+  "text": "to your voice or it would respond, what should you have to do to make it beep or blink?"
+ },
+ {
+  "id": 88,
+  "start": 605.66,
+  "end": 611.5,
+  "text": "Okay, my idea is maybe that the minute it's really hidden, in other words, if it's like"
+ },
+ {
+  "id": 89,
+  "start": 612.14,
+  "end": 617.74,
+  "text": "in a dark spot, meaning you know, like a newspaper is on top, a sweater is on top,"
+ },
+ {
+  "id": 90,
+  "start": 617.74,
+  "end": 625.5,
+  "text": "or it's behind a plant, at that moment it's like, what do you call it, the light sensors, you know?"
+ },
+ {
+  "id": 91,
+  "start": 625.5,
+  "end": 632.5,
+  "text": "In that moment it has a sensor, it gets a certain darkness, it has a sensor and it gives out a signal."
+ },
+ {
+  "id": 92,
+  "start": 632.5,
+  "end": 637.5,
+  "text": "Whether that be a light signal or a beep, I mean that we can discuss that later, you know."
+ },
+ {
+  "id": 93,
+  "start": 638.5,
+  "end": 641.5,
+  "text": "So the light sensor would activate the signal?"
+ },
+ {
+  "id": 94,
+  "start": 641.5,
+  "end": 645.5,
+  "text": "That's right, you have to have some kind of sensor."
+ },
+ {
+  "id": 95,
+  "start": 645.5,
+  "end": 650.5,
+  "text": "And I think voice or clapping, that's not specific enough."
+ },
+ {
+  "id": 96,
+  "start": 650.5,
+  "end": 654.5,
+  "text": "I know they're the lamps and stuff, you know, you can clap on and off."
+ },
+ {
+  "id": 97,
+  "start": 654.5,
+  "end": 658.18,
+  "text": "but I think they only work to a certain degree."
+ },
+ {
+  "id": 98,
+  "start": 658.18,
+  "end": 660.02,
+  "text": "But it could be someplace really obvious"
+ },
+ {
+  "id": 99,
+  "start": 660.02,
+  "end": 664.07,
+  "text": "and you still wouldn't be able to find it."
+ },
+ {
+  "id": 100,
+  "start": 664.07,
+  "end": 667.79,
+  "text": "What, because you're silly, because people are silly."
+ },
+ {
+  "id": 101,
+  "start": 667.79,
+  "end": 669.43,
+  "text": "Oh, yeah, well, but then those could be,"
+ },
+ {
+  "id": 102,
+  "start": 669.43,
+  "end": 670.55,
+  "text": "we can't help everybody."
+ },
+ {
+  "id": 103,
+  "start": 670.55,
+  "end": 673.03,
+  "text": "Well, if we were like on top of your bookcase"
+ },
+ {
+  "id": 104,
+  "start": 673.03,
+  "end": 675.23,
+  "text": "and you usually kept it on the coffee table."
+ },
+ {
+  "id": 105,
+  "start": 678.23,
+  "end": 679.67,
+  "text": "Okay, we have to move along."
+ },
+ {
+  "id": 106,
+  "start": 679.67,
+  "end": 680.59,
+  "text": "Yeah, we have to move along,"
+ },
+ {
+  "id": 107,
+  "start": 680.59,
+  "end": 684.13,
+  "text": "but I think we have some good points to start with here."
+ },
+ {
+  "id": 108,
+  "start": 684.13,
+  "end": 688.47,
+  "text": "Okay, the next meeting will be in 30 minutes."
+ },
+ {
+  "id": 109,
+  "start": 688.47,
+  "end": 692.13,
+  "text": "I think you all, did you get notices on your computer for this?"
+ },
+ {
+  "id": 110,
+  "start": 692.13,
+  "end": 697.13,
+  "text": "Okay, so you got the notice."
+ },
+ {
+  "id": 111,
+  "start": 697.13,
+  "end": 702.69,
+  "text": "The working design, I guess that's the function, ID, who is this, the industrial designer?"
+ },
+ {
+  "id": 112,
+  "start": 702.69,
+  "end": 703.69,
+  "text": "Yeah."
+ },
+ {
+  "id": 113,
+  "start": 703.69,
+  "end": 704.69,
+  "text": "That's you?"
+ },
+ {
+  "id": 114,
+  "start": 704.69,
+  "end": 705.69,
+  "text": "Yeah, it's functional."
+ },
+ {
+  "id": 115,
+  "start": 705.69,
+  "end": 706.69,
+  "text": "Yeah, exactly."
+ },
+ {
+  "id": 116,
+  "start": 706.69,
+  "end": 712.37,
+  "text": "Okay, so we're looking for a working design when we come back."
+ },
+ {
+  "id": 117,
+  "start": 712.37,
+  "end": 715.73,
+  "text": "design, yeah, it's a mechanical functional design."
+ },
+ {
+  "id": 118,
+  "start": 715.73,
+  "end": 719.49,
+  "text": "And then the technical function, you're the technical function, so you are the working"
+ },
+ {
+  "id": 119,
+  "start": 719.49,
+  "end": 726.21,
+  "text": "design, so you have a working design, and then a functional design, and the marketing"
+ },
+ {
+  "id": 120,
+  "start": 726.21,
+  "end": 732.05,
+  "text": "manager is coming up with some user requirements specification, like friendliness, and what we"
+ },
+ {
+  "id": 121,
+  "start": 732.05,
+  "end": 736.13,
+  "text": "just discussed in general, that would be your idea."
+ },
+ {
+  "id": 122,
+  "start": 736.13,
+  "end": 741.69,
+  "text": "And of course, price, that it, that the price is a good price."
+ },
+ {
+  "id": 123,
+  "start": 741.69,
+  "end": 745.33,
+  "text": "I mean, the price is given, but that was..."
+ },
+ {
+  "id": 124,
+  "start": 745.33,
+  "end": 749.65,
+  "text": "We have to justify that price by having sufficient features to make it sell at that price."
+ },
+ {
+  "id": 125,
+  "start": 749.65,
+  "end": 751.65,
+  "text": "That's right."
+ },
+ {
+  "id": 126,
+  "start": 751.65,
+  "end": 756.09,
+  "text": "And you know, you will get specific instructions for that."
+ },
+ {
+  "id": 127,
+  "start": 756.09,
+  "end": 764.83,
+  "text": "I think that's the end of the show."
+ },
+ {
+  "id": 128,
+  "start": 764.83,
+  "end": 771.63,
+  "text": "So we have, well, we have two, three minutes."
+ },
+ {
+  "id": 129,
+  "start": 771.63,
+  "end": 779.71,
+  "text": "questions at this point or suggestions. I think basically you will get"
+ },
+ {
+  "id": 130,
+  "start": 779.71,
+  "end": 788.23,
+  "text": "instructions to work with and if you have any questions I guess you can think I"
+ },
+ {
+  "id": 131,
+  "start": 788.23,
+  "end": 794.31,
+  "text": "have enough to think about all the next meeting. How about you people?"
+ },
+ {
+  "id": 132,
+  "start": 794.31,
+  "end": 802.91,
+  "text": "Okay, all right well then we see you in about 30 minutes and see what we can"
+ },
+ {
+  "id": 133,
+  "start": 802.91,
+  "end": 822.25,
+  "text": "come up with. Okay, very good. Okay, yes."
+ }
+]

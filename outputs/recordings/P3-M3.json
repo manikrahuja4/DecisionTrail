@@ -1,0 +1,254 @@
+{
+ "meeting": "96ae02bf-7830-4dde-89f7-9439c54c3a54",
+ "answer_file": "recordings\\P3\\P3-M3.answer.json",
+ "summary": {
+  "decisions": 7,
+  "tasks": 9,
+  "dependencies": 0,
+  "review_items": 11,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 194,
+   "lines_yes": 46,
+   "unreadable": 0,
+   "spans": 9,
+   "review_spans": 7
+  },
+  "detector": null,
+  "repeats_skipped": 1,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 11,
+   "kept": 9,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 177,
+   "candidates": 72,
+   "applied": 6,
+   "review_items": 12,
+   "task_links": 13,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L203",
+ "decisions": {
+  "saved": 7,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.429,
+  "answer_items": 5,
+  "found": 3,
+  "recall": 0.6,
+  "person_right": "2 of 3",
+  "missed": [
+   "P3-D13: For the pilot, residents download a bank challan with a QR code from the app, the society's accounts staff upload the bank statement to reconcile payments, and 1Link moves to September.",
+   "P3-D17: Ali covers the regression testing while Bilal is on leave from 4 to 8 May."
+  ],
+  "items": [
+   {
+    "line": 62,
+    "text": "One bill payer per unit, chosen by the owner, and only that person sees and pays the bill.",
+    "person": "Iqbal Hussain",
+    "answer": "P3-D14",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 83,
+    "text": "The clean units include tenants and owners.",
+    "person": "Bilal Khan",
+    "result": "wrong"
+   },
+   {
+    "line": 105,
+    "text": "We'll drop the Pakistani data centre and keep the hosting on Saad's current cloud plan.",
+    "person": "Saad Ahmed",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   },
+   {
+    "line": 142,
+    "text": "We're moving to SMS for people without the app.",
+    "person": "Saad Ahmed",
+    "answer": "P3-D15",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 155,
+    "text": "We'll get the quotes for the two gateways by this Friday.",
+    "person": "Iqbal Hussain",
+    "result": "wrong"
+   },
+   {
+    "line": 165,
+    "text": "Code freeze on Wednesday the 13th of May, and the Block C committee does the acceptance testing from the 14th to the 18th.",
+    "person": "Saad Ahmed",
+    "answer": "P3-D16",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 202,
+    "text": "we'll do the test in Urdu",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "tentative"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 9,
+  "right": 2,
+  "repeats": 0,
+  "precision": 0.222,
+  "answer_items": 3,
+  "found": 2,
+  "recall": 0.667,
+  "person_right": "1 of 2",
+  "missed": [
+   "P3-T11: Write simple acceptance test cases for the Block C committee"
+  ],
+  "items": [
+   {
+    "line": 28,
+    "text": "Finish his task by Friday",
+    "person": "Saad Ahmed",
+    "answer": "P3-T10",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 64,
+    "text": "Get Mr. Tariq's sign-off on the new payment method",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 80,
+    "text": "Send the file containing the details about the clean units",
+    "person": "Bilal Khan",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 121,
+    "text": "The code freeze will be on Wednesday the 13th of May",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 136,
+    "text": "Run regression tests on the guard app",
+    "person": "Bilal Khan",
+    "result": "wrong"
+   },
+   {
+    "line": 140,
+    "text": "The team will decide which method of communication to use",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 153,
+    "text": "The team needs to get quotes on the two gateways by Friday",
+    "person": "Unassigned",
+    "answer": "P3-T12",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 174,
+    "text": "The Block C committee will do the acceptance testing from Thursday the 14th to Monday the 18th",
+    "person": "Bilal Khan",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 215,
+    "text": "Call the office every morning",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 8,
+  "right": 4,
+  "repeats": 0,
+  "precision": 0.5,
+  "answer_items": 5,
+  "found": 4,
+  "recall": 0.8,
+  "person_right": "0 of 4",
+  "missed": [
+   "P3-D16: The pilot code freezes on 13 May, and the Block C committee does the acceptance testing from 14 to 18 May, run by Bilal."
+  ],
+  "items": [
+   {
+    "line": 33,
+    "text": "Okay, so this replaces 1Link for the pilot. Residents download a challan with a QR code, the accounts staff upload the bank statement, and 1Link moves to September. Yes. I'll own it. I need it finished by Friday the 8th of May.",
+    "person": null,
+    "answer": "P3-D13",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 39,
+    "text": "And the 1Link forms you were following up on?",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 56,
+    "text": "Then the owner changes it, or it goes back to the owner automatically when we unlink the tenant.",
+    "person": null,
+    "answer": "P3-D14",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 114,
+    "text": "The back gate has nothing at all. No signal on two different networks, and no Wi-Fi.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 148,
+    "text": "Agreed. The society pays the SMS cost, and I'll make that clear to Mr. Tariq. Saad, the feature itself is yours.",
+    "person": null,
+    "answer": "P3-D15",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 182,
+    "text": "Congratulations to him. That's the week before the freeze, though.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 189,
+    "text": "Testing your own app isn't ideal. For the guard app, no. But for the portal and the challan, I'm a fresh pair of eyes. And Bilal's checklist tells me exactly what to do. The checklist is detailed. If he follows it, I'm comfortable.",
+    "person": null,
+    "answer": "P3-D17",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 197,
+    "text": "I'll do most of it before I go. The events are in the evenings, so I can finish it from home and send it by Wednesday the 6th of May.",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "5 of 5"
+}

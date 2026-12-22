@@ -1,0 +1,254 @@
+{
+  "series_id": "P3",
+  "meeting_id": "P3-M2",
+  "meeting_number": 2,
+  "title": "Messy records, bank delay, offline gates and elderly residents",
+  "meeting_date": "2026-04-13",
+  "participants": [
+    {
+      "name": "Iqbal",
+      "role": "Project Manager"
+    },
+    {
+      "name": "Saad",
+      "role": "Backend and Web Portal Developer"
+    },
+    {
+      "name": "Ali",
+      "role": "Flutter Developer"
+    },
+    {
+      "name": "Bilal",
+      "role": "QA and Data Migration"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "P3-D7",
+      "text": "The guard app works offline: it stores the day's valid passes on the tablet in advance and syncs scans once the signal returns.",
+      "evidence_lines": ["L108", "L109", "L122", "L123", "L124", "L125", "L196"],
+      "owner": "Ali",
+      "deadline": "2026-05-08",
+      "deadline_text": "the 8th of May",
+      "reason": "The gates have little or no signal and the router goes off with the electricity.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D8",
+      "text": "An assisted mode lets society office staff raise complaints and issue gate passes in the admin portal for residents who don't use the app.",
+      "evidence_lines": ["L090", "L091", "L092", "L096", "L099", "L100", "L101", "L195"],
+      "owner": "Saad",
+      "deadline": "2026-05-15",
+      "deadline_text": "Friday the 15th of May",
+      "reason": "Around thirty or forty Block C homes have elderly residents without a smartphone, and they already call or visit the office.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D9",
+      "text": "If the designer's final screens aren't in by 17 April, the pilot is built from the wireframes on the default theme.",
+      "evidence_lines": ["L025", "L026", "L027", "L028", "L192"],
+      "owner": "none",
+      "deadline": "2026-04-17",
+      "deadline_text": "by Friday the 17th",
+      "reason": "Waiting longer would cost a week, and a plain app is better than a late one.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D10",
+      "text": "The society office gets the list of about 140 Block C units with conflicting records and checks each one against the transfer register, arranged by Iqbal.",
+      "evidence_lines": ["L056", "L057", "L059", "L060", "L194"],
+      "owner": "Iqbal",
+      "deadline": "2026-04-24",
+      "deadline_text": "by Friday the 24th",
+      "reason": "The sheets disagree, the team cannot decide who owns a house, and only the office staff may open the register.",
+      "depends_on": []
+    },
+    {
+      "id": "P3-D11",
+      "text": "Block C's June bills run in parallel: they are generated in Society Hub and the society also issues its usual paper bills, so the two can be compared.",
+      "evidence_lines": ["L156", "L159", "L160", "L161", "L162", "L163", "L164", "L197"],
+      "owner": "Bilal",
+      "deadline": "2026-05-25",
+      "deadline_text": "by Monday the 25th of May",
+      "reason": "The arrears come from a paper register, and a mistake would give every family a wrong bill in the first month.",
+      "depends_on": ["P3-D3"]
+    },
+    {
+      "id": "P3-D12",
+      "text": "Host the system in a Pakistani data centre so residents' data stays in the country.",
+      "evidence_lines": ["L176", "L179", "L180", "L181", "L195"],
+      "owner": "Saad",
+      "deadline": null,
+      "deadline_text": null,
+      "reason": "The current server is in Singapore, and residents would be more comfortable if their personal data stayed in Pakistan.",
+      "depends_on": []
+    }
+  ],
+  "updates": [
+    {
+      "decision_id": "P3-D2",
+      "new_status": "At Risk",
+      "evidence_lines": ["L070", "L072", "L074", "L076", "L195"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "The bank needs three to four weeks to sponsor the 1Link onboarding, so the end of April can't be promised."
+    },
+    {
+      "decision_id": "P3-D3",
+      "new_status": "Delayed",
+      "evidence_lines": ["L033", "L035", "L041", "L042", "L193"],
+      "new_deadline": "2026-04-24",
+      "superseded_by": null,
+      "explanation": "The records have duplicate owners, sold houses under old owners and tenants without a CNIC, so the master list moves to 24 April."
+    },
+    {
+      "decision_id": "P3-D4",
+      "new_status": "Active",
+      "evidence_lines": ["L139", "L140", "L143", "L144"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Ali showed the icon prototype, and Bilal suggested testing it with real guards."
+    },
+    {
+      "decision_id": "P3-D6",
+      "new_status": "Active",
+      "evidence_lines": ["L010", "L012", "L192"],
+      "new_deadline": null,
+      "superseded_by": null,
+      "explanation": "Iqbal sent the first Monday status email, and Mr. Tariq replied asking about Eid."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P3-T6",
+      "title": "Build the offline pass storage and the sync queue in the guard app",
+      "assignee": "Ali",
+      "due": "2026-04-30",
+      "decision_id": "P3-D7",
+      "evidence_lines": ["L126", "L196"]
+    },
+    {
+      "id": "P3-T7",
+      "title": "Send the list of conflicting units to the society office",
+      "assignee": "Iqbal",
+      "due": "2026-04-14",
+      "decision_id": "P3-D10",
+      "evidence_lines": ["L061", "L063", "L194"]
+    },
+    {
+      "id": "P3-T8",
+      "title": "Build the assisted-mode screens in the admin portal",
+      "assignee": "Saad",
+      "due": "2026-05-15",
+      "decision_id": "P3-D8",
+      "evidence_lines": ["L100", "L102", "L195"]
+    },
+    {
+      "id": "P3-T9",
+      "title": "Test the mobile signal and Wi-Fi at the Block C main gate and back gate",
+      "assignee": "Bilal",
+      "due": "2026-04-17",
+      "decision_id": "P3-D7",
+      "evidence_lines": ["L129", "L130", "L131", "L193"]
+    }
+  ],
+  "task_updates": [
+    {
+      "task_id": "P3-T1",
+      "new_status": "In Progress",
+      "evidence_lines": ["L031", "L193"]
+    },
+    {
+      "task_id": "P3-T2",
+      "new_status": "In Progress",
+      "evidence_lines": ["L068"]
+    },
+    {
+      "task_id": "P3-T3",
+      "new_status": "In Progress",
+      "evidence_lines": ["L139", "L144", "L196"]
+    },
+    {
+      "task_id": "P3-T4",
+      "new_status": "Completed",
+      "evidence_lines": ["L006", "L008"]
+    },
+    {
+      "task_id": "P3-T5",
+      "new_status": "In Progress",
+      "evidence_lines": ["L015", "L017"]
+    }
+  ],
+  "non_decisions": [
+    {
+      "lines": ["L014"],
+      "type": "opinion",
+      "note": "Iqbal calls fewer voice notes progress. Nothing is decided."
+    },
+    {
+      "lines": ["L043", "L044", "L045"],
+      "type": "rejected",
+      "note": "Matching names with a script is suggested and dropped after a poor test."
+    },
+    {
+      "lines": ["L064", "L065", "L066"],
+      "type": "tentative",
+      "note": "Uploading ownership papers in the app is floated and left until the register check."
+    },
+    {
+      "lines": ["L077", "L078"],
+      "type": "hypothetical",
+      "note": "Looking at something else for payments depends on what the bank says."
+    },
+    {
+      "lines": ["L079", "L080"],
+      "type": "opinion",
+      "note": "Bilal's view on depending on a bank. No choice is made."
+    },
+    {
+      "lines": ["L085", "L086", "L087"],
+      "type": "rejected",
+      "note": "A phone line with a recorded menu is suggested and withdrawn as too big."
+    },
+    {
+      "lines": ["L114", "L115", "L116"],
+      "type": "rejected",
+      "note": "Asking for proper internet at the gates instead of offline mode is raised and argued down."
+    },
+    {
+      "lines": ["L142"],
+      "type": "status_report",
+      "note": "Ali reports a quick readability test and doesn't know the result for the tablet."
+    },
+    {
+      "lines": ["L148", "L150"],
+      "type": "status_report",
+      "note": "Iqbal reports which tablets the society has ordered."
+    },
+    {
+      "lines": ["L157"],
+      "type": "question",
+      "note": "Ali asks whether two bills would confuse residents, and Bilal explains."
+    },
+    {
+      "lines": ["L165", "L166", "L167", "L168"],
+      "type": "postponed",
+      "note": "How much bill history to show is left until the list is clean."
+    },
+    {
+      "lines": ["L174"],
+      "type": "question",
+      "note": "The state of the data protection law is unknown, and nothing depends on it."
+    },
+    {
+      "lines": ["L183"],
+      "type": "question",
+      "note": "The hosting cost is asked, but there is no number yet."
+    },
+    {
+      "lines": ["L185", "L186"],
+      "type": "tentative",
+      "note": "Letting guards report problems is put off as a maybe for later."
+    }
+  ]
+}

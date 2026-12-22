@@ -1,0 +1,37 @@
+{
+  "model": "decisiontrail-focused3-ep2",
+  "meetings": 10,
+  "gold": 111,
+  "levels": {
+    "0.2": {
+      "saved": 115,
+      "saved_right": 72,
+      "saved_precision": 0.626,
+      "review_items": 359,
+      "review_items_per_meeting": 35.9,
+      "review_right": 124,
+      "found_saved_only": 0.622,
+      "found_saved_or_review": 0.946
+    },
+    "0.3": {
+      "saved": 115,
+      "saved_right": 72,
+      "saved_precision": 0.626,
+      "review_items": 205,
+      "review_items_per_meeting": 20.5,
+      "review_right": 85,
+      "found_saved_only": 0.622,
+      "found_saved_or_review": 0.856
+    },
+    "0.4": {
+      "saved": 115,
+      "saved_right": 72,
+      "saved_precision": 0.626,
+      "review_items": 61,
+      "review_items_per_meeting": 6.1,
+      "review_right": 31,
+      "found_saved_only": 0.622,
+      "found_saved_or_review": 0.739
+    }
+  }
+}

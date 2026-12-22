@@ -1,0 +1,167 @@
+{
+ "meeting": "6cc49e4a-a7bb-4778-96d6-bf23381b3f1b",
+ "answer_file": "recordings\\P2\\P2-M4.answer.json",
+ "summary": {
+  "decisions": 5,
+  "tasks": 3,
+  "dependencies": 0,
+  "review_items": 4,
+  "failed_windows": 1,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 197,
+   "lines_yes": 41,
+   "unreadable": 0,
+   "spans": 6,
+   "review_spans": 3
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 7,
+   "kept": 3,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 183,
+   "candidates": 71,
+   "applied": 9,
+   "review_items": 10,
+   "task_links": 7,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L199",
+ "decisions": {
+  "saved": 5,
+  "right": 2,
+  "repeats": 0,
+  "precision": 0.4,
+  "answer_items": 4,
+  "found": 2,
+  "recall": 0.5,
+  "person_right": "2 of 2",
+  "missed": [
+   "P2-D19: Tanisha makes a short video tutorial in Urdu for teachers, as a backup in case the training is cut short.",
+   "P2-D22: Show a privacy notice and consent screen at the first parent login, with the text approved by Mrs. Malik."
+  ],
+  "items": [
+   {
+    "line": 16,
+    "text": "we'll go with Tanisha's suggestion",
+    "person": "Tanisha Rehman",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 85,
+    "text": "The photo feature is cancelled. The diary is text only.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 161,
+    "text": "The teachers will keep their marks in Excel.",
+    "person": "Amisha Shah",
+    "answer": "P2-D20",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 178,
+    "text": "We'll go with the criteria provided.",
+    "person": "Tanisha Rehman",
+    "answer": "P2-D21",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 199,
+    "text": "The attendance page is Thursday the thirtieth.",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 3,
+  "right": 1,
+  "repeats": 0,
+  "precision": 0.333,
+  "answer_items": 3,
+  "found": 1,
+  "recall": 0.333,
+  "person_right": "1 of 1",
+  "missed": [
+   "P2-T15: Write and share the go or no-go checklist",
+   "P2-T16: Draft the results Excel template"
+  ],
+  "items": [
+   {
+    "line": 44,
+    "text": "Make a short video tutorial in Urdu",
+    "person": "Tanisha Rehman",
+    "answer": "P2-T14",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 106,
+    "text": "Ask the accounts office what happens when a parent pays only half of the voucher",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 209,
+    "text": "Send the Wednesday version of the attendance page to Anisha",
+    "person": "Anisha Butt",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 3,
+  "right": 1,
+  "repeats": 1,
+  "precision": 0.333,
+  "answer_items": 4,
+  "found": 1,
+  "recall": 0.25,
+  "person_right": "0 of 1",
+  "missed": [
+   "P2-D20: In August, teachers upload results on a fixed Excel template instead of entering them by hand on the portal.",
+   "P2-D21: Hold a go or no-go meeting with Mrs. Malik on 8 May, with three conditions: the UAT has passed, no critical bugs are open, and reconciliation is tested with a real bank file.",
+   "P2-D22: Show a privacy notice and consent screen at the first parent login, with the text approved by Mrs. Malik."
+  ],
+  "items": [
+   {
+    "line": 40,
+    "text": "What about a video? A short one, three minutes, a screen recording with somebody explaining it. They can watch it on WhatsApp, as many times as they want.",
+    "person": null,
+    "answer": "P2-D19",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 44,
+    "text": "Yes. Okay, I'll make a short video tutorial in Urdu, as a backup for the training. By next Monday, the fourth of May.",
+    "person": null,
+    "answer": "P2-D19",
+    "result": "repeat"
+   },
+   {
+    "line": 209,
+    "text": "Great, I'll keep Wednesday afternoon free for it.",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "3 of 4"
+}

@@ -25,7 +25,7 @@ if DETECTOR_DIR.lower() == "off":
     DETECTOR_DIR = ""
 elif not DETECTOR_DIR:
     DETECTOR_DIR = str(DATA_DIR / "models" / "decision-detector")
-DIARIZATION_THRESHOLD = float(os.environ.get("DIARIZATION_THRESHOLD", "0.5"))
+DIARIZATION_THRESHOLD = float(os.environ.get("DIARIZATION_THRESHOLD", "0.9"))
 MAX_UPLOAD_BYTES = 500 * 1024 * 1024  # SRS REQ-10
 MAX_TRANSCRIPT_BYTES = 10 * 1024 * 1024
 MAX_AUDIO_SECONDS = 3600

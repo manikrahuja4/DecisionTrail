@@ -103,7 +103,7 @@ def normalize_audio(source: Path, target: Path):
 
 class WhisperEngine:
     def __init__(self, cache_dir, device=DEVICE, compute_type=COMPUTE_TYPE, diarization_model_dir="",
-                 diarization_threshold=0.5):
+                 diarization_threshold=0.9):
         self.cache_dir = cache_dir
         self.device = device
         self.compute_type = compute_type

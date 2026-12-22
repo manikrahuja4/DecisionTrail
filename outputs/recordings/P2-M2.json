@@ -1,0 +1,239 @@
+{
+ "meeting": "5c68ca8b-fcd3-4492-8189-95a104e3d739",
+ "answer_file": "recordings\\P2\\P2-M2.answer.json",
+ "summary": {
+  "decisions": 4,
+  "tasks": 12,
+  "dependencies": 0,
+  "review_items": 6,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 197,
+   "lines_yes": 20,
+   "unreadable": 0,
+   "spans": 8,
+   "review_spans": 1
+  },
+  "detector": null,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 15,
+   "kept": 12,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 180,
+   "candidates": 65,
+   "applied": 4,
+   "review_items": 7,
+   "task_links": 9,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L195",
+ "decisions": {
+  "saved": 4,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.75,
+  "answer_items": 6,
+  "found": 3,
+  "recall": 0.5,
+  "person_right": "2 of 3",
+  "missed": [
+   "P2-D9: The Johar Town office verifies every parent's mobile number and puts the correct one in the template, arranged by Tanisha through Mrs. Malik.",
+   "P2-D12: Teachers can attach a photo of the board or the book page to a homework diary entry.",
+   "P2-D13: The pilot app is Android only and goes on the Play Store by 4 May, with iOS coming in August."
+  ],
+  "items": [
+   {
+    "line": 46,
+    "text": "we'll go with another week",
+    "person": "Tanisha Rehman",
+    "result": "wrong"
+   },
+   {
+    "line": 85,
+    "text": "We'll go with the student's mobile number and OTP.",
+    "person": "Amisha Shah",
+    "answer": "P2-D8",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 126,
+    "text": "The staff room will use the portal.",
+    "person": "Anisha Butt",
+    "answer": "P2-D10",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 136,
+    "text": "we'll train teachers on the attendance page",
+    "person": "Tanisha Rehman",
+    "answer": "P2-D11",
+    "result": "right",
+    "person_right": true
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 12,
+  "right": 3,
+  "repeats": 2,
+  "precision": 0.25,
+  "answer_items": 5,
+  "found": 3,
+  "recall": 0.6,
+  "person_right": "1 of 3",
+  "missed": [
+   "P2-T8: Pick an SMS gateway for the OTP codes and open an account",
+   "P2-T10: Build the homework photo upload with compression"
+  ],
+  "items": [
+   {
+    "line": 7,
+    "text": "Announce to parents that the Johar Town campus will be the pilot site",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 20,
+    "text": "Get signed by Mrs. Malik",
+    "person": "Unassigned",
+    "answer": "P2-T9",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 21,
+    "text": "Build the attendance page",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 35,
+    "text": "Run the teacher training on May 6th when the attendance page is ready",
+    "person": "Tanisha Rehman",
+    "answer": "P2-T7",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 47,
+    "text": "Work on the portal design",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 60,
+    "text": "The team will work together to find a solution for the problems that were found during the import process",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 70,
+    "text": "Write an import script and error report",
+    "person": "Unassigned",
+    "answer": "P2-T6",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 72,
+    "text": "Write an import script by Thursday",
+    "person": "Amisha Shah",
+    "answer": "P2-T6",
+    "result": "repeat"
+   },
+   {
+    "line": 102,
+    "text": "Arrange the verification of parents' mobile numbers",
+    "person": "Tanisha Rehman",
+    "result": "wrong"
+   },
+   {
+    "line": 131,
+    "text": "Build the mobile-friendly attendance page by Monday",
+    "person": "Amisha Shah",
+    "answer": "P2-T9",
+    "result": "repeat"
+   },
+   {
+    "line": 185,
+    "text": "Work on the attendance calendar",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 215,
+    "text": "Verify parent numbers",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 5,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.6,
+  "answer_items": 6,
+  "found": 3,
+  "recall": 0.5,
+  "person_right": "0 of 3",
+  "missed": [
+   "P2-D10: The portal's attendance page is made mobile-friendly so teachers can mark attendance on their own phones by 8:30 am.",
+   "P2-D11: Tanisha runs a teacher training session on the portal at Johar Town before the exams, by 6 May.",
+   "P2-D12: Teachers can attach a photo of the board or the book page to a homework diary entry."
+  ],
+  "items": [
+   {
+    "line": 94,
+    "text": "Friday the twenty-fourth. Good.",
+    "person": null,
+    "answer": "P2-D8",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 100,
+    "text": "Exactly. I can't turn it on for real parents until somebody has checked the numbers. All of them, not only the empty ones.",
+    "person": null,
+    "answer": "P2-D9",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 166,
+    "text": "Their admin guy guessed one in ten. Maybe less. So for one in ten parents we'd spend two weeks on paperwork. That's my feeling too. Android only for the pilot, and iOS comes in August with the other campuses. What do we tell the iPhone parents in the meantime? They get the paper voucher like now. They're not losing anything, they just don't gain anything yet. Okay. I can defend that. Android only for the pilot, iOS in August. And I have to put it on the Play Store early, because Google's review ",
+    "person": null,
+    "answer": "P2-D13",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 201,
+    "text": "1Link is blocked until the bank approves the school. I get the letter signed by Mrs. Malik by Wednesday.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 205,
+    "text": "Login is mobile number and OTP, with siblings on one account. Amisha, by the twenty-fourth, and the SMS gateway by this Friday. Yes and yes. The office verifies all the parent numbers by next Monday, I'm arranging that. The mobile attendance page is Amisha, by the twenty-seventh. Then teacher training, that's me, by the sixth of May. And I have the homework photos, by the thirtieth, and the Play Store by the fourth of May. Android only. Perfect, thank you. Is that everything? That's everything f",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "5 of 6"
+}

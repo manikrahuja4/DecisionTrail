@@ -1,0 +1,283 @@
+{
+ "meeting": "d35adf98-23b6-4982-85e7-93ac36c733df",
+ "answer_file": "recordings\\P2\\P2-M1.answer.json",
+ "summary": {
+  "decisions": 10,
+  "tasks": 12,
+  "dependencies": 0,
+  "review_items": 11,
+  "failed_windows": 1,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 219,
+   "lines_yes": 62,
+   "unreadable": 0,
+   "spans": 13,
+   "review_spans": 5
+  },
+  "detector": null,
+  "repeats_skipped": 1,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 15,
+   "kept": 12,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 0,
+   "candidates": 0,
+   "applied": 0,
+   "review_items": 0,
+   "task_links": 0,
+   "verifier": null,
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L211",
+ "decisions": {
+  "saved": 10,
+  "right": 3,
+  "repeats": 0,
+  "precision": 0.3,
+  "answer_items": 7,
+  "found": 3,
+  "recall": 0.429,
+  "person_right": "1 of 3",
+  "missed": [
+   "P2-D2: The pilot covers fee vouchers and payment, attendance alerts and the homework diary, and term results are left for the August release.",
+   "P2-D3: Online fee payment will go through 1Link 1Bill using a consumer number on the voucher, and it must work on staging by 24 April.",
+   "P2-D6: Under the privacy rule for children's records, no student photos are stored, teachers see only their own sections and parents see only their own children.",
+   "P2-D7: The designer, Hamza, must deliver final screens for both the parent app and the admin portal by Friday 10 April, and Tanisha will chase him."
+  ],
+  "items": [
+   {
+    "line": 13,
+    "text": "We'll go with a fixed price of three point two million rupees for four campuses, an app, and a portal.",
+    "person": "Tanisha Rehman",
+    "result": "wrong"
+   },
+   {
+    "line": 22,
+    "text": "we'll go with Johar Town",
+    "person": "Tanisha Rehman",
+    "result": "wrong"
+   },
+   {
+    "line": 40,
+    "text": "we'll go with the eleventh of May",
+    "person": "Tanisha Rehman",
+    "answer": "P2-D1",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 105,
+    "text": "We'll go with SMS for the push notifications.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 116,
+    "text": "push only for the pilot",
+    "person": "Tanisha Rehman",
+    "answer": "P2-D4",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 140,
+    "text": "We'll use a fixed template for all campuses.",
+    "person": "Tanisha Rehman",
+    "answer": "P2-D5",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 156,
+    "text": "We agree on the privacy rule for children's data: no student photos stored, teachers see only their own sections, parents see only their own children.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 176,
+    "text": "final screens by Friday",
+    "person": "Anisha Butt",
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   },
+   {
+    "line": 212,
+    "text": "The pilot scope is fees, attendance alerts, and the homework diary.",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 216,
+    "text": "Amisha will write the plan for push notifications.",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 12,
+  "right": 4,
+  "repeats": 0,
+  "precision": 0.333,
+  "answer_items": 5,
+  "found": 4,
+  "recall": 0.8,
+  "person_right": "1 of 4",
+  "missed": [
+   "P2-T2: Chase Hamza every day for the final app and portal screens"
+  ],
+  "items": [
+   {
+    "line": 10,
+    "text": "Work on setting up a Flutter project and Firebase for push notifications",
+    "person": "Amisha Shah",
+    "answer": "P2-T4",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 12,
+    "text": "Work on the staging server and database by Friday",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 13,
+    "text": "Work on push notifications for the pilot",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 16,
+    "text": "Work on the integration of 1Link",
+    "person": "Amisha Shah",
+    "result": "wrong"
+   },
+   {
+    "line": 29,
+    "text": "Ask for test credentials from the bank",
+    "person": "Unassigned",
+    "answer": "P2-T3",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 40,
+    "text": "The pilot will be held on May 11th",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 43,
+    "text": "Present final screens for both the app and portal by Friday",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 60,
+    "text": "Create a fixed template for the app",
+    "person": "Unassigned",
+    "result": "wrong"
+   },
+   {
+    "line": 60,
+    "text": "Send the template to the Johar Town office by Wednesday",
+    "person": "Amisha Shah",
+    "answer": "P2-T1",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 173,
+    "text": "Set up a staging server and database",
+    "person": "Unassigned",
+    "answer": "P2-T5",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 213,
+    "text": "Work on biller registration and test credentials",
+    "person": "Amisha Shah",
+    "result": "wrong"
+   },
+   {
+    "line": 230,
+    "text": "Start working on the project setup tomorrow",
+    "person": "Unassigned",
+    "result": "wrong"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 6,
+  "right": 1,
+  "repeats": 0,
+  "precision": 0.167,
+  "answer_items": 7,
+  "found": 1,
+  "recall": 0.143,
+  "person_right": "0 of 1",
+  "missed": [
+   "P2-D1: Johar Town is the pilot campus, and the pilot goes live on Monday 11 May 2026.",
+   "P2-D2: The pilot covers fee vouchers and payment, attendance alerts and the homework diary, and term results are left for the August release.",
+   "P2-D4: In the pilot, attendance alerts are push notifications only, with no SMS.",
+   "P2-D5: Student data will be imported only from one fixed Excel template used by every campus, and Johar Town's data comes first, imported by 17 April.",
+   "P2-D6: Under the privacy rule for children's records, no student photos are stored, teachers see only their own sections and parents see only their own children.",
+   "P2-D7: The designer, Hamza, must deliver final screens for both the parent app and the admin portal by Friday 10 April, and Tanisha will chase him."
+  ],
+  "items": [
+   {
+    "line": 10,
+    "text": "Is she the one from the demo call, with the very long questions about fee defaulters?",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 18,
+    "text": "So that's the first thing. They want one campus live as a pilot before the summer vacation, and then all four campuses for the new session in August.",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 65,
+    "text": "Every month. And then they chase defaulters by phone.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 72,
+    "text": "1Link. The 1Bill thing. We put a consumer number on the voucher, and parents pay from any banking app or JazzCash or Easypaisa, same as an electricity bill.",
+    "person": null,
+    "answer": "P2-D3",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 113,
+    "text": "Same problem as the voucher PDF. Business API, Meta template approval, per-message charges. And numbers getting blocked for spam is a real thing.",
+    "person": null,
+    "result": "wrong",
+    "marked_in_answer_file_as": "rejected"
+   },
+   {
+    "line": 232,
+    "text": "No, I think that's everything. I'll start on the project setup tomorrow.",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "4 of 7"
+}

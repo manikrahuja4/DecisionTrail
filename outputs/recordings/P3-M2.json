@@ -1,0 +1,233 @@
+{
+ "meeting": "36ccc956-26b9-41ef-82e3-e6bc58d975cb",
+ "answer_file": "recordings\\P3\\P3-M2.answer.json",
+ "summary": {
+  "decisions": 3,
+  "tasks": 9,
+  "dependencies": 0,
+  "review_items": 10,
+  "failed_windows": 0,
+  "model": "qwen2.5:1.5b",
+  "decision_lines": {
+   "model": "decisiontrail-focused3-ep2",
+   "cutoff": 0.5,
+   "review_cutoff": 0.4,
+   "lines_asked": 187,
+   "lines_yes": 18,
+   "unreadable": 0,
+   "spans": 8,
+   "review_spans": 4
+  },
+  "detector": null,
+  "repeats_skipped": 1,
+  "task_step": {
+   "model": "decisiontrail-focused3-ep2",
+   "found": 11,
+   "kept": 9,
+   "failed_windows": 0
+  },
+  "linking": {
+   "statements": 169,
+   "candidates": 79,
+   "applied": 6,
+   "review_items": 11,
+   "task_links": 6,
+   "verifier": "qwen2.5:1.5b",
+   "retriever": "tfidf"
+  }
+ },
+ "recap_from_line": "L191",
+ "decisions": {
+  "saved": 3,
+  "right": 0,
+  "repeats": 0,
+  "precision": 0.0,
+  "answer_items": 6,
+  "found": 0,
+  "recall": 0.0,
+  "person_right": "0 of 0",
+  "missed": [
+   "P3-D7: The guard app works offline: it stores the day's valid passes on the tablet in advance and syncs scans once the signal returns.",
+   "P3-D8: An assisted mode lets society office staff raise complaints and issue gate passes in the admin portal for residents who don't use the app.",
+   "P3-D9: If the designer's final screens aren't in by 17 April, the pilot is built from the wireframes on the default theme.",
+   "P3-D10: The society office gets the list of about 140 Block C units with conflicting records and checks each one against the transfer register, arranged by Iqbal.",
+   "P3-D11: Block C's June bills run in parallel: they are generated in Society Hub and the society also issues its usual paper bills, so the two can be compared.",
+   "P3-D12: Host the system in a Pakistani data centre so residents' data stays in the country."
+  ],
+  "items": [
+   {
+    "line": 129,
+    "text": "we need security sign-off",
+    "person": "Bilal Khan",
+    "result": "wrong"
+   },
+   {
+    "line": 172,
+    "text": "We'll host the residents' data in a Pakistani data center.",
+    "person": "Iqbal Hussain",
+    "result": "wrong",
+    "marked_in_answer_file_as": "question"
+   },
+   {
+    "line": 193,
+    "text": "I send the conflicting units to the society office tomorrow, and I want their answers by the 24th.",
+    "person": "Iqbal Hussain",
+    "result": "wrong"
+   }
+  ]
+ },
+ "tasks": {
+  "saved": 9,
+  "right": 3,
+  "repeats": 1,
+  "precision": 0.333,
+  "answer_items": 4,
+  "found": 3,
+  "recall": 0.75,
+  "person_right": "2 of 3",
+  "missed": [
+   "P3-T6: Build the offline pass storage and the sync queue in the guard app"
+  ],
+  "items": [
+   {
+    "line": 14,
+    "text": "The designer will deliver the remote controls on Thursday",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "opinion"
+   },
+   {
+    "line": 24,
+    "text": "The final screens have to be completed by Friday",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "hypothetical"
+   },
+   {
+    "line": 34,
+    "text": "The master list has to be finished by May 25th",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "postponed"
+   },
+   {
+    "line": 60,
+    "text": "Send the list of tasks to be completed",
+    "person": "Iqbal Hussain",
+    "answer": "P3-T7",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 86,
+    "text": "The tablet will only find out at the next connection",
+    "person": "Saad Ahmed",
+    "answer": "P3-T9",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 101,
+    "text": "Get quotes and choose a budget",
+    "person": "Saad Ahmed",
+    "answer": "P3-T8",
+    "result": "right",
+    "person_right": true
+   },
+   {
+    "line": 121,
+    "text": "He will send an endpoint to Ali",
+    "person": "Saad Ahmed",
+    "result": "wrong"
+   },
+   {
+    "line": 130,
+    "text": "Take the Urdu labels to the gate",
+    "person": "Ali Raza",
+    "answer": "P3-T9",
+    "result": "repeat"
+   },
+   {
+    "line": 139,
+    "text": "Hosting will be done in a Pakistani data center",
+    "person": "Unassigned",
+    "result": "wrong",
+    "marked_in_answer_file_as": "status_report"
+   }
+  ]
+ },
+ "review_possible_decisions": {
+  "saved": 8,
+  "right": 4,
+  "repeats": 1,
+  "precision": 0.5,
+  "answer_items": 6,
+  "found": 4,
+  "recall": 0.667,
+  "person_right": "0 of 4",
+  "missed": [
+   "P3-D9: If the designer's final screens aren't in by 17 April, the pilot is built from the wireframes on the default theme.",
+   "P3-D10: The society office gets the list of about 140 Block C units with conflicting records and checks each one against the transfer register, arranged by Iqbal."
+  ],
+  "items": [
+   {
+    "line": 17,
+    "text": "Last week we asked what happens if she doesn't deliver, and we said we'd talk about it today. Yes. So let's talk about it. Ali, how long can you wait? Not beyond this week, honestly. If I don't have screens by Friday, I lose a week, and there are only five weeks left. Can't you start with the parts that don't depend on the design? I've been doing that already. The login and the API calls are in place. What's left is the screens themselves. What would it look like without her? The wireframes are ",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 31,
+    "text": "The one with the remarks column?",
+    "person": null,
+    "result": "wrong"
+   },
+   {
+    "line": 90,
+    "text": "So the staff act on behalf of the resident? Yes, call it assisted mode. A staff member picks the unit, raises the complaint or issues the gate pass, and the system records which staff member did it. And the gate pass? A basic phone can't show a QR code. The pass would have a short number as well. The visitor tells the guard the number, and the guard types it in. That's easy on the guard app. It already has a number field for the CNIC digits.",
+    "person": null,
+    "answer": "P3-D8",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 98,
+    "text": "Okay, then we go with assisted mode. The office raises complaints and issues passes for residents who don't use the app. Saad, it's in the portal, so it's yours?",
+    "person": null,
+    "answer": "P3-D8",
+    "result": "repeat"
+   },
+   {
+    "line": 122,
+    "text": "Then that's agreed. The guard app works offline, with the day's passes stored on the tablet and the scans synced later. Ali, when? Together with the rest of the guard app, the 8th of May. Okay, the 8th of May.",
+    "person": null,
+    "answer": "P3-D7",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 161,
+    "text": "Yes. The paper bills go out at the end of May, so ours have to be generated by Monday the 25th of May.",
+    "person": null,
+    "answer": "P3-D11",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 181,
+    "text": "What will it cost, roughly? I don't know yet. More than now, probably, but I don't have a number. Okay. Send it to me when you have it. One more idea. Since the guards are there all day, maybe the app could also let them report things, like a broken street light.",
+    "person": null,
+    "answer": "P3-D12",
+    "result": "right",
+    "person_right": false
+   },
+   {
+    "line": 189,
+    "text": "Ten is enough.",
+    "person": null,
+    "result": "wrong"
+   }
+  ]
+ },
+ "decisions_found_saved_or_review": "4 of 6"
+}
